@@ -1,0 +1,166 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{2C2F64E7-0990-4DB8-BC7D-87ED1F60A899}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>UnsCommon_win</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0.17763.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>..\..\win32_lib_r\</OutDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <TargetName>UnsCommon</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>..\..\win32_lib\</OutDir>
+    <TargetName>UnsCommon</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>./include;./time;./json;./command;./common;./logger;./socket;./thread;../third_lib/log4cplus/include_win32</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>./include;./time;./command;./common;./thread</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <None Include="ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="clientSdk\ClientSdkSession.h" />
+    <ClInclude Include="clientSdk\DownloadTourReportSession.h" />
+    <ClInclude Include="clientSdk\TcClientMsgHandler.h" />
+    <ClInclude Include="command\CommandConst.h" />
+    <ClInclude Include="command\TsFileSlipHead.h" />
+    <ClInclude Include="command\TsPrivilege.h" />
+    <ClInclude Include="command\TsServicePort.h" />
+    <ClInclude Include="command\TsUnsCommand.h" />
+    <ClInclude Include="command\UsrDomain.h" />
+    <ClInclude Include="common\TcDataQueue.h" />
+    <ClInclude Include="common\TcDirTool.h" />
+    <ClInclude Include="common\TsJob.h" />
+    <ClInclude Include="common\TsMessage.h" />
+    <ClInclude Include="common\UnsCircleBuffer.h" />
+    <ClInclude Include="common\UnsCli.h" />
+    <ClInclude Include="common\UnsList.h" />
+    <ClInclude Include="common\UnsMemoryTool.h" />
+    <ClInclude Include="common\UnsOutputDebug.h" />
+    <ClInclude Include="common\UnsRingBuffer.h" />
+    <ClInclude Include="common\UnsSerializationTool.h" />
+    <ClInclude Include="common\UnsSystemTool.h" />
+    <ClInclude Include="common\UnsVector.h" />
+    <ClInclude Include="common\UnsVersionTool.h" />
+    <ClInclude Include="include\UsrCommonConst.h" />
+    <ClInclude Include="include\USRError.h" />
+    <ClInclude Include="include\UsrPrivilegeConst.h" />
+    <ClInclude Include="json\cJSON.h" />
+    <ClInclude Include="logger\BaseLogger.h" />
+    <ClInclude Include="socket\SocketConst.h" />
+    <ClInclude Include="socket\TcCmdTransmitProxy.h" />
+    <ClInclude Include="socket\TcInetAddr.h" />
+    <ClInclude Include="socket\TcUnsSocket.h" />
+    <ClInclude Include="thread\ProxyThread.h" />
+    <ClInclude Include="thread\TcUnsMutex.h" />
+    <ClInclude Include="thread\TcUnsThread.h" />
+    <ClInclude Include="thread\UnsMutexChecker.h" />
+    <ClInclude Include="time\TcUnsTime.h" />
+    <ClInclude Include="time\UnsRunTimeTool.h" />
+    <ClInclude Include="xml\tinyxml2.h" />
+    <ClInclude Include="xml\UsrTourReportHtml.h" />
+    <ClInclude Include="xml\UsrTourReportXml.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="clientSdk\ClientSdkSession.cpp" />
+    <ClCompile Include="clientSdk\DownloadTourReportSession.cpp" />
+    <ClCompile Include="clientSdk\TcClientMsghandler.cpp" />
+    <ClCompile Include="command\TsUnsCommand.cpp" />
+    <ClCompile Include="common\TcDirTool.cpp" />
+    <ClCompile Include="common\UnsCircleBuffer.cpp" />
+    <ClCompile Include="common\UnsCli.cpp" />
+    <ClCompile Include="common\UnsList.cpp" />
+    <ClCompile Include="common\UnsMemoryTool.cpp" />
+    <ClCompile Include="common\UnsOutputDebug.cpp" />
+    <ClCompile Include="common\UnsRingBuffer.cpp" />
+    <ClCompile Include="common\UnsSerializationTool.cpp" />
+    <ClCompile Include="common\UnsSystemTool.cpp" />
+    <ClCompile Include="common\UnsVector.cpp" />
+    <ClCompile Include="common\UnsVersionTool.cpp" />
+    <ClCompile Include="json\cJSON.c" />
+    <ClCompile Include="logger\BaseLogger.cpp" />
+    <ClCompile Include="socket\TcCmdTransmitProxy.cpp" />
+    <ClCompile Include="socket\TcInetAddr.cpp" />
+    <ClCompile Include="socket\TcUnsSocket.cpp" />
+    <ClCompile Include="thread\ProxyThread.cpp" />
+    <ClCompile Include="thread\TcUnsThread.cpp" />
+    <ClCompile Include="thread\TcUnsMutex.cpp" />
+    <ClCompile Include="thread\UnsMutexChecker.cpp" />
+    <ClCompile Include="time\TcUnsTime.cpp" />
+    <ClCompile Include="time\UnsRunTimeTool.cpp" />
+    <ClCompile Include="xml\tinyxml2.cpp" />
+    <ClCompile Include="xml\UsrTourReportHtml.cpp" />
+    <ClCompile Include="xml\UsrTourReportXml.cpp" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

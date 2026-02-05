@@ -1,0 +1,162 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="system">
+      <UniqueIdentifier>{5b54ce63-7137-473d-adf2-b3841d3a56cc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="media">
+      <UniqueIdentifier>{3704277a-ed18-4daf-984e-ef8c47f3864d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="updateSdk">
+      <UniqueIdentifier>{9a9793ab-4903-4d6d-851a-3c3b959ee1f9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="base">
+      <UniqueIdentifier>{f24bead5-79ef-496a-8f42-004f40b9343b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="media\storageRetrieval">
+      <UniqueIdentifier>{f957268d-5ebd-4c64-9c74-0cfe5b1c4857}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="media\consumer">
+      <UniqueIdentifier>{fddb3aa2-0b63-4194-8598-8b961f5b4830}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="media\mediaSource">
+      <UniqueIdentifier>{0d485dbf-a001-4e98-b12b-148255ba0289}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="media\storageRetrieval\v2">
+      <UniqueIdentifier>{f4eef2ae-1730-4852-8325-297b05f54170}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\TcLivePreviewImpl.h">
+      <Filter>media</Filter>
+    </ClInclude>
+    <ClInclude Include="src\TcMediaSdk.h">
+      <Filter>media</Filter>
+    </ClInclude>
+    <ClInclude Include="src\TcMediaSdkImpl.h">
+      <Filter>media</Filter>
+    </ClInclude>
+    <ClInclude Include="src\TcRecordRetrievalImpl.h">
+      <Filter>media</Filter>
+    </ClInclude>
+    <ClInclude Include="src\TcUpgradeSdk.h">
+      <Filter>updateSdk</Filter>
+    </ClInclude>
+    <ClInclude Include="src\TcUpgradeSdkImpl.h">
+      <Filter>updateSdk</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ClientChannelStorageRetrieval.h">
+      <Filter>media\storageRetrieval</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ClientRobotStorageRetrieval.h">
+      <Filter>media\storageRetrieval</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ClientStorageRetrievalMgr.h">
+      <Filter>media\storageRetrieval</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ClientConsumer.h">
+      <Filter>media\consumer</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ClientConsumerMgr.h">
+      <Filter>media\consumer</Filter>
+    </ClInclude>
+    <ClInclude Include="src\TcClientSdkImplV2.h">
+      <Filter>system</Filter>
+    </ClInclude>
+    <ClInclude Include="src\TcClientSdk.h">
+      <Filter>system</Filter>
+    </ClInclude>
+    <ClInclude Include="src\SpiderMedia.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ClientMediaSourceMgr.h">
+      <Filter>media\mediaSource</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UsrMediaSdk.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UsrSystemSdk.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UnsVersion.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ClientRobotRetrievalSource.h">
+      <Filter>media\storageRetrieval\v2</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ClientChannelRetrievalSource.h">
+      <Filter>media\storageRetrieval\v2</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\TcLivePreviewImpl.cpp">
+      <Filter>media</Filter>
+    </ClCompile>
+    <ClCompile Include="src\TcMediaSdk.cpp">
+      <Filter>media</Filter>
+    </ClCompile>
+    <ClCompile Include="src\TcMediaSdkImpl.cpp">
+      <Filter>media</Filter>
+    </ClCompile>
+    <ClCompile Include="src\TcRecordRetrievalImpl.cpp">
+      <Filter>media</Filter>
+    </ClCompile>
+    <ClCompile Include="src\TcUpgradeSdk.cpp">
+      <Filter>updateSdk</Filter>
+    </ClCompile>
+    <ClCompile Include="src\TcUpgradeSdkImpl.cpp">
+      <Filter>updateSdk</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ClientChannelStorageRetrieval.cpp">
+      <Filter>media\storageRetrieval</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ClientRobotStorageRetrieval.cpp">
+      <Filter>media\storageRetrieval</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ClientStorageRetrievalMgr.cpp">
+      <Filter>media\storageRetrieval</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ClientConsumer.cpp">
+      <Filter>media\consumer</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ClientConsumerMgr.cpp">
+      <Filter>media\consumer</Filter>
+    </ClCompile>
+    <ClCompile Include="src\TcClientSdkImplV2.cpp">
+      <Filter>system</Filter>
+    </ClCompile>
+    <ClCompile Include="src\TcClientSdk.cpp">
+      <Filter>system</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ClientMediaSourceMgr.cpp">
+      <Filter>media\mediaSource</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SpiderMedia.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UsrSystemSdk.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UsrMediaSdk.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ClientRobotRetrievalSource.cpp">
+      <Filter>media\storageRetrieval\v2</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ClientChannelRetrievalSource.cpp">
+      <Filter>media\storageRetrieval\v2</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

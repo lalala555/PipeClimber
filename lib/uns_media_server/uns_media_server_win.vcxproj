@@ -1,0 +1,148 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{48A85005-D7DA-3C91-BF36-60C62893C2D4}</ProjectGuid>
+    <WindowsTargetPlatformVersion>10.0.17763.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>..\..\win32_lib\</OutDir>
+    <TargetName>UnsMediaServer</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>..\..\win32_lib_r\</OutDir>
+    <TargetName>UnsMediaServer</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>../third_lib/log4cplus/include_win32;../uns_common/include;../uns_common/common;../uns_common/socket;../uns_common/thread;../uns_common/time;../uns_common/command;../uns_common/logger;./src/onvifsdk;./src/onvifProxy;./src;D:/OpenSSL-Win32/include;../live555/BasicUsageEnvironment/include;../live555/groupsock/include;../live555/liveMedia/include;../live555/UsageEnvironment/include;../third_lib/HIKVISION/include</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;_LIB;WITH_OPENSSL;WITH_DOM;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>../uns_common/include;../uns_common/common;../uns_common/socket;../uns_common/thread;../uns_common/time;../uns_common/command;./src/onvifsdk;./src/onvifProxy;./src/include;./src/logger;../log4cplus-1.2.1/include;../live555/BasicUsageEnvironment/include;../live555/groupsock/include;../live555/liveMedia/include;../live555/UsageEnvironment/include</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_LIB;WITH_OPENSSL;WITH_DOM;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="src\AudioCodec.cpp" />
+    <ClCompile Include="src\ChannelStorageRetrieval.cpp" />
+    <ClCompile Include="src\ClientMediaSource.cpp" />
+    <ClCompile Include="src\ClientRobotMediaSource.cpp" />
+    <ClCompile Include="src\H264Helper.cpp" />
+    <ClCompile Include="src\IMediaConsumer.cpp" />
+    <ClCompile Include="src\IMediaSource.cpp" />
+    <ClCompile Include="src\IMediaSourceMgrV2.cpp" />
+    <ClCompile Include="src\IRobotMediaSource.cpp" />
+    <ClCompile Include="src\onvifProxy\dom.c" />
+    <ClCompile Include="src\onvifProxy\duration.c" />
+    <ClCompile Include="src\onvifProxy\mecevp.c" />
+    <ClCompile Include="src\onvifProxy\smdevp.c" />
+    <ClCompile Include="src\onvifProxy\soapC.c" />
+    <ClCompile Include="src\onvifProxy\soapClient.c" />
+    <ClCompile Include="src\onvifProxy\stdsoap2.cpp" />
+    <ClCompile Include="src\onvifProxy\threads.c" />
+    <ClCompile Include="src\onvifProxy\wsaapi.c" />
+    <ClCompile Include="src\onvifProxy\wsseapi.c" />
+    <ClCompile Include="src\onvifsdk\UnsOnvifSdk.cpp" />
+    <ClCompile Include="src\RobotStorageRetrieval.cpp" />
+    <ClCompile Include="src\RTSPMediaSource.cpp" />
+    <ClCompile Include="src\RtspMediaSourceMgrV2.cpp" />
+    <ClCompile Include="src\RtspRobotMediaSource.cpp" />
+    <ClCompile Include="src\RTSPSession.cpp" />
+    <ClCompile Include="src\StorageRetrievalMgr.cpp" />
+    <ClCompile Include="src\MediaConsumerIDMgr.cpp" />
+    <ClCompile Include="src\MockMediaSource.cpp" />
+    <ClCompile Include="src\MockMediaSourceMgr.cpp" />
+    <ClCompile Include="src\RemoteConsumer.cpp" />
+    <ClCompile Include="src\RemoteConsumerMgr.cpp" />
+    <ClCompile Include="src\StorageRetrievalTimer.cpp" />
+    <ClCompile Include="src\TimestampCorrect.cpp" />
+    <ClCompile Include="src\UnsMediaSource.cpp" />
+    <ClCompile Include="src\UnsMediaSourceMgrV2.cpp" />
+    <ClCompile Include="src\UnsPCMAudioSource.cpp" />
+    <ClCompile Include="src\UnsRobotMediaSource.cpp" />
+    <ClCompile Include="src\UnsRTSPClient.cpp" />
+    <ClCompile Include="src\UnsRTSPSink.cpp" />
+    <ClCompile Include="src\uns_rtmp\UnsRtmpSender.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\AudioCodec.h" />
+    <ClInclude Include="src\ChannelStorageRetrieval.h" />
+    <ClInclude Include="src\ClientMediaSource.h" />
+    <ClInclude Include="src\ClientRobotMediaSource.h" />
+    <ClInclude Include="src\H264Helper.h" />
+    <ClInclude Include="src\IMediaBase.h" />
+    <ClInclude Include="src\IMediaConsumer.h" />
+    <ClInclude Include="src\IMediaSource.h" />
+    <ClInclude Include="src\IMediaSourceMgrV2.h" />
+    <ClInclude Include="src\IRobotMediaSource.h" />
+    <ClInclude Include="src\onvifProxy\mecevp.h" />
+    <ClInclude Include="src\onvifProxy\smdevp.h" />
+    <ClInclude Include="src\onvifProxy\soapH.h" />
+    <ClInclude Include="src\onvifProxy\soapStub.h" />
+    <ClInclude Include="src\onvifProxy\stdsoap2.h" />
+    <ClInclude Include="src\onvifProxy\threads.h" />
+    <ClInclude Include="src\onvifProxy\wsaapi.h" />
+    <ClInclude Include="src\onvifProxy\wsdd_nsmap.h" />
+    <ClInclude Include="src\onvifProxy\wsseapi.h" />
+    <ClInclude Include="src\onvifsdk\UnsOnvifSdk.h" />
+    <ClInclude Include="src\RobotStorageRetrieval.h" />
+    <ClInclude Include="src\RTSPClientCommon.h" />
+    <ClInclude Include="src\RTSPMediaSource.h" />
+    <ClInclude Include="src\RtspMediaSourceMgrV2.h" />
+    <ClInclude Include="src\RtspRobotMediaSource.h" />
+    <ClInclude Include="src\RTSPSession.h" />
+    <ClInclude Include="src\StorageRetrievalMgr.h" />
+    <ClInclude Include="src\MediaConsumerIDMgr.h" />
+    <ClInclude Include="src\MockMediaSource.h" />
+    <ClInclude Include="src\MockMediaSourceMgr.h" />
+    <ClInclude Include="src\RemoteConsumer.h" />
+    <ClInclude Include="src\RemoteConsumerMgr.h" />
+    <ClInclude Include="src\StorageRetrievalTimer.h" />
+    <ClInclude Include="src\TimestampCorrect.h" />
+    <ClInclude Include="src\UnsMediaSource.h" />
+    <ClInclude Include="src\UnsMediaSourceMgrV2.h" />
+    <ClInclude Include="src\UnsPCMAudioSource.h" />
+    <ClInclude Include="src\UnsRobotMediaSource.h" />
+    <ClInclude Include="src\UnsRTSPClient.h" />
+    <ClInclude Include="src\UnsRTSPSink.h" />
+    <ClInclude Include="src\uns_rtmp\UnsRtmpSender.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

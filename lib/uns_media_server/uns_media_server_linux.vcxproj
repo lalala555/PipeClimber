@@ -1,0 +1,376 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Dbg_zzp|Win32">
+      <Configuration>Dbg_zzp</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug_arm_cgl|Win32">
+      <Configuration>Debug_arm_cgl</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug_arm_old|Win32">
+      <Configuration>Debug_arm_old</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug_arm_zr|Win32">
+      <Configuration>Debug_arm_zr</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug_arm|Win32">
+      <Configuration>Debug_arm</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug2|Win32">
+      <Configuration>Debug2</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug_pjf|Win32">
+      <Configuration>Debug_pjf</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug_x86_cgl|Win32">
+      <Configuration>Debug_x86_cgl</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug_x86_lrx|Win32">
+      <Configuration>Debug_x86_lrx</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug_x86_zr|Win32">
+      <Configuration>Debug_x86_zr</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug_zr|Win32">
+      <Configuration>Debug_zr</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{6D18C85D-8E0E-4AD7-8D43-D3F87DD812AA}</ProjectGuid>
+    <ProjectName>uns_media_server_linux</ProjectName>
+    <WindowsTargetPlatformVersion>10.0.17763.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Dbg_zzp|Win32'" Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)|$(Platform)'=='Debug_arm|Win32'">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)|$(Platform)'=='Debug2|Win32'">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)|$(Platform)'=='Debug_pjf|Win32'">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)|$(Platform)'=='Debug_zr|Win32'">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_x86_zr|Win32'" Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_x86_lrx|Win32'" Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_x86_cgl|Win32'" Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_arm_zr|Win32'" Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_arm_old|Win32'" Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_arm_cgl|Win32'" Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Label="VisualGDBPackageDefinitions">
+    <ToolchainID>com.sysprogs.toolchain.default-gcc</ToolchainID>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Dbg_zzp|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <NMakeIncludeSearchPath>$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.186\0001\4.8.5;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.186\0001\4.8.5\x86_64-redhat-linux;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.186\0001\4.8.5\backward;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.186\0002\include;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.186\0003\include;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.186\0000\include;.\src;..\uns_common\include;..\uns_common\common;..\uns_common\socket;..\uns_common\thread;..\uns_common\time;..\uns_common\command;..\uns_common\logger;..\third_lib\openssl\include_x86_64;.\src\onvifProxy;.\src\onvifsdk;..\live555\BasicUsageEnvironment\include;..\live555\groupsock\include;..\live555\liveMedia\include;..\live555\UsageEnvironment\include;..\third_lib\librtmp\include;$(NMakeIncludeSearchPath)</NMakeIncludeSearchPath>
+    <NMakeForcedIncludes>$(ProjectDir)\gcc_Debug.h;$(VISUALGDB_DIR)\gcc_compat.h;$(NMakeForcedIncludes)</NMakeForcedIncludes>
+    <NMakeBuildCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /build "$(ProjectPath)" "/solution:$(SolutionPath)" "/config:$(Configuration)" "/platform:$(Platform)"</NMakeBuildCommandLine>
+    <NMakeCleanCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /clean "$(ProjectPath)" "/solution:$(SolutionPath)" "/config:$(Configuration)" "/platform:$(Platform)"</NMakeCleanCommandLine>
+    <NMakeReBuildCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /rebuild "$(ProjectPath)" "/solution:$(SolutionPath)" "/config:$(Configuration)" "/platform:$(Platform)"</NMakeReBuildCommandLine>
+    <NMakeOutput>$(ProjectDir)uns_media_server_linux-Debug.vgdbsettings</NMakeOutput>
+    <IncludePath />
+    <ReferencePath />
+    <LibraryPath />
+    <NMakePreprocessorDefinitions>__VisualGDB_CFG_Debug;$(NMakePreprocessorDefinitions)</NMakePreprocessorDefinitions>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Dbg_zzp|Win32'">
+    <NMakeIncludeSearchPath>$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.142\0005\include\c++\9;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.142\0005\include\c++\9\x86_64-redhat-linux;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.142\0005\include\c++\9\backward;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.142\0004\include;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.142\0002\include;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.142\0005\include;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.142\0000\include;E:\usr\lib\uns_media_server\..\uns_common\include;E:\usr\lib\uns_media_server\..\uns_common\common;E:\usr\lib\uns_media_server\..\uns_common\socket;E:\usr\lib\uns_media_server\..\uns_common\thread;E:\usr\lib\uns_media_server\..\uns_common\time;E:\usr\lib\uns_media_server\..\uns_common\command;E:\usr\lib\uns_media_server\..\uns_common\logger;.\src;E:\usr\lib\uns_media_server\..\third_lib\openssl\include_x86_64;.\src\onvifProxy;.\src\onvifsdk;E:\usr\lib\uns_media_server\..\live555\BasicUsageEnvironment\include;E:\usr\lib\uns_media_server\..\live555\groupsock\include;E:\usr\lib\uns_media_server\..\live555\liveMedia\include;E:\usr\lib\uns_media_server\..\live555\UsageEnvironment\include;E:\usr\lib\uns_media_server\..\third_lib\librtmp\include;E:\usr\lib\uns_media_server\..\third_lib\HIKVISION\include;$(NMakeIncludeSearchPath)</NMakeIncludeSearchPath>
+    <NMakeForcedIncludes>$(ProjectDir)\gcc_Dbg_zzp.h;$(VISUALGDB_DIR)\gcc_compat.h;$(NMakeForcedIncludes)</NMakeForcedIncludes>
+    <NMakeBuildCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /build "$(ProjectPath)" "/solution:$(SolutionPath)"  "/config:$(Configuration)" "/platform:$(Platform)"</NMakeBuildCommandLine>
+    <NMakeCleanCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /clean "$(ProjectPath)" "/solution:$(SolutionPath)"  "/config:$(Configuration)" "/platform:$(Platform)"</NMakeCleanCommandLine>
+    <NMakeReBuildCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /rebuild "$(ProjectPath)" "/solution:$(SolutionPath)"  "/config:$(Configuration)" "/platform:$(Platform)"</NMakeReBuildCommandLine>
+    <NMakeOutput>$(ProjectDir)uns_media_server_linux-Dbg_zzp.vgdbsettings</NMakeOutput>
+    <IncludePath />
+    <ReferencePath />
+    <LibraryPath />
+    <NMakePreprocessorDefinitions>__VisualGDB_CFG_Dbg_zzp;$(NMakePreprocessorDefinitions)</NMakePreprocessorDefinitions>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <NMakePreprocessorDefinitions>__VisualGDB_CFG_Release;$(NMakePreprocessorDefinitions)</NMakePreprocessorDefinitions>
+    <NMakeIncludeSearchPath>$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.186\0001\4.8.5;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.186\0001\4.8.5\x86_64-redhat-linux;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.186\0001\4.8.5\backward;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.186\0002\include;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.186\0003\include;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.186\0000\include;$(NMakeIncludeSearchPath)</NMakeIncludeSearchPath>
+    <NMakeForcedIncludes>$(ProjectDir)\gcc_Release.h;$(VISUALGDB_DIR)\gcc_compat.h;$(NMakeForcedIncludes)</NMakeForcedIncludes>
+    <NMakeBuildCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /build "$(ProjectPath)" "/solution:$(SolutionPath)" "/config:$(Configuration)" "/platform:$(Platform)"</NMakeBuildCommandLine>
+    <NMakeCleanCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /clean "$(ProjectPath)" "/solution:$(SolutionPath)" "/config:$(Configuration)" "/platform:$(Platform)"</NMakeCleanCommandLine>
+    <NMakeReBuildCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /rebuild "$(ProjectPath)" "/solution:$(SolutionPath)" "/config:$(Configuration)" "/platform:$(Platform)"</NMakeReBuildCommandLine>
+    <NMakeOutput>$(ProjectDir)uns_media_server_linux-Release.vgdbsettings</NMakeOutput>
+    <IncludePath />
+    <ReferencePath />
+    <LibraryPath />
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_arm|Win32'">
+    <NMakeBuildCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /build "$(ProjectPath)" "/solution:$(SolutionPath)" "/config:$(Configuration)" "/platform:$(Platform)"</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /rebuild "$(ProjectPath)" "/solution:$(SolutionPath)" "/config:$(Configuration)" "/platform:$(Platform)"</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /clean "$(ProjectPath)" "/solution:$(SolutionPath)" "/config:$(Configuration)" "/platform:$(Platform)"</NMakeCleanCommandLine>
+    <NMakeOutput>$(ProjectDir)uns_media_server_linux-Debug_arm.vgdbsettings</NMakeOutput>
+    <NMakeIncludeSearchPath>$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.186\0007\include\c++\4.7.3;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.186\0007\include\c++\4.7.3\arm-linux-gnueabihf;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.186\0007\include\c++\4.7.3\backward;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.186\0008\include;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.186\0009\include-fixed;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.186\0007\include;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.186\0006\include;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.186\0006\include\arm-linux-gnueabihf;..\uns_common\include;..\uns_common\common;..\uns_common\socket;..\uns_common\thread;..\uns_common\time;..\uns_common\command;..\uns_common\logger;..\log4cplus-1.2.1\include;.\src\include;.\src\onvifProxy;.\src\onvifsdk;..\live555\BasicUsageEnvironment\include;..\live555\groupsock\include;..\live555\liveMedia\include;..\live555\UsageEnvironment\include;$(NMakeIncludeSearchPath)</NMakeIncludeSearchPath>
+    <NMakePreprocessorDefinitions>__VisualGDB_CFG_Debug_arm;$(NMakePreprocessorDefinitions)</NMakePreprocessorDefinitions>
+    <NMakeForcedIncludes>$(ProjectDir)\gcc_Debug_arm.h;$(VISUALGDB_DIR)\gcc_compat.h;$(NMakeForcedIncludes)</NMakeForcedIncludes>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug2|Win32'">
+    <NMakeBuildCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /build "$(ProjectPath)" "/solution:$(SolutionPath)" "/config:$(Configuration)" "/platform:$(Platform)"</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /rebuild "$(ProjectPath)" "/solution:$(SolutionPath)" "/config:$(Configuration)" "/platform:$(Platform)"</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /clean "$(ProjectPath)" "/solution:$(SolutionPath)" "/config:$(Configuration)" "/platform:$(Platform)"</NMakeCleanCommandLine>
+    <NMakeOutput>$(ProjectDir)uns_media_server_linux-Debug2.vgdbsettings</NMakeOutput>
+    <NMakeIncludeSearchPath>$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.186\0001\4.8.5;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.186\0001\4.8.5\x86_64-redhat-linux;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.186\0001\4.8.5\backward;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.186\0002\include;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.186\0003\include;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.186\0000\include;..\uns_common\include;..\uns_common\common;..\uns_common\socket;..\uns_common\thread;..\uns_common\time;..\uns_common\command;.\src\logger;..\log4cplus-1.2.1\include;$(NMakeIncludeSearchPath)</NMakeIncludeSearchPath>
+    <NMakePreprocessorDefinitions>__VisualGDB_CFG_Debug2;$(NMakePreprocessorDefinitions)</NMakePreprocessorDefinitions>
+    <NMakeForcedIncludes>$(ProjectDir)\gcc_Debug2.h;$(VISUALGDB_DIR)\gcc_compat.h;$(NMakeForcedIncludes)</NMakeForcedIncludes>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_pjf|Win32'">
+    <NMakeBuildCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /build "$(ProjectPath)" "/solution:$(SolutionPath)" "/config:$(Configuration)" "/platform:$(Platform)"</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /rebuild "$(ProjectPath)" "/solution:$(SolutionPath)" "/config:$(Configuration)" "/platform:$(Platform)"</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /clean "$(ProjectPath)" "/solution:$(SolutionPath)" "/config:$(Configuration)" "/platform:$(Platform)"</NMakeCleanCommandLine>
+    <NMakeOutput>$(ProjectDir)uns_media_server_linux-Debug_pjf.vgdbsettings</NMakeOutput>
+    <NMakeIncludeSearchPath>$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.191\0001\4.8.5;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.191\0001\4.8.5\x86_64-redhat-linux;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.191\0001\4.8.5\backward;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.191\0002\include;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.191\0003\include;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.191\0000\include;..\uns_common\include;..\uns_common\common;..\uns_common\socket;..\uns_common\thread;..\uns_common\time;..\uns_common\command;.\src\logger;..\log4cplus-1.2.1\include;.\src\include;.\src\onvifProxy;.\src\onvifsdk;..\live555\BasicUsageEnvironment\include;..\live555\groupsock\include;..\live555\liveMedia\include;..\live555\UsageEnvironment\include;..\uns_common\logger;..\third_lib\openssl\include_x86_64;..\third_lib\librtmp\include;$(NMakeIncludeSearchPath)</NMakeIncludeSearchPath>
+    <NMakeForcedIncludes>$(ProjectDir)\gcc_Debug_pjf.h;$(VISUALGDB_DIR)\gcc_compat.h;$(NMakeForcedIncludes)</NMakeForcedIncludes>
+    <NMakePreprocessorDefinitions>__VisualGDB_CFG_Debug_pjf;$(NMakePreprocessorDefinitions)</NMakePreprocessorDefinitions>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_zr|Win32'">
+    <NMakeBuildCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /build "$(ProjectPath)" "/solution:$(SolutionPath)"  "/config:$(Configuration)" "/platform:$(Platform)"</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /rebuild "$(ProjectPath)" "/solution:$(SolutionPath)"  "/config:$(Configuration)" "/platform:$(Platform)"</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /clean "$(ProjectPath)" "/solution:$(SolutionPath)"  "/config:$(Configuration)" "/platform:$(Platform)"</NMakeCleanCommandLine>
+    <NMakeOutput>$(ProjectDir)uns_media_server_linux-Debug_zr.vgdbsettings</NMakeOutput>
+    <NMakeIncludeSearchPath>$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include\c++\5;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include\x86_64-linux-gnu\c++\5;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include\c++\5\backward;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0001\include;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0003\include;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0002\include-fixed;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include\x86_64-linux-gnu;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include;..\uns_common\include;..\uns_common\common;..\uns_common\socket;..\uns_common\thread;..\uns_common\time;..\uns_common\command;..\uns_common\logger;.\src\include;.\src\onvifProxy;.\src\onvifsdk;..\live555\BasicUsageEnvironment\include;..\live555\groupsock\include;..\live555\liveMedia\include;..\live555\UsageEnvironment\include;$(NMakeIncludeSearchPath)</NMakeIncludeSearchPath>
+    <NMakeForcedIncludes>$(ProjectDir)\gcc_Debug_zr.h;$(VISUALGDB_DIR)\gcc_compat.h;$(NMakeForcedIncludes)</NMakeForcedIncludes>
+    <NMakePreprocessorDefinitions>__VisualGDB_CFG_Debug_zr;$(NMakePreprocessorDefinitions)</NMakePreprocessorDefinitions>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_x86_zr|Win32'">
+    <NMakeBuildCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /build "$(ProjectPath)" "/solution:$(SolutionPath)"  "/config:$(Configuration)" "/platform:$(Platform)"</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /rebuild "$(ProjectPath)" "/solution:$(SolutionPath)"  "/config:$(Configuration)" "/platform:$(Platform)"</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /clean "$(ProjectPath)" "/solution:$(SolutionPath)"  "/config:$(Configuration)" "/platform:$(Platform)"</NMakeCleanCommandLine>
+    <NMakeOutput>$(ProjectDir)uns_media_server_linux-Debug_x86_zr.vgdbsettings</NMakeOutput>
+    <NMakeIncludeSearchPath>$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include\c++\5;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include\x86_64-linux-gnu\c++\5;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include\c++\5\backward;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0001\include;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0003\include;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0002\include-fixed;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include\x86_64-linux-gnu;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include;..\uns_common\include;..\uns_common\common;..\uns_common\socket;..\uns_common\thread;..\uns_common\time;..\uns_common\command;..\uns_common\logger;src\include;src\onvifProxy;src\onvifsdk;..\live555\BasicUsageEnvironment\include;..\live555\groupsock\include;..\live555\liveMedia\include;..\live555\UsageEnvironment\include;$(NMakeIncludeSearchPath)</NMakeIncludeSearchPath>
+    <NMakeForcedIncludes>$(ProjectDir)\gcc_Debug_x86_zr.h;$(VISUALGDB_DIR)\gcc_compat.h;$(NMakeForcedIncludes)</NMakeForcedIncludes>
+    <NMakePreprocessorDefinitions>__VisualGDB_CFG_Debug_x86_zr;$(NMakePreprocessorDefinitions)</NMakePreprocessorDefinitions>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_x86_lrx|Win32'">
+    <NMakeBuildCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /build "$(ProjectPath)" "/solution:$(SolutionPath)"  "/config:$(Configuration)" "/platform:$(Platform)"</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /rebuild "$(ProjectPath)" "/solution:$(SolutionPath)"  "/config:$(Configuration)" "/platform:$(Platform)"</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /clean "$(ProjectPath)" "/solution:$(SolutionPath)"  "/config:$(Configuration)" "/platform:$(Platform)"</NMakeCleanCommandLine>
+    <NMakeOutput>$(ProjectDir)uns_media_server_linux-Debug_x86_lrx.vgdbsettings</NMakeOutput>
+    <NMakeIncludeSearchPath>$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include\c++\5;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include\x86_64-linux-gnu\c++\5;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include\c++\5\backward;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0001\include;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0003\include;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0002\include-fixed;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include\x86_64-linux-gnu;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include;..\uns_common\include;..\uns_common\common;..\uns_common\socket;..\uns_common\thread;..\uns_common\time;..\uns_common\command;..\uns_common\logger;src\include;src\onvifProxy;src\onvifsdk;..\live555\BasicUsageEnvironment\include;..\live555\groupsock\include;..\live555\liveMedia\include;..\live555\UsageEnvironment\include;$(NMakeIncludeSearchPath)</NMakeIncludeSearchPath>
+    <NMakeForcedIncludes>$(ProjectDir)\gcc_Debug_x86_lrx.h;$(VISUALGDB_DIR)\gcc_compat.h;$(NMakeForcedIncludes)</NMakeForcedIncludes>
+    <NMakePreprocessorDefinitions>__VisualGDB_CFG_Debug_x86_lrx;$(NMakePreprocessorDefinitions)</NMakePreprocessorDefinitions>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_x86_cgl|Win32'">
+    <NMakeBuildCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /build "$(ProjectPath)" "/solution:$(SolutionPath)"  "/config:$(Configuration)" "/platform:$(Platform)"</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /rebuild "$(ProjectPath)" "/solution:$(SolutionPath)"  "/config:$(Configuration)" "/platform:$(Platform)"</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /clean "$(ProjectPath)" "/solution:$(SolutionPath)"  "/config:$(Configuration)" "/platform:$(Platform)"</NMakeCleanCommandLine>
+    <NMakeOutput>$(ProjectDir)uns_media_server_linux-Debug_x86_cgl.vgdbsettings</NMakeOutput>
+    <NMakeIncludeSearchPath>$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include\c++\5;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include\x86_64-linux-gnu\c++\5;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include\c++\5\backward;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0001\include;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0003\include;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0002\include-fixed;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include\x86_64-linux-gnu;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include;..\uns_common\include;..\uns_common\common;..\uns_common\socket;..\uns_common\thread;..\uns_common\time;..\uns_common\command;..\uns_common\logger;src\include;src\onvifProxy;src\onvifsdk;..\live555\BasicUsageEnvironment\include;..\live555\groupsock\include;..\live555\liveMedia\include;..\live555\UsageEnvironment\include;$(NMakeIncludeSearchPath)</NMakeIncludeSearchPath>
+    <NMakeForcedIncludes>$(ProjectDir)\gcc_Debug_x86_cgl.h;$(VISUALGDB_DIR)\gcc_compat.h;$(NMakeForcedIncludes)</NMakeForcedIncludes>
+    <NMakePreprocessorDefinitions>__VisualGDB_CFG_Debug_x86_cgl;$(NMakePreprocessorDefinitions)</NMakePreprocessorDefinitions>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_arm_zr|Win32'">
+    <NMakeBuildCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /build "$(ProjectPath)" "/solution:$(SolutionPath)"  "/config:$(Configuration)" "/platform:$(Platform)"</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /rebuild "$(ProjectPath)" "/solution:$(SolutionPath)"  "/config:$(Configuration)" "/platform:$(Platform)"</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /clean "$(ProjectPath)" "/solution:$(SolutionPath)"  "/config:$(Configuration)" "/platform:$(Platform)"</NMakeCleanCommandLine>
+    <NMakeOutput>$(ProjectDir)uns_media_server_linux-Debug_arm_zr.vgdbsettings</NMakeOutput>
+    <NMakeIncludeSearchPath>$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include\c++\5;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include\x86_64-linux-gnu\c++\5;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include\c++\5\backward;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0001\include;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0003\include;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0002\include-fixed;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include\x86_64-linux-gnu;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include;..\log4cplus\include;..\uns_common\include;..\uns_common\common;..\uns_common\socket;..\uns_common\thread;..\uns_common\time;..\uns_common\command;..\uns_common\logger;..\openssl\include_arm5.3;.\src\onvifProxy;.\src\onvifsdk;..\live555\BasicUsageEnvironment\include;..\live555\groupsock\include;..\live555\liveMedia\include;..\live555\UsageEnvironment\include;$(NMakeIncludeSearchPath)</NMakeIncludeSearchPath>
+    <NMakeForcedIncludes>$(ProjectDir)\gcc_Debug_arm_zr.h;$(VISUALGDB_DIR)\gcc_compat.h;$(NMakeForcedIncludes)</NMakeForcedIncludes>
+    <NMakePreprocessorDefinitions>__VisualGDB_CFG_Debug_arm_zr;$(NMakePreprocessorDefinitions)</NMakePreprocessorDefinitions>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_arm_old|Win32'">
+    <NMakeBuildCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /build "$(ProjectPath)" "/solution:$(SolutionPath)"  "/config:$(Configuration)" "/platform:$(Platform)"</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /rebuild "$(ProjectPath)" "/solution:$(SolutionPath)"  "/config:$(Configuration)" "/platform:$(Platform)"</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /clean "$(ProjectPath)" "/solution:$(SolutionPath)"  "/config:$(Configuration)" "/platform:$(Platform)"</NMakeCleanCommandLine>
+    <NMakeOutput>$(ProjectDir)uns_media_server_linux-Debug_arm_old.vgdbsettings</NMakeOutput>
+    <NMakeIncludeSearchPath>$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include\c++\5;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include\x86_64-linux-gnu\c++\5;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include\c++\5\backward;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0001\include;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0003\include;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0002\include-fixed;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include\x86_64-linux-gnu;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.39\0000\include;..\log4cplus\include;..\uns_common\include;..\uns_common\common;..\uns_common\socket;..\uns_common\thread;..\uns_common\time;..\uns_common\command;..\uns_common\logger;..\openssl\include_arm5.3;src\onvifProxy;src\onvifsdk;..\live555\BasicUsageEnvironment\include;..\live555\groupsock\include;..\live555\liveMedia\include;..\live555\UsageEnvironment\include;$(NMakeIncludeSearchPath)</NMakeIncludeSearchPath>
+    <NMakeForcedIncludes>$(ProjectDir)\gcc_Debug_arm_old.h;$(VISUALGDB_DIR)\gcc_compat.h;$(NMakeForcedIncludes)</NMakeForcedIncludes>
+    <NMakePreprocessorDefinitions>__VisualGDB_CFG_Debug_arm_old;$(NMakePreprocessorDefinitions)</NMakePreprocessorDefinitions>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_arm_cgl|Win32'">
+    <NMakeBuildCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /build "$(ProjectPath)" "/solution:$(SolutionPath)"  "/config:$(Configuration)" "/platform:$(Platform)"</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /rebuild "$(ProjectPath)" "/solution:$(SolutionPath)"  "/config:$(Configuration)" "/platform:$(Platform)"</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>"$(VISUALGDB_DIR)\VisualGDB.exe" /clean "$(ProjectPath)" "/solution:$(SolutionPath)"  "/config:$(Configuration)" "/platform:$(Platform)"</NMakeCleanCommandLine>
+    <NMakeOutput>$(ProjectDir)uns_media_server_linux-Debug_arm_cgl.vgdbsettings</NMakeOutput>
+    <NMakeIncludeSearchPath>$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.107\0000\include\c++\5;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.107\0000\include\x86_64-linux-gnu\c++\5;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.107\0000\include\c++\5\backward;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.107\0001\include;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.107\0003\include;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.107\0002\include-fixed;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.107\0000\include\x86_64-linux-gnu;$(LOCALAPPDATA)\VisualGDB\RemoteSourceCache\192.168.1.107\0000\include;E:\work\code\usr\lib\uns_media_server\..\log4cplus\include;E:\work\code\usr\lib\uns_media_server\..\uns_common\include;E:\work\code\usr\lib\uns_media_server\..\uns_common\common;E:\work\code\usr\lib\uns_media_server\..\uns_common\socket;E:\work\code\usr\lib\uns_media_server\..\uns_common\thread;E:\work\code\usr\lib\uns_media_server\..\uns_common\time;E:\work\code\usr\lib\uns_media_server\..\uns_common\command;E:\work\code\usr\lib\uns_media_server\..\uns_common\logger;.\src\include;.\src\onvifProxy;.\src\onvifsdk;E:\work\code\usr\lib\uns_media_server\..\live555\BasicUsageEnvironment\include;E:\work\code\usr\lib\uns_media_server\..\live555\groupsock\include;E:\work\code\usr\lib\uns_media_server\..\live555\liveMedia\include;E:\work\code\usr\lib\uns_media_server\..\live555\UsageEnvironment\include;E:\work\code\usr\lib\uns_media_server\..\openssl\include_arm5.3;$(NMakeIncludeSearchPath)</NMakeIncludeSearchPath>
+    <NMakeForcedIncludes>$(ProjectDir)\gcc_Debug_arm_cgl.h;$(VISUALGDB_DIR)\gcc_compat.h;$(NMakeForcedIncludes)</NMakeForcedIncludes>
+    <NMakePreprocessorDefinitions>__VisualGDB_CFG_Debug_arm_cgl;$(NMakePreprocessorDefinitions)</NMakePreprocessorDefinitions>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <None Include="Debug_arm.mak" />
+    <None Include="debug.mak" />
+    <None Include="debug2.mak" />
+    <None Include="debug_pjf.mak" />
+    <None Include="debug_zr.mak" />
+    <None Include="Makefile" />
+    <None Include="release.mak" />
+    <None Include="uns_media_server_linux-Debug.vgdbsettings" />
+    <None Include="uns_media_server_linux-Release.vgdbsettings" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\AudioCodec.cpp" />
+    <ClCompile Include="src\ChannelStorageRetrieval.cpp" />
+    <ClCompile Include="src\ClientMediaSource.cpp" />
+    <ClCompile Include="src\ClientRobotMediaSource.cpp" />
+    <ClCompile Include="src\H264Helper.cpp" />
+    <ClCompile Include="src\IMediaConsumer.cpp" />
+    <ClCompile Include="src\IMediaSource.cpp" />
+    <ClCompile Include="src\IMediaSourceMgrV2.cpp" />
+    <ClCompile Include="src\IRobotMediaSource.cpp" />
+    <ClCompile Include="src\MediaConsumerIDMgr.cpp" />
+    <ClCompile Include="src\MockMediaSource.cpp" />
+    <ClCompile Include="src\MockMediaSourceMgr.cpp" />
+    <ClCompile Include="src\MockRobotMediaSource.cpp" />
+    <ClCompile Include="src\onvifProxy\dom.c" />
+    <ClCompile Include="src\onvifProxy\duration.c" />
+    <ClCompile Include="src\onvifProxy\mecevp.c" />
+    <ClCompile Include="src\onvifProxy\smdevp.c" />
+    <ClCompile Include="src\onvifProxy\soapC.c" />
+    <ClCompile Include="src\onvifProxy\soapClient.c" />
+    <ClCompile Include="src\onvifProxy\stdsoap2.c" />
+    <ClCompile Include="src\onvifProxy\threads.c" />
+    <ClCompile Include="src\onvifProxy\wsaapi.c" />
+    <ClCompile Include="src\onvifProxy\wsseapi.c" />
+    <ClCompile Include="src\onvifsdk\UnsOnvifSdk.cpp" />
+    <ClCompile Include="src\ProxyRobotSnapshotConsumer.cpp" />
+    <ClCompile Include="src\ProxyRobotSnapshotConsumerMgr.cpp" />
+    <ClCompile Include="src\RemoteConsumerMgr.cpp" />
+    <ClCompile Include="src\RemoteConsumer.cpp" />
+    <ClCompile Include="src\ProxySnapshotConsumer.cpp" />
+    <ClCompile Include="src\RobotStorageRetrieval.cpp" />
+    <ClCompile Include="src\RTSPMediaSource.cpp" />
+    <ClCompile Include="src\RtspMediaSourceMgrV2.cpp" />
+    <ClCompile Include="src\RtspRobotMediaSource.cpp" />
+    <ClCompile Include="src\RTSPSession.cpp" />
+    <ClCompile Include="src\StorageRetrievalMgr.cpp" />
+    <ClCompile Include="src\StorageRetrievalTimer.cpp" />
+    <ClCompile Include="src\TimestampCorrect.cpp" />
+    <ClCompile Include="src\UnsMediaSource.cpp" />
+    <ClCompile Include="src\UnsMediaSourceMgrV2.cpp" />
+    <ClCompile Include="src\UnsPCMAudioSource.cpp" />
+    <ClCompile Include="src\UnsRobotMediaSource.cpp" />
+    <ClCompile Include="src\UnsRTSPClient.cpp" />
+    <ClCompile Include="src\UnsRTSPSink.cpp" />
+    <ClCompile Include="src\uns_rtmp\UnsRtmpSender.cpp" />
+    <None Include="debug_x86_zr.mak" />
+    <None Include="debug_arm_zr.mak" />
+    <None Include="debug_arm_cgl.mak" />
+    <None Include="debug_arm_old.mak" />
+    <None Include="debug_x86_cgl.mak" />
+    <None Include="debug_x86_lrx.mak" />
+    <None Include="dbg_zzp.mak" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\AudioCodec.h" />
+    <ClInclude Include="src\ChannelStorageRetrieval.h" />
+    <ClInclude Include="src\ClientMediaSource.h" />
+    <ClInclude Include="src\ClientRobotMediaSource.h" />
+    <ClInclude Include="src\H264Helper.h" />
+    <ClInclude Include="src\IMediaBase.h" />
+    <ClInclude Include="src\IMediaConsumer.h" />
+    <ClInclude Include="src\IMediaSource.h" />
+    <ClInclude Include="src\IMediaSourceMgrV2.h" />
+    <ClInclude Include="src\IRobotMediaSource.h" />
+    <ClInclude Include="src\MediaConsumerIDMgr.h" />
+    <ClInclude Include="src\MockMediaSource.h" />
+    <ClInclude Include="src\MockMediaSourceMgr.h" />
+    <ClInclude Include="src\MockRobotMediaSource.h" />
+    <ClInclude Include="src\onvifProxy\mecevp.h" />
+    <ClInclude Include="src\onvifProxy\smdevp.h" />
+    <ClInclude Include="src\onvifProxy\soapH.h" />
+    <ClInclude Include="src\onvifProxy\soapStub.h" />
+    <ClInclude Include="src\onvifProxy\stdsoap2.h" />
+    <ClInclude Include="src\onvifProxy\threads.h" />
+    <ClInclude Include="src\onvifProxy\wsaapi.h" />
+    <ClInclude Include="src\onvifProxy\wsdd_nsmap.h" />
+    <ClInclude Include="src\onvifProxy\wsseapi.h" />
+    <ClInclude Include="src\onvifsdk\UnsOnvifSdk.h" />
+    <ClInclude Include="src\ProxyRobotSnapshotConsumer.h" />
+    <ClInclude Include="src\ProxyRobotSnapshotConsumerMgr.h" />
+    <ClInclude Include="src\RemoteConsumerMgr.h" />
+    <ClInclude Include="src\RemoteConsumer.h" />
+    <ClInclude Include="src\ProxySnapshotConsumer.h" />
+    <ClInclude Include="src\RobotStorageRetrieval.h" />
+    <ClInclude Include="src\RTSPClientCommon.h" />
+    <ClInclude Include="src\RTSPMediaSource.h" />
+    <ClInclude Include="src\RtspMediaSourceMgrV2.h" />
+    <ClInclude Include="src\RtspRobotMediaSource.h" />
+    <ClInclude Include="src\RTSPSession.h" />
+    <ClInclude Include="src\StorageRetrievalMgr.h" />
+    <ClInclude Include="src\StorageRetrievalTimer.h" />
+    <ClInclude Include="src\TimestampCorrect.h" />
+    <ClInclude Include="src\UnsMediaSource.h" />
+    <ClInclude Include="src\UnsMediaSourceMgrV2.h" />
+    <ClInclude Include="src\UnsPCMAudioSource.h" />
+    <ClInclude Include="src\UnsRobotMediaSource.h" />
+    <ClInclude Include="src\UnsRTSPClient.h" />
+    <ClInclude Include="src\UnsRTSPSink.h" />
+    <ClInclude Include="src\uns_rtmp\UnsRtmpSender.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -1,0 +1,556 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MediaManager</class>
+ <widget class="QDialog" name="MediaManager">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1630</width>
+    <height>941</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string notr="true"/>
+  </property>
+  <property name="styleSheet">
+   <string notr="true"/>
+  </property>
+  <property name="modal">
+   <bool>true</bool>
+  </property>
+  <widget class="QPushButton" name="CloseBtn">
+   <property name="geometry">
+    <rect>
+     <x>1568</x>
+     <y>17</y>
+     <width>30</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <property name="focusPolicy">
+    <enum>Qt::NoFocus</enum>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="flat">
+    <bool>false</bool>
+   </property>
+  </widget>
+  <widget class="QLabel" name="MediaListLab">
+   <property name="geometry">
+    <rect>
+     <x>13</x>
+     <y>87</y>
+     <width>181</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>媒体文件列表</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="SwitchVideoDataBtn">
+   <property name="geometry">
+    <rect>
+     <x>205</x>
+     <y>81</y>
+     <width>95</width>
+     <height>32</height>
+    </rect>
+   </property>
+   <property name="focusPolicy">
+    <enum>Qt::NoFocus</enum>
+   </property>
+   <property name="text">
+    <string>视频</string>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="SwitchPhotoDataBtn">
+   <property name="geometry">
+    <rect>
+     <x>300</x>
+     <y>81</y>
+     <width>95</width>
+     <height>32</height>
+    </rect>
+   </property>
+   <property name="focusPolicy">
+    <enum>Qt::NoFocus</enum>
+   </property>
+   <property name="text">
+    <string>图片</string>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="SortWayComboBox">
+   <property name="geometry">
+    <rect>
+     <x>430</x>
+     <y>81</y>
+     <width>100</width>
+     <height>32</height>
+    </rect>
+   </property>
+   <property name="focusPolicy">
+    <enum>Qt::NoFocus</enum>
+   </property>
+   <item>
+    <property name="text">
+     <string>时间正序</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>时间倒序</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>首字母正序</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>首字母倒序</string>
+    </property>
+   </item>
+  </widget>
+  <widget class="QPushButton" name="ResetBtn">
+   <property name="geometry">
+    <rect>
+     <x>1490</x>
+     <y>81</y>
+     <width>95</width>
+     <height>32</height>
+    </rect>
+   </property>
+   <property name="focusPolicy">
+    <enum>Qt::NoFocus</enum>
+   </property>
+   <property name="text">
+    <string>重置</string>
+   </property>
+  </widget>
+  <widget class="QStackedWidget" name="DataStackedWidget">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>170</y>
+     <width>1590</width>
+     <height>700</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <widget class="QWidget" name="VideoPage">
+    <widget class="QListWidget" name="VideoDataList">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>0</y>
+       <width>1590</width>
+       <height>700</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="verticalScrollBarPolicy">
+      <enum>Qt::ScrollBarAsNeeded</enum>
+     </property>
+     <property name="horizontalScrollBarPolicy">
+      <enum>Qt::ScrollBarAlwaysOff</enum>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="ImagePage">
+    <widget class="QListWidget" name="ImageDataList">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>0</y>
+       <width>1590</width>
+       <height>700</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="horizontalScrollBarPolicy">
+      <enum>Qt::ScrollBarAlwaysOff</enum>
+     </property>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QLabel" name="TitleLabel">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1630</width>
+     <height>64</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="BottomLabel">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>886</y>
+     <width>1630</width>
+     <height>55</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="MediaManagerLab">
+   <property name="geometry">
+    <rect>
+     <x>33</x>
+     <y>22</y>
+     <width>220</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>媒体管理</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="SearchLEdit">
+   <property name="geometry">
+    <rect>
+     <x>846</x>
+     <y>81</y>
+     <width>280</width>
+     <height>32</height>
+    </rect>
+   </property>
+   <property name="focusPolicy">
+    <enum>Qt::ClickFocus</enum>
+   </property>
+   <property name="inputMask">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string notr="true"/>
+   </property>
+   <property name="placeholderText">
+    <string>请输入关键字</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="DateLEdit">
+   <property name="geometry">
+    <rect>
+     <x>1170</x>
+     <y>81</y>
+     <width>280</width>
+     <height>32</height>
+    </rect>
+   </property>
+   <property name="focusPolicy">
+    <enum>Qt::ClickFocus</enum>
+   </property>
+   <property name="inputMask">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string notr="true"/>
+   </property>
+   <property name="readOnly">
+    <bool>true</bool>
+   </property>
+   <property name="placeholderText">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="SearchBtn">
+   <property name="geometry">
+    <rect>
+     <x>1100</x>
+     <y>85</y>
+     <width>24</width>
+     <height>24</height>
+    </rect>
+   </property>
+   <property name="focusPolicy">
+    <enum>Qt::NoFocus</enum>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="DateBtn">
+   <property name="geometry">
+    <rect>
+     <x>1420</x>
+     <y>85</y>
+     <width>24</width>
+     <height>24</height>
+    </rect>
+   </property>
+   <property name="focusPolicy">
+    <enum>Qt::NoFocus</enum>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QWidget" name="TableHead" native="true">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>125</y>
+     <width>1590</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <widget class="QCheckBox" name="AllCheck">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>10</y>
+      <width>20</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="focusPolicy">
+     <enum>Qt::NoFocus</enum>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string notr="true"/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="FileNameLab">
+    <property name="geometry">
+     <rect>
+      <x>190</x>
+      <y>0</y>
+      <width>400</width>
+      <height>40</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>文件名.格式</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="ModifiedDateLab">
+    <property name="geometry">
+     <rect>
+      <x>590</x>
+      <y>0</y>
+      <width>200</width>
+      <height>40</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>修改日期</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="FounderLab">
+    <property name="geometry">
+     <rect>
+      <x>790</x>
+      <y>0</y>
+      <width>120</width>
+      <height>40</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>创建人</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="FileSizeLab">
+    <property name="geometry">
+     <rect>
+      <x>1160</x>
+      <y>0</y>
+      <width>100</width>
+      <height>40</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>大小</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="ProjectInfoLab">
+    <property name="geometry">
+     <rect>
+      <x>910</x>
+      <y>0</y>
+      <width>250</width>
+      <height>40</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>项目信息</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="OperateLab">
+    <property name="geometry">
+     <rect>
+      <x>1260</x>
+      <y>0</y>
+      <width>300</width>
+      <height>40</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>操作</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QLabel" name="BgLab">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>64</y>
+     <width>1630</width>
+     <height>822</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QWidget" name="PageWidget" native="true">
+   <property name="geometry">
+    <rect>
+     <x>669</x>
+     <y>890</y>
+     <width>311</width>
+     <height>40</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="AllDeleteBtn">
+   <property name="geometry">
+    <rect>
+     <x>565</x>
+     <y>81</y>
+     <width>100</width>
+     <height>32</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>批量删除</string>
+   </property>
+  </widget>
+  <widget class="QCalendarWidget" name="calendarWidget">
+   <property name="geometry">
+    <rect>
+     <x>1170</x>
+     <y>113</y>
+     <width>281</width>
+     <height>197</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="VideoSortWayCBox">
+   <property name="geometry">
+    <rect>
+     <x>430</x>
+     <y>81</y>
+     <width>100</width>
+     <height>32</height>
+    </rect>
+   </property>
+   <property name="focusPolicy">
+    <enum>Qt::NoFocus</enum>
+   </property>
+   <item>
+    <property name="text">
+     <string>时间正序</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>时间倒序</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>首字母正序</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>首字母倒序</string>
+    </property>
+   </item>
+  </widget>
+  <zorder>BgLab</zorder>
+  <zorder>MediaListLab</zorder>
+  <zorder>SwitchVideoDataBtn</zorder>
+  <zorder>SwitchPhotoDataBtn</zorder>
+  <zorder>SortWayComboBox</zorder>
+  <zorder>ResetBtn</zorder>
+  <zorder>DataStackedWidget</zorder>
+  <zorder>BottomLabel</zorder>
+  <zorder>TitleLabel</zorder>
+  <zorder>CloseBtn</zorder>
+  <zorder>MediaManagerLab</zorder>
+  <zorder>SearchLEdit</zorder>
+  <zorder>DateLEdit</zorder>
+  <zorder>SearchBtn</zorder>
+  <zorder>DateBtn</zorder>
+  <zorder>TableHead</zorder>
+  <zorder>PageWidget</zorder>
+  <zorder>AllDeleteBtn</zorder>
+  <zorder>calendarWidget</zorder>
+  <zorder>VideoSortWayCBox</zorder>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

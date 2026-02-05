@@ -1,0 +1,185 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source files">
+      <UniqueIdentifier>{9a4219e3-0ebe-496b-9b7b-b0caa8964ef0}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header files">
+      <UniqueIdentifier>{264c74e1-447a-4ad9-b7e5-895cc9fb36c7}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource files">
+      <UniqueIdentifier>{1064cb54-e129-402b-99b3-d5d4158565e5}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav</Extensions>
+    </Filter>
+    <Filter Include="Make files">
+      <UniqueIdentifier>{7c0ff82a-0818-496d-a305-e833d922afa0}</UniqueIdentifier>
+      <Extensions>*.mak</Extensions>
+    </Filter>
+    <Filter Include="VisualGDB settings">
+      <UniqueIdentifier>{43cf9850-0eb5-47de-8642-56b2dfd5e59e}</UniqueIdentifier>
+      <Extensions>*.vgdbsettings</Extensions>
+    </Filter>
+    <Filter Include="include">
+      <UniqueIdentifier>{93e62566-90bd-4fcd-8a0b-b54ee1f5f062}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\hydf">
+      <UniqueIdentifier>{deebed0d-23e0-48d3-8368-66b4a5dce0af}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="code">
+      <UniqueIdentifier>{10004242-e113-4665-8e27-126c6437cf45}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="code\robotsdk">
+      <UniqueIdentifier>{c2c266ff-723a-4d72-89d2-7ab7e86cfa37}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="code\media">
+      <UniqueIdentifier>{d46f6db4-8b0a-498b-afeb-0c7bb5889881}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="code\thermal">
+      <UniqueIdentifier>{18fa8627-4e60-4f50-b590-a1c0d722898f}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Makefile" />
+    <None Include="debug.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="release.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="uns_sdk_linux-Debug.vgdbsettings" />
+    <None Include="uns_sdk_linux-Release.vgdbsettings" />
+    <None Include="debug2.mak" />
+    <None Include="debug_pjf.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="Debug_arm.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="debug_zr.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="debug_x86_zr.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="debug_arm_zr.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="debug_arm_cgl.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="debug_arm_old.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="debug_x86_cgl.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="debug_x86_lrx.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="dbg_zzp.mak">
+      <Filter>Make files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="include\hydf\CommandError.h">
+      <Filter>include\hydf</Filter>
+    </ClInclude>
+    <ClInclude Include="include\hydf\DbError.h">
+      <Filter>include\hydf</Filter>
+    </ClInclude>
+    <ClInclude Include="include\hydf\DeviceAccessProxyType.h">
+      <Filter>include\hydf</Filter>
+    </ClInclude>
+    <ClInclude Include="include\hydf\DomainConst.h">
+      <Filter>include\hydf</Filter>
+    </ClInclude>
+    <ClInclude Include="include\hydf\GeneralError.h">
+      <Filter>include\hydf</Filter>
+    </ClInclude>
+    <ClInclude Include="include\hydf\IOError.h">
+      <Filter>include\hydf</Filter>
+    </ClInclude>
+    <ClInclude Include="include\hydf\NetworkIOError.h">
+      <Filter>include\hydf</Filter>
+    </ClInclude>
+    <ClInclude Include="include\hydf\NvdcDll.h">
+      <Filter>include\hydf</Filter>
+    </ClInclude>
+    <ClInclude Include="include\hydf\SN_Struct.h">
+      <Filter>include\hydf</Filter>
+    </ClInclude>
+    <ClInclude Include="include\hydf\SNError.h">
+      <Filter>include\hydf</Filter>
+    </ClInclude>
+    <ClInclude Include="include\hydf\SNPlatOS.h">
+      <Filter>include\hydf</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ThermalDataCollector.h">
+      <Filter>code\robotsdk</Filter>
+    </ClInclude>
+    <ClInclude Include="src\RobotSdk.h">
+      <Filter>code\robotsdk</Filter>
+    </ClInclude>
+    <ClInclude Include="src\RobotMsgHandler.h">
+      <Filter>code\robotsdk</Filter>
+    </ClInclude>
+    <ClInclude Include="src\RobotSdkImpl.h">
+      <Filter>code\robotsdk</Filter>
+    </ClInclude>
+    <ClInclude Include="src\RobotRemoteConsumerMgr.h">
+      <Filter>code\media</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UploadTourReportSession.h">
+      <Filter>code\robotsdk</Filter>
+    </ClInclude>
+    <ClInclude Include="src\media\RobotSnapshotConsumerMgr.h">
+      <Filter>code\media</Filter>
+    </ClInclude>
+    <ClInclude Include="src\HydfSdk.h">
+      <Filter>code\thermal</Filter>
+    </ClInclude>
+    <ClInclude Include="src\media\RobotMediaProxy.h">
+      <Filter>code\media</Filter>
+    </ClInclude>
+    <ClInclude Include="src\media\RobotSnapshotConsumer.h">
+      <Filter>code\media</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UnsVersion.h">
+      <Filter>Header files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\ThermalDataCollector.cpp">
+      <Filter>code\robotsdk</Filter>
+    </ClCompile>
+    <ClCompile Include="src\RobotSdk.cpp">
+      <Filter>code\robotsdk</Filter>
+    </ClCompile>
+    <ClCompile Include="src\RobotMsgHandler.cpp">
+      <Filter>code\robotsdk</Filter>
+    </ClCompile>
+    <ClCompile Include="src\RobotSdkImpl.cpp">
+      <Filter>code\robotsdk</Filter>
+    </ClCompile>
+    <ClCompile Include="src\media\RobotRemoteConsumerMgr.cpp">
+      <Filter>code\media</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UploadTourReportSession.cpp">
+      <Filter>code\robotsdk</Filter>
+    </ClCompile>
+    <ClCompile Include="src\media\RobotSnapshotConsumerMgr.cpp">
+      <Filter>code\media</Filter>
+    </ClCompile>
+    <ClCompile Include="src\HydfSdk.cpp">
+      <Filter>code\thermal</Filter>
+    </ClCompile>
+    <ClCompile Include="src\media\RobotMediaProxy.cpp">
+      <Filter>code\media</Filter>
+    </ClCompile>
+    <ClCompile Include="src\media\RobotSnapshotConsumer.cpp">
+      <Filter>code\media</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,438 @@
+syntax = "proto3";
+
+package Srod.Device;
+
+//资源操作类型枚举
+enum OPERATION_TYPE{
+    OP_GET                                            = 0;    //读取
+    OP_SET                                            = 1;    //设置
+}
+
+//设备信息
+message DeviceInfo{
+    string device_type                                = 1;    //设备类型,Digital/Analog/Analog_Old
+	string device_model                               = 2;    //设备型号(仅限模拟） SD9100A/SD9200A/SD9200C/SD9300A/SD9300E（小车控制指令由收线车发送）S300FHD(小车控制指令由小车发送）
+    string cable_car_ip                               = 3;    //线车ip
+    int32 cable_car_port                              = 4;    //线车端口
+    string car_ip                                     = 5;    //车体ip
+    int32 car_port                                    = 6;    //车体端口
+    string ptz_ip                                     = 7;    //云台ip
+    int32 ptz_port                                    = 8;    //云台端口
+    string front_camera_ip                            = 9;    //前摄像机ip
+    int32 front_camera_port                           = 10;   //前摄像机端口
+    string front_camera_username                      = 11;   //前摄像机用户名
+    string front_camera_password                      = 12;   //前摄像机密码
+    string back_camera_ip                             = 13;   //后摄像机ip
+    int32 back_camera_port                            = 14;   //后摄像机端口
+    string back_camera_username                       = 15;   //后摄像机用户名
+    string back_camera_password                       = 16;   //后摄像机密码
+    string cable_car_com                              = 17;   //线车串口
+    int32 cable_car_baudrate                          = 18;   //线车串口波特率
+    string car_com                                    = 19;   //车体云台串口
+    int32 car_baudrate                                = 20;   //车体云台串口波特率
+    string joystick_com                               = 21;   //遥控盒/摇杆串口
+    int32 joystick_baudrate                           = 22;   //遥控盒/摇杆串口波特率
+	string ptz_type                                   = 23;   //机头类型（仅限数字）（SD1090，SD1050）
+}
+
+//线车控制类型定义
+enum CABLE_CAR_CTRL{
+    CABLE_CAR_CTRL_POWER_OFF                          = 0;    //电源关
+    CABLE_CAR_CTRL_POWER_ON                           = 1;    //电源开
+    CABLE_CAR_CTRL_CLEAR_METER                        = 2;    //记米清零
+    CABLE_CAR_CTRL_STOP                               = 3;    //停止收放线
+    CABLE_CAR_CTRL_RELEASE                            = 4;    //放线
+    CABLE_CAR_CTRL_TAKEBACK                           = 5;    //收线
+    CABLE_CAR_CTRL_MOVE_STOP                          = 6;    //停止运动
+    CABLE_CAR_CTRL_MOVE_FORWARD                       = 7;    //前进
+    CABLE_CAR_CTRL_MOVE_BACKWARD                      = 8;    //后退
+    CABLE_CAR_CTRL_MOVE_LEFT                          = 9;    //左转
+    CABLE_CAR_CTRL_MOVE_RIGHT                         = 10;   //右转
+    CABLE_CAR_CTRL_STOP_AUTO_TAKEBACK                 = 11;   //停止自动收线
+    CABLE_CAR_CTRL_AUTO_TAKEBACK                      = 12;   //自动收线
+    CABLE_CAR_CTRL_AUTO_TAKEBACK_GEAR                 = 13;   //自动收线档位
+	CABLE_CAR_CTRL_LOCK_OFF                           = 14;    //解锁
+    CABLE_CAR_CTRL_LOCK_ON                            = 15;    //上锁
+	CABLE_CAR_CTRL_LOCK_ON_TIME                       = 16;    //设置上锁时间
+	CABLE_CAR_CTRL_ELECTRIC                           = 17;    //设置辅助放线
+	CABLE_CAR_CTRL_SET_PULL                           = 18;    //设置辅助放线
+}
+
+//线车控制参数
+message CableCarCtrlParam{
+    CABLE_CAR_CTRL type                               = 1;    //控制类型
+    repeated int32 params                             = 2;    //参数，视type而定
+}
+
+//线车属性
+enum CABLE_CAR_ATTRIBUTE{
+    CABLE_CAR_ATTR_ALL                                = 0;    //所有字段
+    CABLE_CAR_ATTR_MANUFACTURER                       = 1;    //厂家
+    CABLE_CAR_ATTR_PRODUCT_MODEL                      = 2;    //产品型号
+    CABLE_CAR_ATTR_PRODUCT_ID                         = 3;    //产品ID
+    CABLE_CAR_ATTR_SOFT_VERSION                       = 4;    //软件版本
+    CABLE_CAR_ATTR_HARD_VERSION                       = 5;    //硬件版本
+    CABLE_CAR_ATTR_DEVICE_GROUP_CODE                  = 6;    //设备组编码
+    CABLE_CAR_ATTR_TIME                               = 7;    //时间
+    CABLE_CAR_ATTR_LIMIT_CURRENT                      = 8;    //限制电流
+    CABLE_CAR_ATTR_METER_CALIBRATING                  = 9;    //记米标定参数
+	CABLE_CAR_ATTR_ELE                                = 10;   //使用辅助电流
+	CABLE_CAR_ATTR_PULL                               = 11;   //拉力值
+}
+
+//线车属性管理参数
+message CableCarAttributeParam{
+    OPERATION_TYPE op                                 = 1;    //操作类型
+    CABLE_CAR_ATTRIBUTE type                          = 2;    //属性类型
+    CableCarAttribute attribute                       = 3;    //属性，视type来确定哪个字段有效
+}
+
+//标定参数
+message CalibratingParam{
+    int32 calibrating_low                             = 1;    //标定低值
+    int32 calibrating_high                            = 2;    //标定高值
+    int32 measure_low                                 = 3;    //测量低值
+    int32 measure_high                                = 4;    //测量高值
+    int32 limit_low                                   = 5;    //限制低值
+    int32 limit_high                                  = 6;    //限制高值
+    int32 alarm_low                                   = 7;    //报警低值
+    int32 alarm_high                                  = 8;    //报警高值
+}
+
+//标定参数保存（针对100a爬行器无法保存标定数据）
+message AllCalibrationParam{
+    map<int32,CalibratingParam> params				= 1; //标定参数列表
+}
+
+//辅助放线参数
+message EleParam{
+  int32 isopen               =1; //是否打开，1代表打开
+  int32 pvalue               = 2;  //辅助放线值
+}
+
+//拉力值参数
+message PullParam{
+int32 onepull                = 1;
+int32 twopull                = 2;
+int32 threepull                = 3;
+int32 fourpull                = 4;
+int32 fivepull                = 5;
+int32 sixpull                = 6;
+int32 sevenpull                = 7;
+int32 eightpull                = 8;
+int32 ninepull                = 9;
+}
+
+//线车属性
+message CableCarAttribute{
+    string manufacturer                               = 1;    //厂家
+    string product_model                              = 2;    //产品型号
+    bytes product_id                                 = 3;    //产品ID
+    bytes soft_version                               = 4;    //软件版本
+    string hard_version                               = 5;    //硬件版本
+    string device_group_code                          = 6;    //设备组编码
+    string time                                       = 7;    //时间
+    int32 limit_current                               = 8;    //限制电流
+    CalibratingParam meter_calibrating                = 9;    //记米标定参数
+	EleParam ele_data                                 = 10;    //辅助放线参数
+	PullParam pull_data                               =11;     //拉力值参数
+}
+
+//线车状态
+message CableCarStatus{
+    int32 power                                       = 1;    //电源状态，0：关闭，1：打开
+    int32 meter                                       = 2;    //记米
+    int32 auto_lock_when_motor_stop                   = 3;    //收线电机停止时自锁启用状态，0：不自锁，1：自锁
+    int32 cable_lock                                  = 4;    //收放线开关状态，0：停止，1：放线，2：收线
+    int32 move                                        = 5;    //运动状态，0：停止， 1：前进， 2：后退， 3：左转， 4：右转
+    int32 auto_takeback                               = 6;    //自动收线状态（车体后退时收线车自动收线状态），0：停止自动收线，1：自动收线
+    int32 cable                                       = 7;    //收放线（点触收放线）状态，0：停止，1：放线，2：收线
+    int32 auto_takeback_gear                          = 8;    //同步收线档位 0 - 120
+	int32 cable_lock_status                           = 9;     //收线车锁车状态
+	int32 wheel_diameter                              = 10;    //轮径
+}
+
+//车体控制类型定义
+enum CAR_CTRL{
+    CAR_CTRL_MOVE_STOP                                = 0;    //停止运动
+    CAR_CTRL_MOVE_FORWARD                             = 1;    //前进
+    CAR_CTRL_MOVE_BACKWARD                            = 2;    //后退
+    CAR_CTRL_MOVE_LEFT                                = 3;    //左转
+    CAR_CTRL_MOVE_RIGHT                               = 4;    //右转
+    CAR_CTRL_MOVE_AUTO                                = 5;    //自动模式
+    CAR_CTRL_ILFTER_STOP                              = 6;    //升降架停止
+    CAR_CTRL_ILFTER_DOWN                              = 7;    //升降架下降
+    CAR_CTRL_ILFTER_UP                                = 8;    //升降架上升
+    CAR_CTRL_CAMERA_SWITCH                            = 9;    //前后视切换 1: 前 2: 后
+    CAR_CTRL_STOP_TAKEBACK_SYN_WITH_CAR               = 10;   //停止自动收线
+    CAR_CTRL_TAKEBACK_SYN_WITH_CAR                    = 11;   //自动收线
+    CAR_CTRL_BACK_LAMP                                = 12;   //后视灯亮度调节
+    CAR_CTRL_SUB_LAMP                                 = 13;   //辅灯亮度调节
+    CAR_CTRL_GPS                                      = 14;   //GPS开关
+	CAR_CTRL_LOCK_OFF                           = 15;    //解锁
+    CAR_CTRL_LOCK_ON                            = 16;    //上锁
+	CAR_CTRL_LOCK_ON_TIME                            = 17;    //设置上锁时间
+}
+
+//车体控制参数
+message CarCtrlParam{
+    CAR_CTRL type                                     = 1;    //控制类型
+    repeated int32 params                             = 2;    //参数，视type而定
+}
+
+//车体属性
+enum CAR_ATTRIBUTE{
+    CAR_ATTR_ALL                                      = 0;    //所有字段
+    CAR_ATTR_MANUFACTURER                             = 1;    //厂家
+    CAR_ATTR_PRODUCT_MODEL                            = 2;    //产品型号
+    CAR_ATTR_PRODUCT_ID                               = 3;    //产品ID
+    CAR_ATTR_SOFT_VERSION_TOP                         = 4;    //上舱软件版本
+    CAR_ATTR_SOFT_VERSION_LOW                         = 5;    //下舱软件版本   //模拟车车体为下舱
+    CAR_ATTR_SOFT_VERSION_LIFT                        = 6;    //升降架软件版本
+    CAR_ATTR_SOFT_VERSION_SUB                         = 7;    //辅光软件版本
+    CAR_ATTR_MILEAGE                                  = 8;    //小车里程
+    CAR_ATTR_SET_LIFT_ZREO                            = 9;    //设置升降架零点
+    CAR_ATTR_HARD_VERSION                             = 10;   //硬件版本
+    CAR_ATTR_DEVICE_GROUP_CODE                        = 11;   //设备组编码
+    CAR_ATTR_TIME                                     = 12;   //时间
+    CAR_ATTR_WHEEL_DIAMETER                           = 13;   //轮径
+    CAR_ATTR_PRESSURE_CALIBRATING                     = 14;   //上舱气压标定参数
+    CAR_ATTR_PITCH_CALIBRATING                        = 15;   //俯仰角标定参数，前后倾角
+    CAR_ATTR_ROLL_CALIBRATING                         = 16;   //翻滚角标定参数，左右倾角
+    CAR_ATTR_LIFTER_HEIGHT_CALIBRATING                = 17;   //升降架高度标定参数
+    CAR_ATTR_SPEED_CALIBRATING                        = 18;   //速度标定参数
+    CAR_ATTR_LIFTER_PRESSURE_CALIBRATING              = 19;   //升降架气压标定参数
+    CAR_ATTR_SUB_LAMP_PRESSURE_CALIBRATING            = 20;   //辅灯气压标定参数
+    CAR_ATTR_CABIN_PRESSURE_CALIBRATING               = 21;   //下舱气压标定参数
+	CAR_ATTR_ASSIST_LIGHT                             = 22;   //辅光的亮度
+	
+
+}
+
+//车体属性管理参数
+message CarAttributeParam{
+    OPERATION_TYPE op                                 = 1;    //操作类型
+    CAR_ATTRIBUTE type                                = 2;    //属性类型
+    CarAttribute attribute                            = 3;    //属性，视type来确定哪个字段有效
+}
+
+//车体属性
+message CarAttribute{
+    string manufacturer                               = 1;    //厂家
+    string product_model                              = 2;    //产品型号
+    bytes product_id                                  = 3;    //产品ID
+    bytes soft_version_top                            = 4;    //上舱软件版本
+    bytes soft_version_low                            = 5;    //下舱软件版本
+    bytes soft_version_lift                           = 6;    //升降架软件版本
+    int64  car_mileage                                = 7;    //小车里程
+    string hard_version                               = 8;    //硬件版本
+    string device_group_code                          = 9;   //设备组编码
+    string time                                       = 10;   //时间
+    string wheel_diameter                             = 11;   //轮径
+    CalibratingParam pressure_calibrating             = 12;   //上舱气压标定参数
+	CalibratingParam cabin_pressure_calibrating       = 13;   //下舱气压标定参数
+    CalibratingParam lifter_pressure_calibrating      = 14;   //升降架气压标定参数
+    CalibratingParam pitch_calibrating                = 15;   //俯仰角标定参数，前后倾角
+    CalibratingParam roll_calibrating                 = 16;   //翻滚角标定参数，左右倾角
+    CalibratingParam lifter_height_calibrating        = 17;   //升降架高度标定参数
+	int64 assist_light                                = 18;   //辅光亮度
+
+
+}
+
+//车体状态
+message CarStatus{
+    int32 pressure                                    = 1;    //上舱车体气压
+    int32 pitch                                       = 2;    //前后俯仰角
+    int32 roll                                        = 3;    //左右倾斜角
+    int32 move                                        = 4;    //运动状态，0：停止， 1：前进， 2：后退， 3：左转， 4：右转
+    int32 move_speed                                  = 5;    //前进后退档位
+    int32 turn_speed                                  = 6;    //左右转档位
+    int32 lifter_height                               = 7;    //升降架高度
+    int32 camera                                      = 8;    //前后视,0:前视，1：后视
+    int32 auto_takeback                               = 9;    //自动收线，0：停止自动收线，1：自动收线
+    int32 back_lamp                                   = 10;   //后视灯光亮度
+    int32 gps_lock                                    = 11;   //GPS开关,0:关闭，1：开启
+    int32 temperature                                 = 12;   //温度
+    int32 humidity                                    = 13;   //湿度
+    int32 cable_lock                                  = 14;   //尾部收线开关，0：无被拉状态，1：处于被拉状态
+    int32 cable_lock_error                            = 15;   //尾部收线开关异常，0：无异常，1：异常
+    int32 sub_lamp_pressure                           = 16;   //辅灯气压
+    int32 lifter_pressure                             = 17;   //升降架气压
+    int32 cabin_pressure                              = 18;   //底舱气压
+	int32 battery                                     = 19;   //电池电量
+}
+
+//云台控制类型定义
+enum PTZ_CTRL{
+    PTZ_CTRL_STOP                                     = 0;    //停止
+    PTZ_CTRL_UP                                       = 1;    //向上
+    PTZ_CTRL_DOWN                                     = 2;    //向下
+    PTZ_CTRL_LEFT                                     = 3;    //向左，轴向逆时针
+    PTZ_CTRL_RIGHT                                    = 4;    //向右，轴向顺时间
+    PTZ_CTRL_LEFT_UP                                  = 5;    //左上
+    PTZ_CTRL_LEFT_DOWN                                = 6;    //左下
+    PTZ_CTRL_RIGHT_UP                                 = 7;    //右上
+    PTZ_CTRL_RIGHT_DOWN                               = 8;    //右下
+    PTZ_CTRL_ROTATE360                                = 9;    //环扫，轴向
+    PTZ_CTRL_RESET                                    = 10;   //复位到中心位置
+    PTZ_CTRL_SET_CENTER                               = 11;   //设置中心
+    PTZ_CTRL_SET_VANGLE                               = 12;   //设置垂直角度，半球
+    PTZ_CTRL_SET_HANGLE                               = 13;   //设置水平角度，轴向角度
+    PTZ_CTRL_SET_VSPEED                               = 14;   //设置垂直速度，半球
+    PTZ_CTRL_SET_HSPEED                               = 15;   //设置水平速度，轴向速度
+    PTZ_CTRL_ZOOM_STOP                                = 16;   //变倍停止
+    PTZ_CTRL_ZOOM_IN                                  = 17;   //放大
+    PTZ_CTRL_ZOOM_OUT                                 = 18;   //缩小
+    PTZ_CTRL_FOUCS_STOP                               = 19;   //聚焦停止
+    PTZ_CTRL_FOUCS_AUTO                               = 20;   //自动聚焦
+    PTZ_CTRL_FOUCS_MANUAL                             = 21;   //手动聚焦
+    PTZ_CTRL_FOUCS_NEAR                               = 22;   //近焦
+    PTZ_CTRL_FOUCS_FAR                                = 23;   //远焦
+    PTZ_CTRL_DEMIST_ON                                = 24;   //除雾开
+    PTZ_CTRL_DEMIST_OFF                               = 25;   //除雾关
+    PTZ_CTRL_LASER_ON                                 = 26;   //激光开
+    PTZ_CTRL_LASER_OFF                                = 27;   //激光关
+    PTZ_CTRL_MAIN_LAMP                                = 28;   //主灯亮度调节
+    PTZ_CTRL_SUB_LAMP                                 = 29;   //辅灯亮度调节
+}
+
+//云台控制参数
+message PtzCtrlParam{
+    PTZ_CTRL type                                     = 1;    //控制类型
+    repeated int32 params                             = 2;    //参数，视type而定
+}
+
+//云台属性
+enum PTZ_ATTRIBUTE{
+    PTZ_ATTR_ALL                                      = 0;    //所有字段
+    PTZ_ATTR_MANUFACTURER                             = 1;    //厂家
+    PTZ_ATTR_PRODUCT_MODEL                            = 2;    //产品型号
+    PTZ_ATTR_PRODUCT_ID                               = 3;    //产品ID
+    PTZ_ATTR_SOFT_VERSION                             = 4;    //软件版本
+    PTZ_ATTR_HARD_VERSION                             = 5;    //硬件版本
+    PTZ_ATTR_DEVICE_GROUP_CODE                        = 6;    //设备组编码
+    PTZ_ATTR_TIME                                     = 7;    //时间
+    PTZ_ATTR_PRESSURE_CALIBRATING                     = 8;    //气压标定参数
+}
+
+//云台属性管理
+message PtzAttributeParam{
+    OPERATION_TYPE op                                 = 1;    //操作类型
+    PTZ_ATTRIBUTE type                                = 2;    //属性类型
+    PtzAttribute attribute                            = 3;    //属性，视type来确定哪个字段有效
+}
+
+//云台属性
+message PtzAttribute{
+    string manufacturer                               = 1;    //厂家
+    string product_model                              = 2;    //产品型号
+    bytes product_id                                 = 3;    //产品ID
+    bytes soft_version                               = 4;    //软件版本
+    string hard_version                               = 5;    //硬件版本
+    string device_group_code                          = 6;    //设备组编码
+    string time                                       = 7;    //时间
+    CalibratingParam pressure_calibrating             = 8;    //气压标定参数
+}
+
+//云台状态
+message PtzStatus{
+    int32 h_angle                                     = 1;    //轴向角度，水平角度,人的视线和小车前进方向一致，复位为0，顺时针为正，逆时针为负,取值-180~180
+    int32 v_angle                                     = 2;    //半球角度，垂直角度,人的视线和小车前进方向一致，复位为零参考点，上位正，下为负（右位正，左为负），取值-180~180
+    int32 pressure_lamp                               = 3;    //气压灯状态，0：气压过低，1：气压正常，2：气压过高
+    int32 pressure                                    = 4;    //车体气压
+    int32 zoom                                        = 5;    //变倍倍数
+    int32 focus                                       = 6;    //2：自动，3：手动
+    int32 laser                                       = 7;    //激光状态，0：激光未打开，1：激光已打开
+    int32 demist                                      = 8;    //除雾状态，0：除雾未打开，1：除雾打开
+    int32 move                                        = 9;    //云台运动状态，
+    int32 main_lamp                                   = 10;   //主灯光亮度,0-10
+    int32 sub_lamp                                    = 11;   //辅灯光亮度,0-10
+    int32 v_speed                                     = 12;   //半球速度，垂直速度,0-10
+    int32 h_speed                                     = 13;   //轴向速度，水平速度,0-10
+}
+
+enum JOYSTICK_TYPE{
+    JOYTICK_TYPE_UNKNOW							= 0;
+    JOYTICK_TYPE_7133C							= 1;
+    JOYTICK_TYPE_WIRELESS						= 2;
+	JOYTICK_TYPE_CTRLBOX						= 3;
+}
+
+enum JOYSTICK_CTRL{
+    JOYSTICK_CMD_CAR_MOVE							= 0;
+    JOYSTICK_CMD_CAR_GEAR							= 1;
+    JOYSTICK_CMD_CAR_LIFT							= 2;
+    JOYSTICK_CMD_CAR_AUTOTAKEUP						= 3;
+    JOYSTICK_CMD_CAR_BACKLIGHT						= 4;
+    JOYSTICK_CMD_CAR_SUBLIGHT						= 5;
+    JOYSTICK_CMD_CAR_GPS							= 6;
+
+    JOYSTICK_CMD_CABLE_POWER						= 7;
+    JOYSTICK_CMD_CABLE_CLEAR_METER					= 8;
+    JOYSTICK_CMD_CABLE_TAKEUP						= 9;
+    JOYSTICK_CMD_CABLE_MOVE							= 10;
+    JOYSTICK_CMD_CABLE_AUTOTAKEUP					= 11;
+    JOYSTICK_CMD_CABLE_AUTOTAKEUPGEAR				= 12;
+
+    JOYSTICK_CMD_PTZ_MOVE							= 13;
+    JOYSTICK_CMD_PTZ_SETCENTER						= 16;
+    JOYSTICK_CMD_PTZ_SETVANGLE						= 17;
+    JOYSTICK_CMD_PTZ_SETHANGLE						= 18;
+    JOYSTICK_CMD_PTZ_SETVSPEED						= 19;
+    JOYSTICK_CMD_PTZ_SETHSPEED						= 20;
+    JOYSTICK_CMD_PTZ_ZOOM							= 21;
+    JOYSTICK_CMD_PTZ_FOUCS							= 22;
+    JOYSTICK_CMD_PTZ_DEFOG							= 23;
+    JOYSTICK_CMD_PTZ_LASER							= 24;
+    JOYSTICK_CMD_PTZ_MAINLIGHT						= 25;
+    JOYSTICK_CMD_PTZ_SUBLIGHT						= 26;
+
+	JOYSTICK_CMD_SYSTEM_LANGUAGE					= 27;
+	JOYSTICK_CMD_SYSTEM_CAMEAR						= 28;
+	JOYSTICK_CMD_SYSTEM_RECORD						= 29;
+	JOYSTICK_CMD_SYSTEM_SNAPSHOT				    = 30;
+	JOYSTICK_CMD_CAR_TURN							= 31;
+}
+
+message JoystickCtrlParam{
+    JOYSTICK_CTRL type                                  = 1;    //控制类型
+    repeated int32 params							    = 2;    //参数，视type而定
+}
+
+message JoystickStatus{
+    int32 car_angleh                                = 1; 
+    int32 car_anglev                                = 2; 
+    int32 car_pressure                              = 3; 
+    int32 car_height                                = 4; 
+    float car_speed                                 = 5; 
+    float car_distance                              = 6; 
+    int32 mainlight                                 = 7; 
+    int32 sublight                                  = 8; 
+    int32 backlight                                 = 9; 
+    int32 car_gear                                  = 10;
+	int32 turn_gear									= 11;
+    int32 laser                                     = 12;
+    int32 record                                    = 13;
+    int32 defog                                     = 14;
+	int32 language									= 15;
+}
+
+message WincanVXstatus{
+	float distance								    = 1;     //计米
+	float speed                                     = 2;     //速度
+	int32 angle1									= 3;     //前后倾角
+    int32 angle2									= 4;     //左右倾角
+    int32 angle_camera                              = 5;     //机头角度
+    int32 height									= 6;     //小车高度
+}
+
+enum WINCAN_CTRL{
+	WINCAN_CMD_DISTANCE_CLEAR						= 0;
+    WINCAN_CMD_DISTANCE_SET							= 1;
+}
+
+message WincanCtrlParam{
+    WINCAN_CTRL type                                = 1;    //控制类型
+    repeated string params					        = 2;    //参数，视type而定
+}

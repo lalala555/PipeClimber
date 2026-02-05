@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+package Srod.Error;
+
+enum SROD_ERROR{
+    SROD_ERR_SUCCESS                               = 0;    //成功
+    SROD_ERR_FAILED                                = -1;    //失败
+    SROD_ERR_UNKNOWN                               = -2;    //未知错误
+    SROD_ERR_PENDING                               = -3;    //等待中
+    SROD_ERR_NOT_FOUND                             = -4;    //未找到
+    SROD_ERR_NOT_AUTHORIZED                        = -5;    //未授权
+    SROD_ERR_WRONG_PASSWORD                        = -6;    //密码错误
+    SROD_ERR_TIMEOUT                               = -7;    //超时
+    SROD_ERR_HANDLE_FAILED                         = -8;    //处理失败
+    SROD_ERR_THREAD_STOP                           = -9;    //线程停止
+    SROD_ERR_NOT_SUPPORT                           = -10;   //不支持
+    SROD_ERR_NOT_ENOUGH_BUF                        = -100;  //缓存区不足
+    SROD_ERR_NOT_IMPLEMENTED                       = -101;  //未实现
+    SROD_ERR_ALREADY_EXIST                         = -102;  //已经存在
+    SROD_ERR_IN_USE                                = -103;  //正在使用
+    SROD_ERR_INVALID_PARAM                         = -104;  //无效参数
+    SROD_ERR_NOT_OPENED                            = -105;  //未打开
+    SROD_ERR_NOT_READY                             = -106;  //未就绪
+    SROD_ERR_RECORD_DROP                           = -200;  //录像丢帧
+}
+

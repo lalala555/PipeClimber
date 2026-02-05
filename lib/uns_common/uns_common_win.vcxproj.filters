@@ -1,0 +1,267 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="include">
+      <UniqueIdentifier>{8a6c82ed-2159-47f8-8460-84683d581e68}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="command">
+      <UniqueIdentifier>{111333dc-dfb1-4aae-8c79-9ba38b9f1a25}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Thread">
+      <UniqueIdentifier>{21e05a48-a65d-4f48-a911-e2e298cb79b0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="socket">
+      <UniqueIdentifier>{cbaa8388-f426-48a8-82f9-ce4614766693}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="time">
+      <UniqueIdentifier>{f9a56fa5-10cd-4163-8b00-b154a3b00b79}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="common">
+      <UniqueIdentifier>{abe4f30b-b068-4075-83ef-093a77d36b59}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="command\base">
+      <UniqueIdentifier>{ff9a83c4-53fc-4201-b01a-38185451a5f1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="xml">
+      <UniqueIdentifier>{9bd46bac-7ba9-4ee8-9ab6-bc429f2c9fd7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="logger">
+      <UniqueIdentifier>{8d5e56ea-9d76-4b56-98fa-60cf64d112be}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="clientSdk">
+      <UniqueIdentifier>{04691d38-3883-4d38-99f5-f5778c16c904}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="json">
+      <UniqueIdentifier>{79c10d79-2584-46e4-b19b-b05e4705b2b3}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="command\TsUnsCommand.h">
+      <Filter>command\base</Filter>
+    </ClInclude>
+    <ClInclude Include="include\USRError.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="command\CommandConst.h">
+      <Filter>command\base</Filter>
+    </ClInclude>
+    <ClInclude Include="command\TsFileSlipHead.h">
+      <Filter>command\base</Filter>
+    </ClInclude>
+    <ClInclude Include="command\TsPrivilege.h">
+      <Filter>command\base</Filter>
+    </ClInclude>
+    <ClInclude Include="command\TsServicePort.h">
+      <Filter>command\base</Filter>
+    </ClInclude>
+    <ClInclude Include="common\TcDataQueue.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="common\TcDirTool.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="common\TsJob.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="common\TsMessage.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="include\UsrPrivilegeConst.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="socket\SocketConst.h">
+      <Filter>socket</Filter>
+    </ClInclude>
+    <ClInclude Include="socket\TcCmdTransmitProxy.h">
+      <Filter>socket</Filter>
+    </ClInclude>
+    <ClInclude Include="socket\TcInetAddr.h">
+      <Filter>socket</Filter>
+    </ClInclude>
+    <ClInclude Include="socket\TcUnsSocket.h">
+      <Filter>socket</Filter>
+    </ClInclude>
+    <ClInclude Include="thread\TcUnsMutex.h">
+      <Filter>Thread</Filter>
+    </ClInclude>
+    <ClInclude Include="thread\TcUnsThread.h">
+      <Filter>Thread</Filter>
+    </ClInclude>
+    <ClInclude Include="time\TcUnsTime.h">
+      <Filter>time</Filter>
+    </ClInclude>
+    <ClInclude Include="common\UnsList.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="common\UnsVector.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="thread\ProxyThread.h">
+      <Filter>Thread</Filter>
+    </ClInclude>
+    <ClInclude Include="common\UnsCircleBuffer.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="common\UnsOutputDebug.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="xml\tinyxml2.h">
+      <Filter>xml</Filter>
+    </ClInclude>
+    <ClInclude Include="include\UsrCommonConst.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="command\UsrDomain.h">
+      <Filter>command\base</Filter>
+    </ClInclude>
+    <ClInclude Include="time\UnsRunTimeTool.h">
+      <Filter>time</Filter>
+    </ClInclude>
+    <ClInclude Include="xml\UsrTourReportXml.h">
+      <Filter>xml</Filter>
+    </ClInclude>
+    <ClInclude Include="thread\UnsMutexChecker.h">
+      <Filter>Thread</Filter>
+    </ClInclude>
+    <ClInclude Include="logger\BaseLogger.h">
+      <Filter>logger</Filter>
+    </ClInclude>
+    <ClInclude Include="common\UnsCli.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="common\UnsVersionTool.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="common\UnsSerializationTool.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="clientSdk\ClientSdkSession.h">
+      <Filter>clientSdk</Filter>
+    </ClInclude>
+    <ClInclude Include="clientSdk\DownloadTourReportSession.h">
+      <Filter>clientSdk</Filter>
+    </ClInclude>
+    <ClInclude Include="clientSdk\TcClientMsgHandler.h">
+      <Filter>clientSdk</Filter>
+    </ClInclude>
+    <ClInclude Include="common\UnsMemoryTool.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="common\UnsSystemTool.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="json\cJSON.h">
+      <Filter>json</Filter>
+    </ClInclude>
+    <ClInclude Include="xml\UsrTourReportHtml.h">
+      <Filter>xml</Filter>
+    </ClInclude>
+    <ClInclude Include="common\UnsRingBuffer.h">
+      <Filter>common</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="thread\TcUnsMutex.cpp">
+      <Filter>Thread</Filter>
+    </ClCompile>
+    <ClCompile Include="thread\TcUnsThread.cpp">
+      <Filter>Thread</Filter>
+    </ClCompile>
+    <ClCompile Include="socket\TcUnsSocket.cpp">
+      <Filter>socket</Filter>
+    </ClCompile>
+    <ClCompile Include="socket\TcInetAddr.cpp">
+      <Filter>socket</Filter>
+    </ClCompile>
+    <ClCompile Include="time\TcUnsTime.cpp">
+      <Filter>time</Filter>
+    </ClCompile>
+    <ClCompile Include="socket\TcCmdTransmitProxy.cpp">
+      <Filter>socket</Filter>
+    </ClCompile>
+    <ClCompile Include="common\TcDirTool.cpp">
+      <Filter>common</Filter>
+    </ClCompile>
+    <ClCompile Include="command\TsUnsCommand.cpp">
+      <Filter>command\base</Filter>
+    </ClCompile>
+    <ClCompile Include="common\UnsList.cpp">
+      <Filter>common</Filter>
+    </ClCompile>
+    <ClCompile Include="common\UnsVector.cpp">
+      <Filter>common</Filter>
+    </ClCompile>
+    <ClCompile Include="thread\ProxyThread.cpp">
+      <Filter>Thread</Filter>
+    </ClCompile>
+    <ClCompile Include="common\UnsCircleBuffer.cpp">
+      <Filter>common</Filter>
+    </ClCompile>
+    <ClCompile Include="common\UnsOutputDebug.cpp">
+      <Filter>common</Filter>
+    </ClCompile>
+    <ClCompile Include="xml\tinyxml2.cpp">
+      <Filter>xml</Filter>
+    </ClCompile>
+    <ClCompile Include="time\UnsRunTimeTool.cpp">
+      <Filter>time</Filter>
+    </ClCompile>
+    <ClCompile Include="xml\UsrTourReportXml.cpp">
+      <Filter>xml</Filter>
+    </ClCompile>
+    <ClCompile Include="thread\UnsMutexChecker.cpp">
+      <Filter>Thread</Filter>
+    </ClCompile>
+    <ClCompile Include="logger\BaseLogger.cpp">
+      <Filter>logger</Filter>
+    </ClCompile>
+    <ClCompile Include="common\UnsCli.cpp">
+      <Filter>common</Filter>
+    </ClCompile>
+    <ClCompile Include="common\UnsVersionTool.cpp">
+      <Filter>common</Filter>
+    </ClCompile>
+    <ClCompile Include="common\UnsSerializationTool.cpp">
+      <Filter>common</Filter>
+    </ClCompile>
+    <ClCompile Include="clientSdk\ClientSdkSession.cpp">
+      <Filter>clientSdk</Filter>
+    </ClCompile>
+    <ClCompile Include="clientSdk\DownloadTourReportSession.cpp">
+      <Filter>clientSdk</Filter>
+    </ClCompile>
+    <ClCompile Include="clientSdk\TcClientMsghandler.cpp">
+      <Filter>clientSdk</Filter>
+    </ClCompile>
+    <ClCompile Include="common\UnsMemoryTool.cpp">
+      <Filter>common</Filter>
+    </ClCompile>
+    <ClCompile Include="common\UnsSystemTool.cpp">
+      <Filter>common</Filter>
+    </ClCompile>
+    <ClCompile Include="json\cJSON.c">
+      <Filter>json</Filter>
+    </ClCompile>
+    <ClCompile Include="xml\UsrTourReportHtml.cpp">
+      <Filter>xml</Filter>
+    </ClCompile>
+    <ClCompile Include="common\UnsRingBuffer.cpp">
+      <Filter>common</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

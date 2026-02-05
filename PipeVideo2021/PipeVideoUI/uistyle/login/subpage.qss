@@ -1,0 +1,144 @@
+﻿QLineEdit{
+background: rgba(51, 115, 196, 0.1);
+border: 1px solid #3373C4;
+opacity: 0.6;
+border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #1C9BD9;
+line-height: 46px;
+}
+
+#BackgroundLabel{
+background: #133D7E;
+border: 2px solid #0C3875;
+border-radius: 13px;
+}
+
+#BodyLabel{
+background: #0D213F;
+}
+
+#ConnectLabel{
+font-size: 22px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #1C9BD9;
+line-height: 89px;
+}
+
+#IconLabel{
+border-image: url(:/ImageResources/login/login_linkpic.png);
+}
+
+#TitleLabel{
+font-size: 20px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #FEFEFE;
+line-height: 72px;
+}
+
+#CloseBtn{
+	border-image: url(:/ImageResources/login/login_iconclose_1.png);
+}
+#CloseBtn::pressed{
+	border-image: url(:/ImageResources/login/login_iconclose_2.png);
+}
+
+#CodeuiLabel{
+	border-image: url(:/ImageResources/login/login_chuanpic.png);
+}
+
+#LoginBtn{
+background: #1C9BD9;
+border-radius: 6px;
+font-size: 18px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #FEFEFE;
+}
+#LoginBtn:pressed{
+background: #D1F2F3;
+}
+
+#MachineBtn{
+background: #3373C4;;
+border: 1px solid #3373C4;
+opacity: 0.5;
+border-radius: 3px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+line-height: 46px;
+color: #1C9BD9;
+}
+#MachineBtn:pressed{
+background: #FEFEFE;
+}
+
+#MachineLabel{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #FEFEFE;
+}
+
+#CPwdLabel{
+width: 74px;
+height: 184px;
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #FEFEFE;
+}
+
+#PhoneLabel{
+width: 74px;
+height: 184px;
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #FEFEFE;
+}
+
+#PwdLabel{
+width: 74px;
+height: 184px;
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #FEFEFE;
+}
+
+#VerifyLabel{
+width: 74px;
+height: 184px;
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #FEFEFE;
+}
+
+#RegisterBtn{
+background: #1C9BD9;
+border-radius: 6px;
+font-size: 18px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #FEFEFE;
+}
+#RegisterBtn:pressed{
+background: #D1F2F3;
+}
+
+#VerifyBtn{
+background: #3373C4;
+border: 1px solid #3373C4;
+border-radius: 3px;
+color: #1C9BD9;
+}
+#VerifyBtn:pressed{
+background: #67A2E5;
+}

@@ -1,0 +1,1 @@
+win32库是log4cplus-1.2.1.zip版本编译

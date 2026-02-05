@@ -1,0 +1,378 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source files">
+      <UniqueIdentifier>{b4175fbb-759e-4043-b336-af4dc56fcb75}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header files">
+      <UniqueIdentifier>{cf5606e5-8426-497e-aea4-f0d918dacaf5}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource files">
+      <UniqueIdentifier>{1c5bbd96-683a-46a1-91a9-6a7ee26d3e91}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav</Extensions>
+    </Filter>
+    <Filter Include="Make files">
+      <UniqueIdentifier>{437c4baf-c015-4fdd-a203-aa9f6a20b05a}</UniqueIdentifier>
+      <Extensions>*.mak</Extensions>
+    </Filter>
+    <Filter Include="VisualGDB settings">
+      <UniqueIdentifier>{1099d63d-1313-4c1a-a6c9-c9e17a8073d8}</UniqueIdentifier>
+      <Extensions>*.vgdbsettings</Extensions>
+    </Filter>
+    <Filter Include="base">
+      <UniqueIdentifier>{f90ca149-ed11-46fa-9c26-dfcd619491dd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="client">
+      <UniqueIdentifier>{98df37f0-97cc-4883-97c0-12af7a93194b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="consumer">
+      <UniqueIdentifier>{22c30572-2c92-423e-a9b1-9c28c0924562}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="logger">
+      <UniqueIdentifier>{8e823739-d916-411b-a180-e90bd06b1d8a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="mock">
+      <UniqueIdentifier>{adb5c90c-17f7-4953-8527-dbe5ef6ed81b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="storageRetrieval">
+      <UniqueIdentifier>{27024b7f-10f4-4543-aa18-7a2c2f8098f0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="rtsp">
+      <UniqueIdentifier>{a8dc35e8-a39b-4f96-819e-1b190f0857f2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="onvifproxy">
+      <UniqueIdentifier>{171cde6d-afab-4c4e-8b55-dc71380dcd45}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="onvifsdk">
+      <UniqueIdentifier>{d1cad6b2-80d8-42c5-8627-59196ac14b01}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="baseV2">
+      <UniqueIdentifier>{24a9366d-5e69-4bf9-8a1a-2175be0ca4a0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="uns">
+      <UniqueIdentifier>{3de7dfef-37fb-4be4-8d0e-9c331a53dde2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="uns_rtmp">
+      <UniqueIdentifier>{d845730d-1914-427c-9426-f14fe2c42d4f}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Makefile" />
+    <None Include="debug.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="uns_media_server_linux-Debug.vgdbsettings">
+      <Filter>VisualGDB settings</Filter>
+    </None>
+    <None Include="release.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="uns_media_server_linux-Release.vgdbsettings">
+      <Filter>VisualGDB settings</Filter>
+    </None>
+    <None Include="debug2.mak" />
+    <None Include="debug_pjf.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="Debug_arm.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="debug_zr.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="debug_x86_zr.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="debug_arm_zr.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="debug_arm_cgl.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="debug_arm_old.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="debug_x86_cgl.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="debug_x86_lrx.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="dbg_zzp.mak">
+      <Filter>Make files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\ClientMediaSource.cpp">
+      <Filter>client</Filter>
+    </ClCompile>
+    <ClCompile Include="src\H264Helper.cpp">
+      <Filter>base</Filter>
+    </ClCompile>
+    <ClCompile Include="src\IMediaConsumer.cpp">
+      <Filter>base</Filter>
+    </ClCompile>
+    <ClCompile Include="src\IMediaSource.cpp">
+      <Filter>base</Filter>
+    </ClCompile>
+    <ClCompile Include="src\MediaConsumerIDMgr.cpp">
+      <Filter>consumer</Filter>
+    </ClCompile>
+    <ClCompile Include="src\RemoteConsumer.cpp">
+      <Filter>consumer</Filter>
+    </ClCompile>
+    <ClCompile Include="src\TimestampCorrect.cpp">
+      <Filter>base</Filter>
+    </ClCompile>
+    <ClCompile Include="src\RemoteConsumerMgr.cpp">
+      <Filter>consumer</Filter>
+    </ClCompile>
+    <ClCompile Include="src\MockMediaSourceMgr.cpp">
+      <Filter>mock</Filter>
+    </ClCompile>
+    <ClCompile Include="src\MockMediaSource.cpp">
+      <Filter>mock</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ChannelStorageRetrieval.cpp">
+      <Filter>storageRetrieval</Filter>
+    </ClCompile>
+    <ClCompile Include="src\RobotStorageRetrieval.cpp">
+      <Filter>storageRetrieval</Filter>
+    </ClCompile>
+    <ClCompile Include="src\StorageRetrievalMgr.cpp">
+      <Filter>storageRetrieval</Filter>
+    </ClCompile>
+    <ClCompile Include="src\StorageRetrievalTimer.cpp">
+      <Filter>storageRetrieval</Filter>
+    </ClCompile>
+    <ClCompile Include="src\RTSPMediaSource.cpp">
+      <Filter>rtsp</Filter>
+    </ClCompile>
+    <ClCompile Include="src\RTSPSession.cpp">
+      <Filter>rtsp</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UnsRTSPClient.cpp">
+      <Filter>rtsp</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UnsRTSPSink.cpp">
+      <Filter>rtsp</Filter>
+    </ClCompile>
+    <ClCompile Include="src\onvifsdk\UnsOnvifSdk.cpp">
+      <Filter>onvifsdk</Filter>
+    </ClCompile>
+    <ClCompile Include="src\onvifProxy\dom.c">
+      <Filter>onvifproxy</Filter>
+    </ClCompile>
+    <ClCompile Include="src\onvifProxy\duration.c">
+      <Filter>onvifproxy</Filter>
+    </ClCompile>
+    <ClCompile Include="src\onvifProxy\mecevp.c">
+      <Filter>onvifproxy</Filter>
+    </ClCompile>
+    <ClCompile Include="src\onvifProxy\smdevp.c">
+      <Filter>onvifproxy</Filter>
+    </ClCompile>
+    <ClCompile Include="src\onvifProxy\soapC.c">
+      <Filter>onvifproxy</Filter>
+    </ClCompile>
+    <ClCompile Include="src\onvifProxy\soapClient.c">
+      <Filter>onvifproxy</Filter>
+    </ClCompile>
+    <ClCompile Include="src\onvifProxy\threads.c">
+      <Filter>onvifproxy</Filter>
+    </ClCompile>
+    <ClCompile Include="src\onvifProxy\wsaapi.c">
+      <Filter>onvifproxy</Filter>
+    </ClCompile>
+    <ClCompile Include="src\onvifProxy\wsseapi.c">
+      <Filter>onvifproxy</Filter>
+    </ClCompile>
+    <ClCompile Include="src\IMediaSourceMgrV2.cpp">
+      <Filter>baseV2</Filter>
+    </ClCompile>
+    <ClCompile Include="src\IRobotMediaSource.cpp">
+      <Filter>baseV2</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UnsRobotMediaSource.cpp">
+      <Filter>baseV2</Filter>
+    </ClCompile>
+    <ClCompile Include="src\RtspRobotMediaSource.cpp">
+      <Filter>baseV2</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ClientRobotMediaSource.cpp">
+      <Filter>baseV2</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UnsMediaSourceMgrV2.cpp">
+      <Filter>baseV2</Filter>
+    </ClCompile>
+    <ClCompile Include="src\RtspMediaSourceMgrV2.cpp">
+      <Filter>baseV2</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UnsMediaSource.cpp">
+      <Filter>uns</Filter>
+    </ClCompile>
+    <ClCompile Include="src\onvifProxy\stdsoap2.c">
+      <Filter>onvifproxy</Filter>
+    </ClCompile>
+    <ClCompile Include="src\MockRobotMediaSource.cpp">
+      <Filter>mock</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ProxyRobotSnapshotConsumerMgr.cpp">
+      <Filter>consumer</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ProxyRobotSnapshotConsumer.cpp">
+      <Filter>consumer</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ProxySnapshotConsumer.cpp">
+      <Filter>consumer</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UnsPCMAudioSource.cpp">
+      <Filter>rtsp</Filter>
+    </ClCompile>
+    <ClCompile Include="src\uns_rtmp\UnsRtmpSender.cpp">
+      <Filter>uns_rtmp</Filter>
+    </ClCompile>
+    <ClCompile Include="src\AudioCodec.cpp">
+      <Filter>rtsp</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\ClientMediaSource.h">
+      <Filter>client</Filter>
+    </ClInclude>
+    <ClInclude Include="src\H264Helper.h">
+      <Filter>base</Filter>
+    </ClInclude>
+    <ClInclude Include="src\IMediaConsumer.h">
+      <Filter>base</Filter>
+    </ClInclude>
+    <ClInclude Include="src\IMediaSource.h">
+      <Filter>base</Filter>
+    </ClInclude>
+    <ClInclude Include="src\MediaConsumerIDMgr.h">
+      <Filter>consumer</Filter>
+    </ClInclude>
+    <ClInclude Include="src\RemoteConsumer.h">
+      <Filter>consumer</Filter>
+    </ClInclude>
+    <ClInclude Include="src\TimestampCorrect.h">
+      <Filter>base</Filter>
+    </ClInclude>
+    <ClInclude Include="src\RemoteConsumerMgr.h">
+      <Filter>consumer</Filter>
+    </ClInclude>
+    <ClInclude Include="src\MockMediaSourceMgr.h">
+      <Filter>mock</Filter>
+    </ClInclude>
+    <ClInclude Include="src\MockMediaSource.h">
+      <Filter>mock</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ChannelStorageRetrieval.h">
+      <Filter>storageRetrieval</Filter>
+    </ClInclude>
+    <ClInclude Include="src\RobotStorageRetrieval.h">
+      <Filter>storageRetrieval</Filter>
+    </ClInclude>
+    <ClInclude Include="src\StorageRetrievalMgr.h">
+      <Filter>storageRetrieval</Filter>
+    </ClInclude>
+    <ClInclude Include="src\StorageRetrievalTimer.h">
+      <Filter>storageRetrieval</Filter>
+    </ClInclude>
+    <ClInclude Include="src\RTSPClientCommon.h">
+      <Filter>rtsp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\RTSPMediaSource.h">
+      <Filter>rtsp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\RTSPSession.h">
+      <Filter>rtsp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UnsRTSPClient.h">
+      <Filter>rtsp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UnsRTSPSink.h">
+      <Filter>rtsp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\onvifsdk\UnsOnvifSdk.h">
+      <Filter>onvifsdk</Filter>
+    </ClInclude>
+    <ClInclude Include="src\onvifProxy\mecevp.h">
+      <Filter>onvifproxy</Filter>
+    </ClInclude>
+    <ClInclude Include="src\onvifProxy\smdevp.h">
+      <Filter>onvifproxy</Filter>
+    </ClInclude>
+    <ClInclude Include="src\onvifProxy\soapH.h">
+      <Filter>onvifproxy</Filter>
+    </ClInclude>
+    <ClInclude Include="src\onvifProxy\soapStub.h">
+      <Filter>onvifproxy</Filter>
+    </ClInclude>
+    <ClInclude Include="src\onvifProxy\stdsoap2.h">
+      <Filter>onvifproxy</Filter>
+    </ClInclude>
+    <ClInclude Include="src\onvifProxy\threads.h">
+      <Filter>onvifproxy</Filter>
+    </ClInclude>
+    <ClInclude Include="src\onvifProxy\wsaapi.h">
+      <Filter>onvifproxy</Filter>
+    </ClInclude>
+    <ClInclude Include="src\onvifProxy\wsdd_nsmap.h">
+      <Filter>onvifproxy</Filter>
+    </ClInclude>
+    <ClInclude Include="src\onvifProxy\wsseapi.h">
+      <Filter>onvifproxy</Filter>
+    </ClInclude>
+    <ClInclude Include="src\IMediaSourceMgrV2.h">
+      <Filter>baseV2</Filter>
+    </ClInclude>
+    <ClInclude Include="src\IRobotMediaSource.h">
+      <Filter>baseV2</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UnsRobotMediaSource.h">
+      <Filter>baseV2</Filter>
+    </ClInclude>
+    <ClInclude Include="src\RtspRobotMediaSource.h">
+      <Filter>baseV2</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ClientRobotMediaSource.h">
+      <Filter>baseV2</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UnsMediaSourceMgrV2.h">
+      <Filter>baseV2</Filter>
+    </ClInclude>
+    <ClInclude Include="src\RtspMediaSourceMgrV2.h">
+      <Filter>baseV2</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UnsMediaSource.h">
+      <Filter>uns</Filter>
+    </ClInclude>
+    <ClInclude Include="src\MockRobotMediaSource.h">
+      <Filter>mock</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ProxyRobotSnapshotConsumerMgr.h">
+      <Filter>consumer</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ProxyRobotSnapshotConsumer.h">
+      <Filter>consumer</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ProxySnapshotConsumer.h">
+      <Filter>consumer</Filter>
+    </ClInclude>
+    <ClInclude Include="src\IMediaBase.h">
+      <Filter>base</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UnsPCMAudioSource.h">
+      <Filter>rtsp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\uns_rtmp\UnsRtmpSender.h">
+      <Filter>uns_rtmp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\AudioCodec.h">
+      <Filter>rtsp</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

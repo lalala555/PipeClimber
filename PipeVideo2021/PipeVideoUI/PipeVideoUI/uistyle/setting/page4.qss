@@ -1,0 +1,75 @@
+QWidget{
+        background-color: rgb(255, 255, 255);
+}
+
+QLabel{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #666666;
+line-height: 72px;
+}
+
+QLineEdit{
+background: #E6E6E6;
+border: 1px solid #1C90D5;
+border-radius: 6px;
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #1C90D5;
+line-height: 46px;
+}
+
+#VideoSetTitle{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #333333;
+line-height: 72px;
+}
+
+#SoftwareTitle{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #333333;
+line-height: 72px;
+}
+
+QPushButton{
+background: #1C90D5;
+border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FEFEFE;
+line-height: 72px;
+}
+QPushButton::pressed{
+background: rgba(28, 144, 213, 0.5);
+}
+QPushButton::checked{
+background: rgba(28, 144, 213, 0.5);
+}
+
+QSlider{
+        background: #999999;
+}
+QSlider::groove:Horizontal{
+        background-color: rgba(255, 255, 255, 0);
+        padding-top: 1px;
+}
+QSlider::sub-page:Horizontal{
+        background: #1C90D5;
+        border: 1px solid #1DB9E5;
+}
+QSlider::handle:Horizontal{
+        height: 15px;
+        width: 15px;
+        border-image: url(:/ImageResources/setting/qiset-leftline-icon1.png);
+}
+
+#VideoLabel{
+border-image: url(:/ImageResources/setting/set-video-bg.png);
+}

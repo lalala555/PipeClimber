@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>FileDialog</class>
+ <widget class="QDialog" name="FileDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1600</width>
+    <height>900</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">#FileDialog{
+background-color: rgb(0, 0, 108);
+}
+</string>
+  </property>
+  <widget class="QWidget" name="TitleWidget" native="true">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1600</width>
+     <height>80</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">border-image: url(:/resource/secondarypage_dark/meiti-listicon-listbg2.png);</string>
+   </property>
+   <widget class="QPushButton" name="CloseBtn">
+    <property name="geometry">
+     <rect>
+      <x>1550</x>
+      <y>27</y>
+      <width>30</width>
+      <height>30</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-image: url(:/resource/secondarypage_dark/set-lefticon-del2.png);</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="flat">
+     <bool>true</bool>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QWidget" name="BottomWidget" native="true">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>820</y>
+     <width>1600</width>
+     <height>80</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">border-image: url(:/resource/secondarypage_dark/set-mainlist-bg1.png);</string>
+   </property>
+  </widget>
+  <widget class="QTableWidget" name="FileTableWidget">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>160</y>
+     <width>1600</width>
+     <height>660</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">#FileTableWidget{
+	background-color: rgb(0, 0, 129);
+	text-align: center;
+}
+QTableView::item{
+	
+	border-image: url(:/resource/secondarypage_dark/set-mainlist-bg1.png);
+	color: #ffffff;
+}
+
+QHeaderView::section{
+	border-image: url(:/resource/secondarypage_dark/set-mainlist-bg2.png);
+	color:  rgb(0, 0, 0);
+}</string>
+   </property>
+   <attribute name="horizontalHeaderMinimumSectionSize">
+    <number>100</number>
+   </attribute>
+   <attribute name="horizontalHeaderDefaultSectionSize">
+    <number>228</number>
+   </attribute>
+   <row>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="textAlignment">
+     <set>AlignCenter</set>
+    </property>
+   </row>
+   <column>
+    <property name="text">
+     <string/>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string/>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>文件名.格式</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>修改日期</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>创建人</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>项目信息</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>文件大小</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>操作</string>
+    </property>
+   </column>
+   <item row="0" column="0">
+    <property name="text">
+     <string/>
+    </property>
+    <property name="textAlignment">
+     <set>AlignCenter</set>
+    </property>
+   </item>
+   <item row="0" column="2">
+    <property name="text">
+     <string>weqweqwewq.mp4</string>
+    </property>
+    <property name="textAlignment">
+     <set>AlignLeading|AlignVCenter</set>
+    </property>
+   </item>
+   <item row="0" column="3">
+    <property name="text">
+     <string>sdwasdwa</string>
+    </property>
+   </item>
+   <item row="0" column="4">
+    <property name="text">
+     <string>asdwasd</string>
+    </property>
+   </item>
+   <item row="0" column="5">
+    <property name="text">
+     <string>asdwasd</string>
+    </property>
+   </item>
+   <item row="0" column="6">
+    <property name="text">
+     <string>asdwad</string>
+    </property>
+   </item>
+   <item row="0" column="7">
+    <property name="text">
+     <string>asdasd</string>
+    </property>
+   </item>
+  </widget>
+  <widget class="QWidget" name="FileOperateWidget" native="true">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>80</y>
+     <width>1600</width>
+     <height>80</height>
+    </rect>
+   </property>
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>30</y>
+      <width>100</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: rgb(255, 255, 255);</string>
+    </property>
+    <property name="text">
+     <string>媒体文件列表</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="FileVideoBtn">
+    <property name="geometry">
+     <rect>
+      <x>170</x>
+      <y>30</y>
+      <width>75</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-image: url(:/resource/secondarypage_dark/meiti-listicon-btnbg2.png);
+color: rgb(255, 255, 255);</string>
+    </property>
+    <property name="text">
+     <string>视频</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="FileImageBtn">
+    <property name="geometry">
+     <rect>
+      <x>246</x>
+      <y>30</y>
+      <width>75</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-image: url(:/resource/secondarypage_dark/set-leftbtn-shuibg2.png);
+color: rgb(255, 255, 255);</string>
+    </property>
+    <property name="text">
+     <string>图片</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="FileSearchLineedit">
+    <property name="geometry">
+     <rect>
+      <x>980</x>
+      <y>30</y>
+      <width>180</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="FileSearchBtn">
+    <property name="geometry">
+     <rect>
+      <x>1160</x>
+      <y>30</y>
+      <width>25</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-image: url(:/resource/secondarypage_dark/meiti-listicon-search.png);
+border-left: 1px solid red;
+border-right: 1px solid red;
+border-top: 1px solid red;
+border-bottom: 1px solid red;</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="CalendarBtn">
+    <property name="geometry">
+     <rect>
+      <x>1440</x>
+      <y>30</y>
+      <width>25</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-image: url(:/resource/secondarypage_dark/meiti-listicon-riqi.png);</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QCalendarWidget" name="CalendarWidget">
+   <property name="geometry">
+    <rect>
+     <x>1350</x>
+     <y>190</y>
+     <width>248</width>
+     <height>197</height>
+    </rect>
+   </property>
+  </widget>
+  <zorder>FileOperateWidget</zorder>
+  <zorder>TitleWidget</zorder>
+  <zorder>BottomWidget</zorder>
+  <zorder>FileTableWidget</zorder>
+  <zorder>CalendarWidget</zorder>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

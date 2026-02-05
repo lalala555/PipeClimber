@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="FFmpeg2Mp4.cpp" />
+    <ClCompile Include="SdlRender.cpp" />
+    <ClCompile Include="USRPlayer.cpp" />
+    <ClCompile Include="YuvH264Muxer.cpp" />
+    <ClCompile Include="UnsIconv.cpp" />
+    <ClCompile Include="YuvTextOverlay.cpp" />
+    <ClCompile Include="SdlAudioCapture.cpp">
+      <Filter>audio\capture</Filter>
+    </ClCompile>
+    <ClCompile Include="WinAudioCapture.cpp">
+      <Filter>audio\capture</Filter>
+    </ClCompile>
+    <ClCompile Include="YuvH264PipeMuxer.cpp" />
+    <ClCompile Include="RecordPipeClient.cpp" />
+    <ClCompile Include="WinAudioDecoder.cpp">
+      <Filter>audio\player</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="FFmpeg2Mp4.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="SdlRender.h" />
+    <ClInclude Include="USRPlayer.h" />
+    <ClInclude Include="YuvH264Muxer.h" />
+    <ClInclude Include="UnsIconv.h" />
+    <ClInclude Include="YuvTextOverlay.h" />
+    <ClInclude Include="SdlAudioCapture.h">
+      <Filter>audio\capture</Filter>
+    </ClInclude>
+    <ClInclude Include="WinAudioCapture.h">
+      <Filter>audio\capture</Filter>
+    </ClInclude>
+    <ClInclude Include="YuvH264PipeMuxer.h" />
+    <ClInclude Include="RecordPipeClient.h" />
+    <ClInclude Include="IAudioCapture.h">
+      <Filter>audio\capture</Filter>
+    </ClInclude>
+    <ClInclude Include="WinAudioDecoder.h">
+      <Filter>audio\player</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="usr_player.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="audio">
+      <UniqueIdentifier>{4e0725a9-f892-4897-a9eb-031d165009ab}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="audio\capture">
+      <UniqueIdentifier>{6536d58e-5be2-4692-a606-f177e51bfd1d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="audio\player">
+      <UniqueIdentifier>{69d265cb-9697-4acd-8fdd-aa093043b3ad}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

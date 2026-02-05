@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+package Srod.CallBackType;
+
+enum SROD_CB_TYPE{
+    CB_LICENSE_INFO                                      = 0;    //授权信息回调
+	
+    CB_CABLE_CAR_ATTRIBUTE                               = 200;  //线车属性
+    CB_CABLE_CAR_STATUS                                  = 201;  //线车状态
+    CB_CABLE_CAR_CTRL                                    = 202;  //线车控制
+    CB_CAR_ATTRIBUTE                                     = 300;  //车体属性
+    CB_CAR_STATUS                                        = 301;  //车体状态
+    CB_CAR_CTRL                                          = 302;  //车体控制
+    CB_PTZ_ATTRIBUTE                                     = 400;  //云台属性
+    CB_PTZ_STATUS                                        = 401;  //云台状态
+    CB_PTZ_CTRL                                          = 402;  //云台控制
+
+	CB_NETWORK_CONNECTED                                 = 2000; //网络已连接
+	CB_NETWORK_DISCONNECT                                = 2001; //网络连接断开
+	
+	CB_PLAYBACK_END                                      = 3000; //回放结束
+	CB_PLAYBACK_STATUS                                   = 3001; //回放状态
+
+
+}
+

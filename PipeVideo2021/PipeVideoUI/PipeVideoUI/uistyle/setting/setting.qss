@@ -1,0 +1,119 @@
+#BodyWidget{
+background: #E6E6E6;
+}
+
+#HeadWidget{
+background: #1C90D5;
+border-radius: 6px;
+}
+
+#AdvancedSetBtn,
+#OSDSetBtn,
+#OtherSetBtn,
+#SystemSetBtn,
+#UserSetBtn{
+color: rgb(255, 255, 255);
+border-radius: 6px;
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+background: rgba(29, 185, 229, 0.5);
+line-height: 72px;
+}
+#AdvancedSetBtn::checked,
+#OSDSetBtn::checked,
+#OtherSetBtn::checked,
+#SystemSetBtn::checked,
+#UserSetBtn::checked{
+background: #FFFFFF;
+color: #1C9BD9;
+}
+
+#CancelBtn,
+#SaveBtn{
+background: #1DB9E5;
+border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FEFEFE;
+line-height: 72px;
+}
+#CancelBtn:pressed,
+#SaveBtn:pressed{
+color: #1C9BD9;
+background: #FFFFFF;
+}
+
+#TitleLabel{
+background: #1C90D5;
+border-top-left-radius: 13px;
+border-top-right-radius: 13px;
+}
+
+#BottomLabel{
+background: #1C90D5;
+border-bottom-left-radius: 13px;
+border-bottom-right-radius: 13px;
+}
+
+#TitleText{
+font-size: 20px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #FEFEFE;
+line-height: 72px;
+}
+
+#CloseBtn{
+border-image: url(:/ImageResources/setting/set-lefticon-del1.png);
+}
+#CloseBtn::pressed{
+        border-image: url(:/ImageResources/media/set-lefticon-del2.png);
+		
+}
+
+QTabWidget{
+        background-color: rgb(255, 255, 255);
+        border-color: rgba(255, 255, 255, 0);
+        border-radius: 6px;
+}
+QTabBar::tab{
+        width:200px;
+        height:40px;
+        font-size: 15px;
+        font-family: Microsoft YaHei;
+        font-weight: 400;
+        color: #888888;
+        line-height: 72px;
+        border-color: rgba(255, 255, 255, 0);
+        /*background-color: #E6E6E6;*/
+}
+QTabBar::tab:selected{
+        font-weight: bold;
+		font-size: 15px;
+        color: #1C9BD9;
+        line-height: 72px;
+        /*background-color: rgb(255, 255, 255);*/
+}
+
+QTableWidget{
+        border:none;
+        font-size: 14px;
+        font-family: Microsoft YaHei;
+        font-weight: 400;
+        color: #333333;
+        line-height: 42px;
+}
+
+QHeaderView::section{
+        font-size: 14px;
+        font-family: Microsoft YaHei;
+        font-weight: 400;
+        color: #666666;
+        line-height: 72px;
+}
+
+QTableWidget::item{
+        background: #EBEBEB;
+}

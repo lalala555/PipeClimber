@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordConfig>
+	<!--QSV开关， 0：关 1：开 -->
+	<EnableQSV>1</EnableQSV>
+	<!--录像文件编码类型， H264 H265/HEVC 两种-->
+    <EncodeType Type="H264"/>
+	<!--I帧组大小， 默认25-->
+    <GopSzie>25</GopSzie>
+	<!--帧率， 0-30之间 0：开启自适应帧率 -->
+    <FrameRate>0</FrameRate>
+	<H264>
+	<!--质量因子， QMax越大视频质量越差 文件越小 -->
+		<QMinQMax QMin="10" QMax="35"/>
+	</H264>
+	<H265>
+	<!--HEVC质量因子， Quality越大视频质量越差 文件越小 -->
+		<Quality>36</Quality>
+	</H265>
+</RecordConfig>

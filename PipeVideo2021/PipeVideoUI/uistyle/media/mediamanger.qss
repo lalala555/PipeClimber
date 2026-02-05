@@ -1,0 +1,239 @@
+﻿QLabel{
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FEFEFE;
+background:transparent;
+border:none;
+}
+
+QLineEdit{
+width: 280px;
+height: 32px;
+background: rgba(51,115,196,0.1);
+border: 1px solid #3373C4;
+opacity: 0.6;
+border-radius: 6px;
+width: 84px;
+height: 12px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #1C9BD9;
+line-height: 46px;
+}
+
+QCheckBox{ 
+        background: rgba(51,115,196,0.3);
+        border: 1px solid #3373C4;
+        border-radius: 6px;
+}
+QCheckBox::indicator:unchecked {
+        image: url(:/ImageResources/media/meiti-listicon-check1.png);
+}
+QCheckBox::indicator:checked {
+        image: url(:/ImageResources/media/meiti-listicon-check2.png);
+}
+
+QComboBox {
+    background: #E6E6E6;
+    border: 1px solid #1C9BD9;
+    border-radius: 6px;
+font-size: 10px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #1C9BD9;
+line-height: 46px;
+background: rgba(51,115,196,0.3);
+margin-right: 10px;
+margin-left: 10px;
+}
+QComboBox::drop-down {
+      border-image: url(:/ImageResources/media/edit-lefticon-down-1.png);
+      width: 14px;
+      height: 17px;
+      margin-right: 5px;
+      margin-top: 7px;
+}
+QComboBox QAbstractItemView
+{
+	selection-background-color: #1C90D5;
+	background: #133D7E;	
+    border: 1px solid #3373C4;
+	padding-left: 10px;
+	color:#1DB9E5;
+}
+
+QListWidget{
+        border: none;
+        background-color: #0D213F;
+}
+
+#BgLab{
+background: #0D213F;
+}
+
+#MediaManagerLab {
+    font-size: 20px;
+    font-family: Microsoft YaHei;
+    font-weight: 400;
+    color: #FEFEFE;
+    line-height: 72px;
+	width: 84px;
+    height: 20px;
+	border:none;
+}
+
+#CloseBtn {
+        background-color: rgba(255, 255, 255, 0);
+		border:none;
+        border-image: url(:/ImageResources/media/set-lefticon-del1.png);
+}
+#CloseBtn:pressed {
+        background-color: rgba(255, 255, 255, 0);
+		border:none;
+        border-image: url(:/ImageResources/media/set-lefticon-del2.png);
+}
+
+
+#DateBtn{
+border-image: url(:/ImageResources/media/meiti-mediaicon-rili.png);
+background-color: rgba(255, 255, 255, 0);
+}
+#DateBtn::pressed{
+border-image: url(:/ImageResources/media/meiti-mediaicon-rili1.png);
+}
+#SearchBtn{
+background-color: rgba(255, 255, 255, 0);
+border-image: url(:/ImageResources/media/meiti-mediaicon-search.png);
+}
+#SearchBtn::pressed{
+border-image: url(:/ImageResources/media/meiti-mediaicon-search1.png);
+}
+
+
+#TitleLabel{
+background: #133D7E;
+border-top-left-radius: 13px;
+border-top-right-radius: 13px;
+border-bottom-left-radius: 0px;
+border-bottom-right-radius: 0px;
+}
+
+#BottomLabel{
+background: #133D7E;
+border-top-left-radius: 0px;
+border-top-right-radius: 0px;
+border-bottom-left-radius: 13px;
+border-bottom-right-radius: 13px;
+}
+
+#MediaListLab{
+width: 102px;
+height: 17px;
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FEFEFE;
+line-height: 72px;
+border:none;
+}
+
+QPushButton{
+        font-size: 12px;
+        font-family: Microsoft YaHei;
+        font-weight: 400;
+        color: #3373C4;
+        line-height: 46px;  
+        background: rgba(51,115,196,0.3);
+        border: 1px solid #3373C4;
+        border-radius: 6px;
+}
+QPushButton::pressed{
+        color: #1C9BD9;
+        background: #FFFFFF;
+}
+
+QPushButton::checked{
+        color: #1C9BD9;
+}
+
+#SwitchPhotoDataBtn {
+    border-top-left-radius: 0px;
+    border-bottom-left-radius: 0px;
+	color: #FEFEFE;
+}
+#SwitchPhotoDataBtn:checked {
+    border-top-left-radius: 0px;
+    border-bottom-left-radius: 0px;
+	color: #FEFEFE;
+	background: rgba(28,144,213,0.59);
+}
+
+#SwitchVideoDataBtn {
+    border-top-right-radius: 0px;
+    border-bottom-right-radius: 0px;
+	color: #FEFEFE;
+}
+#SwitchVideoDataBtn:checked {
+    border-top-right-radius: 0px;
+    border-bottom-right-radius: 0px;
+	color: #FEFEFE;
+	background: rgba(28,144,213,0.59);
+}
+
+QListView 
+{
+      show-decoration-selected: 1; /* make the selection span the entire width of the view */
+}
+ 
+QListView::item:alternate 
+{
+      background: #EEEEEE;
+}
+ 
+QListView::item:selected 
+{
+        background-color: #1C90D5;
+}
+ 
+QListView::item:selected:!active 
+{
+        background-color: rgba(255, 255, 255, 0);
+}
+ 
+QListView::item:selected:active
+{
+        background-color: rgb(85, 0, 255);
+}
+ 
+QListView::item:hover
+{
+        background-color: #1C90D5;
+        border-radius: 6px;
+}
+
+QListWidget#listWidget
+{
+    alternate-background-color:blue;background:yellow
+}
+
+QScrollBar:vertical{
+ background-color: #0D213F;
+ margin:0px,0px,0px,0px;
+}
+
+QScrollBar::handle:vertical{
+background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 rgba(0, 0, 0, 50), stop:1 rgba(87, 98, 116, 255));
+        border: 1px solid #000000;
+        border-radius: 4px;
+}
+QScrollBar::sub-page:vertical{
+        background-color:transparent;
+}
+QScrollBar::add-page:vertical{
+        background-color:transparent;
+}
+QToolButton#qt_calendar_monthbutton,#qt_calendar_yearbutton{
+width:100px;
+}

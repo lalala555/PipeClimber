@@ -1,0 +1,199 @@
+﻿QLabel{
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #393939;
+line-height: 72px;
+}
+
+QLineEdit{
+background: #E6E6E6;
+border: 1px solid #1C9BD9;
+border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #1C9BD9;
+line-height: 46px;
+}
+
+QCheckBox{
+        background: #FFFFFF;
+        border: 1px solid #9B9B9B;
+        border-radius: 3px;
+}
+QCheckBox::indicator:unchecked {
+        image: url(:/ImageResources/media/meiti-listicon-check1.png);
+}
+QCheckBox::indicator:checked {
+        image: url(:/ImageResources/media/meiti-listicon-check2.png);
+}
+
+QComboBox {
+    background: #E6E6E6;
+    border: 1px solid #1C9BD9;
+    border-radius: 6px;
+font-size: 10px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #1C9BD9;
+line-height: 46px;
+}
+QComboBox::drop-down {
+      border-image: url(:/ImageResources/media/edit-lefticon-down-1.png);
+      width: 14px;
+      height: 17px;
+      margin-right: 10px;
+      margin-top: 7px;
+}
+
+QListWidget{
+        border: none;
+        background-color: rgba(255, 255, 255, 0);
+}
+
+#BgLab{
+background: #E6E6E6;
+}
+
+#MediaManagerLab {
+    font-size: 20px;
+    font-family: Microsoft YaHei;
+    font-weight: bold;
+    color: #FEFEFE;
+    line-height: 72px;
+}
+
+#CloseBtn {
+        background-color: rgba(255, 255, 255, 0);
+        border-image: url(:/ImageResources/media/set-lefticon-del1.png);
+}
+#CloseBtn:pressed {
+        background-color: rgba(255, 255, 255, 0);
+    border-image: url(:/ImageResources/media/set-lefticon-del2.png);
+}
+
+#SearchBtn{
+background-color: rgba(255, 255, 255, 0);
+border-image: url(:/ImageResources/media/meiti-mediaicon-search.png);
+}
+#SearchBtn::pressed{
+border-image: url(:/ImageResources/media/meiti-mediaicon-search1.png);
+}
+
+#DateBtn{
+border-image: url(:/ImageResources/media/meiti-mediaicon-rili.png);
+background-color: rgba(255, 255, 255, 0);
+}
+#DateBtn::pressed{
+border-image: url(:/ImageResources/media/meiti-mediaicon-rili1.png);
+}
+
+#TitleLabel{
+background: #1C90D5;
+border-top-left-radius: 13px;
+border-top-right-radius: 13px;
+}
+
+#BottomLabel{
+background: #1C90D5;
+border-bottom-left-radius: 13px;
+border-bottom-right-radius: 13px;
+}
+
+#MediaListLab{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #393939;
+line-height: 72px;
+}
+
+QPushButton{
+        font-size: 12px;
+    font-family: Microsoft YaHei;
+    font-weight: 400;
+    color: #FEFEFE;
+    line-height: 72px;
+    background: #1C9BD9;
+    border: 1px solid #1C9BD9;
+        border-radius: 6px;
+}
+QPushButton::pressed{
+        color: #1C9BD9;
+        background: #FFFFFF;
+}
+
+QPushButton:checked{
+        color: #1C9BD9;
+        background: #FFFFFF;
+}
+
+#SwitchPhotoDataBtn {
+    color: #1C9BD9;
+    background: #FFFFFF;
+    border-top-left-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+#SwitchPhotoDataBtn:pressed {
+    border-top-left-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+#SwitchPhotoDataBtn::checked{
+    color:#FFFFFF;
+    background:#1C9BD9;
+}
+
+#SwitchVideoDataBtn {
+    color: #1C9BD9;
+    background: #FFFFFF;
+    border-top-right-radius: 0px;
+    border-bottom-right-radius: 0px;
+}
+#SwitchVideoDataBtn:pressed {
+    border-top-right-radius: 0px;
+    border-bottom-right-radius: 0px;
+}
+#SwitchVideoDataBtn::checked{
+    color:#FFFFFF;
+    background:#1C9BD9;
+}
+
+QListView
+{
+      show-decoration-selected: 1; /* make the selection span the entire width of the view */
+}
+
+QListView::item:alternate
+{
+      background: #EEEEEE;
+}
+
+QListView::item:selected
+{
+        background-color: rgba(255, 255, 255, 0);
+}
+
+QListView::item:selected:!active
+{
+        background-color: rgba(255, 255, 255, 0);
+}
+
+QListView::item:selected:active
+{
+        background-color: rgb(85, 0, 255);
+}
+
+QListView::item:hover
+{
+        background-color: #1C90D5;
+        border-radius: 6px;
+}
+/*适用于开启交替颜色*/
+QListWidget#listWidget
+{
+    alternate-background-color:blue;background:yellow
+}
+QToolButton#qt_calendar_monthbutton,#qt_calendar_yearbutton{
+width:100px;
+}

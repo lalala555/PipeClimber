@@ -1,0 +1,54 @@
+#ProbationDialog{
+ background-color: transparent;  
+}
+
+QWidget
+{
+color:#000000;
+}
+QLineEdit
+{
+border-color:#000000;
+background:transparent;
+color:#000000;
+}
+
+#TitleLab{
+background: #1C9BD9;
+border-top-left-radius: 13px;
+border-top-right-radius: 13px;
+}
+
+#TitleText{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FEFEFE;
+line-height: 52px;
+}
+
+#BottomLab{
+background: #1C9BD9;
+border-bottom-left-radius: 13px;
+border-bottom-right-radius: 13px;
+}
+
+QPushButton{
+background: #1DB9E5;
+border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FFFFFF;
+}
+QPushButton:pressed{
+background: #FFFFFF;
+border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #1C9BD9;
+}
+#stackedWidget{
+  background-color: #FFFFFF;
+}

@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>WincanDialog</class>
+ <widget class="QDialog" name="WincanDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>640</width>
+    <height>360</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string notr="true"/>
+  </property>
+  <property name="styleSheet">
+   <string notr="true"/>
+  </property>
+  <widget class="QWidget" name="BodyWidget" native="true">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>54</y>
+     <width>640</width>
+     <height>252</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QComboBox QAbstractItemView
+{
+    selection-background-color: #1C90D5;
+    background: #EDF1F5;
+}</string>
+   </property>
+   <widget class="QLabel" name="SetNameLab">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>10</y>
+      <width>200</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>配置串口</string>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="SerialCBox">
+    <property name="geometry">
+     <rect>
+      <x>330</x>
+      <y>50</y>
+      <width>150</width>
+      <height>36</height>
+     </rect>
+    </property>
+    <property name="currentText">
+     <string notr="true"/>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="BaudCBox">
+    <property name="geometry">
+     <rect>
+      <x>330</x>
+      <y>120</y>
+      <width>150</width>
+      <height>36</height>
+     </rect>
+    </property>
+    <property name="currentText">
+     <string notr="true">9600</string>
+    </property>
+    <item>
+     <property name="text">
+      <string notr="true">9600</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string notr="true">14400</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string notr="true">19200</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string notr="true">28800</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string notr="true">38400</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string notr="true">57600</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string notr="true">115200</string>
+     </property>
+    </item>
+   </widget>
+   <widget class="QLabel" name="SerialLab">
+    <property name="geometry">
+     <rect>
+      <x>200</x>
+      <y>50</y>
+      <width>100</width>
+      <height>36</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>串口号</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="BaudLab">
+    <property name="geometry">
+     <rect>
+      <x>200</x>
+      <y>120</y>
+      <width>100</width>
+      <height>36</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>波特率</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="MinimizeBtn">
+    <property name="geometry">
+     <rect>
+      <x>270</x>
+      <y>190</y>
+      <width>100</width>
+      <height>30</height>
+     </rect>
+    </property>
+    <property name="minimumSize">
+     <size>
+      <width>100</width>
+      <height>30</height>
+     </size>
+    </property>
+    <property name="maximumSize">
+     <size>
+      <width>200</width>
+      <height>30</height>
+     </size>
+    </property>
+    <property name="text">
+     <string>隐藏程序</string>
+    </property>
+    <property name="checkable">
+     <bool>true</bool>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QWidget" name="BottomLabel" native="true">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>306</y>
+     <width>640</width>
+     <height>54</height>
+    </rect>
+   </property>
+   <widget class="QPushButton" name="OkBtn">
+    <property name="geometry">
+     <rect>
+      <x>270</x>
+      <y>12</y>
+      <width>100</width>
+      <height>30</height>
+     </rect>
+    </property>
+    <property name="minimumSize">
+     <size>
+      <width>100</width>
+      <height>30</height>
+     </size>
+    </property>
+    <property name="maximumSize">
+     <size>
+      <width>200</width>
+      <height>30</height>
+     </size>
+    </property>
+    <property name="text">
+     <string>启动</string>
+    </property>
+    <property name="checkable">
+     <bool>true</bool>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QWidget" name="TitleLabel" native="true">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>640</width>
+     <height>54</height>
+    </rect>
+   </property>
+   <widget class="QLabel" name="DialogNameLab">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>12</y>
+      <width>141</width>
+      <height>30</height>
+     </rect>
+    </property>
+    <property name="minimumSize">
+     <size>
+      <width>100</width>
+      <height>20</height>
+     </size>
+    </property>
+    <property name="sizeIncrement">
+     <size>
+      <width>200</width>
+      <height>20</height>
+     </size>
+    </property>
+    <property name="text">
+     <string notr="true">WincanVX</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="CloseBtn">
+    <property name="geometry">
+     <rect>
+      <x>600</x>
+      <y>12</y>
+      <width>30</width>
+      <height>30</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string notr="true"/>
+    </property>
+   </widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

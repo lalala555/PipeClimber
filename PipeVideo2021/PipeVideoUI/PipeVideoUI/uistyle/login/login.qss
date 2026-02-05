@@ -1,0 +1,90 @@
+﻿QLabel{
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #343434;
+}
+
+QLineEdit{
+	border-image: url(:/ImageResources/login/login-input-bg1.png);
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+padding-left: 20px
+}
+QLineEdit::hover{
+	border-image: url(:/ImageResources/login/login-input-bg2.png);
+}
+
+QPushButton{
+	background-color: rgba(255, 255, 255, 0);
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+text-decoration: underline;
+color: #343434;
+}
+QPushButton:pressed{
+color: #1DB9E5;
+}
+
+QCheckBox::indicator:unchecked {
+	image: url(:/ImageResources/login/login-icon-check1.png);
+border: 1px;
+}
+QCheckBox::indicator:checked {
+	image: url(:/ImageResources/login/login-icon-check2.png);
+border: 1px;
+}
+QCheckBox{
+color: #343434;
+}
+
+#LoginDialog{
+	border-image: url(:/ImageResources/login/login-bg.png);
+}
+
+#RegisterBtn{
+	border-image: url(:/ImageResources/login/login-btnbg2-1.png);
+background: rgba(202, 237, 250, 0.73);
+border: 1px solid #66D4FF;
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #757575;
+text-decoration: none;
+}
+#RegisterBtn:pressed{
+	border-image: url(:/ImageResources/login/login-btnbg2-2.png);
+}
+
+#LoginBtn{
+	border-image: url(:/ImageResources/login/login-btnbg1-1.png);
+background: rgba(202, 237, 250, 0.73);
+border: 1px solid #66D4FF;
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FFFFFF;
+text-decoration: none;
+}
+#LoginBtn:pressed{
+	border-image: url(:/ImageResources/login/login-btnbg1-2.png);
+
+}
+
+#LoginTopLabel{
+border-image: url(:/ImageResources/login/login-title.png);
+}
+
+#LoginBodyLabel{
+border-image: url(:/ImageResources/login/login-boxbg.png);
+}
+
+#UserIcon{
+	border-image: url(:/ImageResources/login/login-input-icon1.png);
+}
+
+#PwdIcon{
+	border-image: url(:/ImageResources/login/login-input-icon2.png);
+}

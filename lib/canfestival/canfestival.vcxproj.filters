@@ -1,0 +1,133 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Make files">
+      <UniqueIdentifier>{0b31322a-c87b-42c3-b3fc-3b6effbda395}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include">
+      <UniqueIdentifier>{03ad03c9-685a-416d-a990-4da8793098d5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src">
+      <UniqueIdentifier>{47c2cede-ab3d-4e6e-b33e-2b44c2913171}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="debug.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="release.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <ClInclude Include="include\applicfg.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\can.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\canfestival.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\config.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\data.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\dcf.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\def.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\emcy.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\lifegrd.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\lss.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\nmtMaster.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\nmtSlave.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\objacces.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\objdictdef.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\pdo.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\sdo.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\states.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\sync.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\sysdep.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\timers.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\timerscfg.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\timers_driver.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClCompile Include="src\dcf.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\emcy.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lifegrd.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lss.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\nmtMaster.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\nmtSlave.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\objacces.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\pdo.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\sdo.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\states.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\sync.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\timer.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <None Include="debug_arm_zr.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="debug_arm_old.mak">
+      <Filter>Make files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Makefile" />
+  </ItemGroup>
+</Project>

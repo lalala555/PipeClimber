@@ -1,0 +1,2907 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1920</width>
+    <height>1080</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string notr="true"/>
+  </property>
+  <property name="styleSheet">
+   <string notr="true"/>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <widget class="QLabel" name="TitleLabel">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>1920</width>
+      <height>58</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string notr="true"/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="TitleLogLabel">
+    <property name="geometry">
+     <rect>
+      <x>49</x>
+      <y>10</y>
+      <width>91</width>
+      <height>37</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QWidget" name="LeftWidget" native="true">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>58</y>
+      <width>186</width>
+      <height>756</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <widget class="QPushButton" name="MediaBtn">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>0</y>
+       <width>186</width>
+       <height>126</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>
+
+媒体管理   </string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="SettingBtn">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>126</y>
+       <width>186</width>
+       <height>126</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>
+
+设置   </string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="VideoSetBtn">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>252</y>
+       <width>186</width>
+       <height>126</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>
+
+画面调节   </string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="RecordBtn">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>378</y>
+       <width>186</width>
+       <height>126</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>
+
+录像   </string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="SnapshotBtn">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>504</y>
+       <width>186</width>
+       <height>126</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>
+
+抓拍   </string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="CameraSwitchBtn">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>630</y>
+       <width>186</width>
+       <height>126</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>
+
+切换到后视   </string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="PtzWidget" native="true">
+    <property name="geometry">
+     <rect>
+      <x>17</x>
+      <y>895</y>
+      <width>174</width>
+      <height>174</height>
+     </rect>
+    </property>
+    <widget class="QPushButton" name="PtzDownBtn">
+     <property name="geometry">
+      <rect>
+       <x>87</x>
+       <y>0</y>
+       <width>76</width>
+       <height>78</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+     <property name="flat">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="PtzResetBtn">
+     <property name="geometry">
+      <rect>
+       <x>58</x>
+       <y>58</y>
+       <width>58</width>
+       <height>58</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+     <property name="flat">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="ZoomPlusBtn">
+     <property name="geometry">
+      <rect>
+       <x>110</x>
+       <y>43</y>
+       <width>63</width>
+       <height>87</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+     <property name="flat">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="PtzRightBtn">
+     <property name="geometry">
+      <rect>
+       <x>87</x>
+       <y>99</y>
+       <width>78</width>
+       <height>73</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+     <property name="flat">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="PtzUpBtn">
+     <property name="geometry">
+      <rect>
+       <x>12</x>
+       <y>0</y>
+       <width>77</width>
+       <height>73</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+     <property name="flat">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="ZoomSubBtn">
+     <property name="geometry">
+      <rect>
+       <x>1</x>
+       <y>42</y>
+       <width>63</width>
+       <height>87</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+     <property name="flat">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="PtzLeftBtn">
+     <property name="geometry">
+      <rect>
+       <x>11</x>
+       <y>99</y>
+       <width>78</width>
+       <height>73</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+     <property name="flat">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <zorder>PtzDownBtn</zorder>
+    <zorder>PtzRightBtn</zorder>
+    <zorder>ZoomPlusBtn</zorder>
+    <zorder>PtzUpBtn</zorder>
+    <zorder>ZoomSubBtn</zorder>
+    <zorder>PtzLeftBtn</zorder>
+    <zorder>PtzResetBtn</zorder>
+   </widget>
+   <widget class="QWidget" name="BottomWidget" native="true">
+    <property name="geometry">
+     <rect>
+      <x>250</x>
+      <y>939</y>
+      <width>1440</width>
+      <height>125</height>
+     </rect>
+    </property>
+    <widget class="QPushButton" name="PowerBtn">
+     <property name="geometry">
+      <rect>
+       <x>980</x>
+       <y>20</y>
+       <width>83</width>
+       <height>83</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="CloseBtn">
+     <property name="geometry">
+      <rect>
+       <x>1080</x>
+       <y>20</y>
+       <width>83</width>
+       <height>83</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+    </widget>
+    <widget class="QToolButton" name="Turn90Btn">
+     <property name="geometry">
+      <rect>
+       <x>6</x>
+       <y>7</y>
+       <width>61</width>
+       <height>52</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>一键90°</string>
+     </property>
+     <property name="icon">
+      <iconset>
+       <normaloff>:/ImageResources/homepage/footleft-icon1-1.png</normaloff>:/ImageResources/homepage/footleft-icon1-1.png</iconset>
+     </property>
+     <property name="iconSize">
+      <size>
+       <width>30</width>
+       <height>30</height>
+      </size>
+     </property>
+     <property name="toolButtonStyle">
+      <enum>Qt::ToolButtonTextUnderIcon</enum>
+     </property>
+    </widget>
+    <widget class="QToolButton" name="DefogBtn">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>7</y>
+       <width>57</width>
+       <height>52</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>除雾</string>
+     </property>
+     <property name="icon">
+      <iconset>
+       <normaloff>:/ImageResources/homepage/footleft-icon2-1.png</normaloff>
+       <normalon>:/ImageResources/homepage/footleft-icon2-2.png</normalon>:/ImageResources/homepage/footleft-icon2-1.png</iconset>
+     </property>
+     <property name="iconSize">
+      <size>
+       <width>30</width>
+       <height>30</height>
+      </size>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+     <property name="toolButtonStyle">
+      <enum>Qt::ToolButtonTextUnderIcon</enum>
+     </property>
+    </widget>
+    <widget class="QToolButton" name="FocusBtn">
+     <property name="geometry">
+      <rect>
+       <x>200</x>
+       <y>7</y>
+       <width>57</width>
+       <height>52</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>聚焦</string>
+     </property>
+     <property name="icon">
+      <iconset>
+       <normaloff>:/ImageResources/homepage/footleft-icon3-1.png</normaloff>
+       <normalon>:/ImageResources/homepage/footleft-icon3-2.png</normalon>:/ImageResources/homepage/footleft-icon3-1.png</iconset>
+     </property>
+     <property name="iconSize">
+      <size>
+       <width>30</width>
+       <height>30</height>
+      </size>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+     <property name="toolButtonStyle">
+      <enum>Qt::ToolButtonTextUnderIcon</enum>
+     </property>
+    </widget>
+    <widget class="QToolButton" name="Turn360Btn">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>65</y>
+       <width>64</width>
+       <height>52</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>一键环扫</string>
+     </property>
+     <property name="icon">
+      <iconset>
+       <normaloff>:/ImageResources/homepage/footleft-icon5-1.png</normaloff>:/ImageResources/homepage/footleft-icon5-1.png</iconset>
+     </property>
+     <property name="iconSize">
+      <size>
+       <width>30</width>
+       <height>30</height>
+      </size>
+     </property>
+     <property name="toolButtonStyle">
+      <enum>Qt::ToolButtonTextUnderIcon</enum>
+     </property>
+    </widget>
+    <widget class="QToolButton" name="GpsBtn">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>65</y>
+       <width>57</width>
+       <height>52</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>定位</string>
+     </property>
+     <property name="icon">
+      <iconset>
+       <normaloff>:/ImageResources/homepage/footright-icon1-1.png</normaloff>
+       <normalon>:/ImageResources/homepage/footright-icon1-2.png</normalon>:/ImageResources/homepage/footright-icon1-1.png</iconset>
+     </property>
+     <property name="iconSize">
+      <size>
+       <width>30</width>
+       <height>30</height>
+      </size>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+     <property name="toolButtonStyle">
+      <enum>Qt::ToolButtonTextUnderIcon</enum>
+     </property>
+    </widget>
+    <widget class="QToolButton" name="LaserBtn">
+     <property name="geometry">
+      <rect>
+       <x>200</x>
+       <y>65</y>
+       <width>57</width>
+       <height>52</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>激光</string>
+     </property>
+     <property name="icon">
+      <iconset>
+       <normaloff>:/ImageResources/homepage/footleft-icon4-1.png</normaloff>
+       <normalon>:/ImageResources/homepage/footleft-icon4-2.png</normalon>:/ImageResources/homepage/footleft-icon4-1.png</iconset>
+     </property>
+     <property name="iconSize">
+      <size>
+       <width>30</width>
+       <height>30</height>
+      </size>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+     <property name="toolButtonStyle">
+      <enum>Qt::ToolButtonTextUnderIcon</enum>
+     </property>
+    </widget>
+    <widget class="QWidget" name="DefogWidget" native="true">
+     <property name="geometry">
+      <rect>
+       <x>110</x>
+       <y>65</y>
+       <width>150</width>
+       <height>54</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <widget class="QCheckBox" name="DefogCheck">
+      <property name="geometry">
+       <rect>
+        <x>42</x>
+        <y>21</y>
+        <width>36</width>
+        <height>18</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string notr="true"/>
+      </property>
+     </widget>
+     <widget class="QLabel" name="DefogTime">
+      <property name="geometry">
+       <rect>
+        <x>90</x>
+        <y>22</y>
+        <width>51</width>
+        <height>16</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string notr="true">00:00</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="DefogState">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>22</y>
+        <width>31</width>
+        <height>15</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string notr="true">OFF</string>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="FocusWidget" native="true">
+     <property name="geometry">
+      <rect>
+       <x>110</x>
+       <y>65</y>
+       <width>140</width>
+       <height>54</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <widget class="QPushButton" name="FocusAutoBtn">
+      <property name="geometry">
+       <rect>
+        <x>57</x>
+        <y>17</y>
+        <width>25</width>
+        <height>25</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string notr="true"/>
+      </property>
+      <property name="checkable">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="FocusAddBtn">
+      <property name="geometry">
+       <rect>
+        <x>15</x>
+        <y>17</y>
+        <width>25</width>
+        <height>25</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string notr="true"/>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="FocusSubBtn">
+      <property name="geometry">
+       <rect>
+        <x>100</x>
+        <y>17</y>
+        <width>25</width>
+        <height>25</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string notr="true"/>
+      </property>
+     </widget>
+     <zorder>FocusAutoBtn</zorder>
+     <zorder>FocusSubBtn</zorder>
+     <zorder>FocusAddBtn</zorder>
+    </widget>
+    <widget class="QLabel" name="TakeupMarkTop">
+     <property name="geometry">
+      <rect>
+       <x>1270</x>
+       <y>20</y>
+       <width>16</width>
+       <height>6</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">border-image: url(:/ImageResources/homepage/home-mark-left1.png);</string>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QLabel" name="TakeupMarkBottom">
+     <property name="geometry">
+      <rect>
+       <x>1267</x>
+       <y>28</y>
+       <width>16</width>
+       <height>6</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">border-image: url(:/ImageResources/homepage/home-mark-right1.png);</string>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QToolButton" name="TakeupBtn">
+     <property name="geometry">
+      <rect>
+       <x>1180</x>
+       <y>5</y>
+       <width>85</width>
+       <height>50</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>手动收放线</string>
+     </property>
+     <property name="icon">
+      <iconset>
+       <normaloff>:/ImageResources/homepage/home-takeup1.png</normaloff>
+       <normalon>:/ImageResources/homepage/home-takeup2.png</normalon>:/ImageResources/homepage/home-takeup1.png</iconset>
+     </property>
+     <property name="iconSize">
+      <size>
+       <width>30</width>
+       <height>30</height>
+      </size>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+     <property name="toolButtonStyle">
+      <enum>Qt::ToolButtonTextUnderIcon</enum>
+     </property>
+    </widget>
+    <widget class="QToolButton" name="TakeupAutoBtn">
+     <property name="geometry">
+      <rect>
+       <x>1285</x>
+       <y>5</y>
+       <width>85</width>
+       <height>50</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>自动收放线</string>
+     </property>
+     <property name="icon">
+      <iconset>
+       <normaloff>:/ImageResources/homepage/home-takeupauto1.png</normaloff>
+       <normalon>:/ImageResources/homepage/home-takeupauto2.png</normalon>:/ImageResources/homepage/home-takeupauto1.png</iconset>
+     </property>
+     <property name="iconSize">
+      <size>
+       <width>30</width>
+       <height>30</height>
+      </size>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+     <property name="toolButtonStyle">
+      <enum>Qt::ToolButtonTextUnderIcon</enum>
+     </property>
+    </widget>
+    <widget class="QWidget" name="TakeupAutoWidget" native="true">
+     <property name="geometry">
+      <rect>
+       <x>1180</x>
+       <y>60</y>
+       <width>191</width>
+       <height>62</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <widget class="QSlider" name="TakeupAutoSlider">
+      <property name="geometry">
+       <rect>
+        <x>28</x>
+        <y>30</y>
+        <width>130</width>
+        <height>8</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="maximum">
+       <number>100</number>
+      </property>
+      <property name="singleStep">
+       <number>1</number>
+      </property>
+      <property name="tracking">
+       <bool>false</bool>
+      </property>
+      <property name="orientation">
+       <enum>Qt::Horizontal</enum>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="TakeupAutoGearSub">
+      <property name="geometry">
+       <rect>
+        <x>5</x>
+        <y>24</y>
+        <width>20</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string notr="true"/>
+      </property>
+      <property name="flat">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="TakeupAutoGearAdd">
+      <property name="geometry">
+       <rect>
+        <x>162</x>
+        <y>24</y>
+        <width>20</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string notr="true"/>
+      </property>
+      <property name="flat">
+       <bool>true</bool>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="TakeupWidget" native="true">
+     <property name="geometry">
+      <rect>
+       <x>1180</x>
+       <y>60</y>
+       <width>191</width>
+       <height>62</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <widget class="QPushButton" name="PullBtn">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>12</y>
+        <width>60</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string>收线</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="ReleaseBtn">
+      <property name="geometry">
+       <rect>
+        <x>110</x>
+        <y>12</y>
+        <width>60</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string>放线</string>
+      </property>
+     </widget>
+     <widget class="QSlider" name="TakeupSlider">
+      <property name="geometry">
+       <rect>
+        <x>28</x>
+        <y>42</y>
+        <width>130</width>
+        <height>8</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="maximum">
+       <number>100</number>
+      </property>
+      <property name="singleStep">
+       <number>1</number>
+      </property>
+      <property name="tracking">
+       <bool>false</bool>
+      </property>
+      <property name="orientation">
+       <enum>Qt::Horizontal</enum>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="TakeupGearAdd">
+      <property name="geometry">
+       <rect>
+        <x>164</x>
+        <y>35</y>
+        <width>20</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string notr="true"/>
+      </property>
+      <property name="flat">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="TakeupGearSub">
+      <property name="geometry">
+       <rect>
+        <x>5</x>
+        <y>35</y>
+        <width>20</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string notr="true"/>
+      </property>
+      <property name="autoDefault">
+       <bool>false</bool>
+      </property>
+      <property name="default">
+       <bool>false</bool>
+      </property>
+      <property name="flat">
+       <bool>true</bool>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QToolButton" name="LiftUpBtn">
+     <property name="geometry">
+      <rect>
+       <x>1380</x>
+       <y>7</y>
+       <width>55</width>
+       <height>55</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>上升</string>
+     </property>
+     <property name="icon">
+      <iconset>
+       <normaloff>:/ImageResources/homepage/footright-icon3-1.png</normaloff>:/ImageResources/homepage/footright-icon3-1.png</iconset>
+     </property>
+     <property name="iconSize">
+      <size>
+       <width>30</width>
+       <height>30</height>
+      </size>
+     </property>
+     <property name="toolButtonStyle">
+      <enum>Qt::ToolButtonTextUnderIcon</enum>
+     </property>
+    </widget>
+    <widget class="QToolButton" name="LiftDownBtn">
+     <property name="geometry">
+      <rect>
+       <x>1380</x>
+       <y>68</y>
+       <width>55</width>
+       <height>55</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>下降</string>
+     </property>
+     <property name="icon">
+      <iconset>
+       <normaloff>:/ImageResources/homepage/footright-icon4-1.png</normaloff>:/ImageResources/homepage/footright-icon4-1.png</iconset>
+     </property>
+     <property name="iconSize">
+      <size>
+       <width>30</width>
+       <height>30</height>
+      </size>
+     </property>
+     <property name="toolButtonStyle">
+      <enum>Qt::ToolButtonTextUnderIcon</enum>
+     </property>
+    </widget>
+    <widget class="QLabel" name="PtzGearText">
+     <property name="geometry">
+      <rect>
+       <x>610</x>
+       <y>10</y>
+       <width>54</width>
+       <height>44</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="lineWidth">
+      <number>0</number>
+     </property>
+     <property name="text">
+      <string>机头
+挡位</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="CarGearAddBtn">
+     <property name="geometry">
+      <rect>
+       <x>459</x>
+       <y>17</y>
+       <width>25</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+     <property name="flat">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="CarGearSubBtn">
+     <property name="geometry">
+      <rect>
+       <x>419</x>
+       <y>17</y>
+       <width>25</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+     <property name="flat">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="MainLightAddBtn">
+     <property name="geometry">
+      <rect>
+       <x>474</x>
+       <y>78</y>
+       <width>25</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+     <property name="flat">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="MainLightSubBtn">
+     <property name="geometry">
+      <rect>
+       <x>429</x>
+       <y>78</y>
+       <width>25</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+     <property name="flat">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="AssistLightAddBtn">
+     <property name="geometry">
+      <rect>
+       <x>711</x>
+       <y>78</y>
+       <width>25</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+     <property name="flat">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QSlider" name="AssistLightSlider">
+     <property name="geometry">
+      <rect>
+       <x>569</x>
+       <y>80</y>
+       <width>98</width>
+       <height>17</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="maximum">
+      <number>100</number>
+     </property>
+     <property name="singleStep">
+      <number>0</number>
+     </property>
+     <property name="pageStep">
+      <number>0</number>
+     </property>
+     <property name="value">
+      <number>1</number>
+     </property>
+     <property name="tracking">
+      <bool>false</bool>
+     </property>
+     <property name="orientation">
+      <enum>Qt::Horizontal</enum>
+     </property>
+    </widget>
+    <widget class="QLabel" name="MainLightText">
+     <property name="geometry">
+      <rect>
+       <x>259</x>
+       <y>70</y>
+       <width>51</width>
+       <height>44</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="lineWidth">
+      <number>0</number>
+     </property>
+     <property name="text">
+      <string>主光
+挡位</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="PtzGearAddBtn">
+     <property name="geometry">
+      <rect>
+       <x>815</x>
+       <y>17</y>
+       <width>25</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+     <property name="flat">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="BackLightAddBtn">
+     <property name="geometry">
+      <rect>
+       <x>942</x>
+       <y>78</y>
+       <width>25</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+     <property name="flat">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="CarGearText">
+     <property name="geometry">
+      <rect>
+       <x>259</x>
+       <y>10</y>
+       <width>51</width>
+       <height>44</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="lineWidth">
+      <number>0</number>
+     </property>
+     <property name="text">
+      <string>车体
+挡位</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="MainLightIconLabel">
+     <property name="geometry">
+      <rect>
+       <x>319</x>
+       <y>103</y>
+       <width>98</width>
+       <height>10</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">border-image: url(:/ImageResources/homepage/1-10.png);</string>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+    </widget>
+    <widget class="QLabel" name="BackLightText">
+     <property name="geometry">
+      <rect>
+       <x>739</x>
+       <y>70</y>
+       <width>51</width>
+       <height>44</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="lineWidth">
+      <number>0</number>
+     </property>
+     <property name="text">
+      <string>后光
+挡位</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="MainLightGearLabel">
+     <property name="geometry">
+      <rect>
+       <x>452</x>
+       <y>77</y>
+       <width>25</width>
+       <height>22</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true">1</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QSlider" name="BackLightSlider">
+     <property name="geometry">
+      <rect>
+       <x>800</x>
+       <y>80</y>
+       <width>98</width>
+       <height>17</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="maximum">
+      <number>100</number>
+     </property>
+     <property name="singleStep">
+      <number>0</number>
+     </property>
+     <property name="pageStep">
+      <number>0</number>
+     </property>
+     <property name="value">
+      <number>1</number>
+     </property>
+     <property name="tracking">
+      <bool>false</bool>
+     </property>
+     <property name="orientation">
+      <enum>Qt::Horizontal</enum>
+     </property>
+    </widget>
+    <widget class="QLabel" name="AssistLightGearLabel">
+     <property name="geometry">
+      <rect>
+       <x>691</x>
+       <y>77</y>
+       <width>25</width>
+       <height>22</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true">1</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QSlider" name="CarGearSlider">
+     <property name="geometry">
+      <rect>
+       <x>319</x>
+       <y>20</y>
+       <width>88</width>
+       <height>17</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="minimum">
+      <number>0</number>
+     </property>
+     <property name="maximum">
+      <number>89</number>
+     </property>
+     <property name="singleStep">
+      <number>0</number>
+     </property>
+     <property name="pageStep">
+      <number>11</number>
+     </property>
+     <property name="value">
+      <number>1</number>
+     </property>
+     <property name="sliderPosition">
+      <number>1</number>
+     </property>
+     <property name="tracking">
+      <bool>false</bool>
+     </property>
+     <property name="orientation">
+      <enum>Qt::Horizontal</enum>
+     </property>
+    </widget>
+    <widget class="QSlider" name="PtzGearSlider">
+     <property name="geometry">
+      <rect>
+       <x>669</x>
+       <y>20</y>
+       <width>84</width>
+       <height>17</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="minimum">
+      <number>1</number>
+     </property>
+     <property name="maximum">
+      <number>3</number>
+     </property>
+     <property name="singleStep">
+      <number>1</number>
+     </property>
+     <property name="pageStep">
+      <number>1</number>
+     </property>
+     <property name="value">
+      <number>1</number>
+     </property>
+     <property name="sliderPosition">
+      <number>1</number>
+     </property>
+     <property name="tracking">
+      <bool>false</bool>
+     </property>
+     <property name="orientation">
+      <enum>Qt::Horizontal</enum>
+     </property>
+    </widget>
+    <widget class="QLabel" name="BackLightIconLabel">
+     <property name="geometry">
+      <rect>
+       <x>800</x>
+       <y>103</y>
+       <width>98</width>
+       <height>10</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">border-image: url(:/ImageResources/homepage/1-10.png);</string>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+    </widget>
+    <widget class="QLabel" name="AssistLightIconLabel">
+     <property name="geometry">
+      <rect>
+       <x>569</x>
+       <y>103</y>
+       <width>98</width>
+       <height>10</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">border-image: url(:/ImageResources/homepage/1-10.png);</string>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+    </widget>
+    <widget class="QLabel" name="PtzGearIconLabel">
+     <property name="geometry">
+      <rect>
+       <x>677</x>
+       <y>42</y>
+       <width>70</width>
+       <height>10</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">border-image: url(:/ImageResources/homepage/1-3.png);</string>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+    </widget>
+    <widget class="QLabel" name="CarlGearIconLabel">
+     <property name="geometry">
+      <rect>
+       <x>319</x>
+       <y>42</y>
+       <width>88</width>
+       <height>10</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">border-image: url(:/ImageResources/homepage/1-9.png);</string>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+    </widget>
+    <widget class="QLabel" name="PtzGearLabel">
+     <property name="geometry">
+      <rect>
+       <x>794</x>
+       <y>17</y>
+       <width>25</width>
+       <height>22</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true">1</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="CarGearLabel">
+     <property name="geometry">
+      <rect>
+       <x>441</x>
+       <y>15</y>
+       <width>22</width>
+       <height>22</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true">1</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QSlider" name="MainLightSlider">
+     <property name="geometry">
+      <rect>
+       <x>319</x>
+       <y>80</y>
+       <width>98</width>
+       <height>17</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="maximum">
+      <number>100</number>
+     </property>
+     <property name="singleStep">
+      <number>0</number>
+     </property>
+     <property name="pageStep">
+      <number>0</number>
+     </property>
+     <property name="value">
+      <number>1</number>
+     </property>
+     <property name="tracking">
+      <bool>false</bool>
+     </property>
+     <property name="orientation">
+      <enum>Qt::Horizontal</enum>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="AssistLightSubBtn">
+     <property name="geometry">
+      <rect>
+       <x>669</x>
+       <y>78</y>
+       <width>25</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+     <property name="flat">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="PtzGearSubBtn">
+     <property name="geometry">
+      <rect>
+       <x>770</x>
+       <y>17</y>
+       <width>25</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+     <property name="flat">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="AssistLightText">
+     <property name="geometry">
+      <rect>
+       <x>508</x>
+       <y>70</y>
+       <width>51</width>
+       <height>44</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="lineWidth">
+      <number>0</number>
+     </property>
+     <property name="text">
+      <string>辅光
+挡位</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="BackLightGearLabel">
+     <property name="geometry">
+      <rect>
+       <x>922</x>
+       <y>77</y>
+       <width>25</width>
+       <height>22</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true">1</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="BackLightSubBtn">
+     <property name="geometry">
+      <rect>
+       <x>900</x>
+       <y>78</y>
+       <width>25</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+     <property name="flat">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QWidget" name="CarGearWidget" native="true">
+     <property name="geometry">
+      <rect>
+       <x>485</x>
+       <y>10</y>
+       <width>120</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <widget class="QPushButton" name="CarSwitch">
+      <property name="geometry">
+       <rect>
+        <x>5</x>
+        <y>3</y>
+        <width>53</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>车体</string>
+      </property>
+      <property name="checkable">
+       <bool>true</bool>
+      </property>
+      <property name="checked">
+       <bool>true</bool>
+      </property>
+      <property name="flat">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="CarLRSwitch">
+      <property name="geometry">
+       <rect>
+        <x>62</x>
+        <y>3</y>
+        <width>53</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>转向</string>
+      </property>
+      <property name="checkable">
+       <bool>true</bool>
+      </property>
+      <property name="flat">
+       <bool>true</bool>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="PtzGearWidget" native="true">
+     <property name="geometry">
+      <rect>
+       <x>845</x>
+       <y>10</y>
+       <width>120</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <widget class="QPushButton" name="RollSwitch">
+      <property name="geometry">
+       <rect>
+        <x>5</x>
+        <y>3</y>
+        <width>53</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>旋转</string>
+      </property>
+      <property name="checkable">
+       <bool>true</bool>
+      </property>
+      <property name="checked">
+       <bool>true</bool>
+      </property>
+      <property name="flat">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="PitchSwitch">
+      <property name="geometry">
+       <rect>
+        <x>60</x>
+        <y>3</y>
+        <width>53</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>俯仰</string>
+      </property>
+      <property name="checkable">
+       <bool>true</bool>
+      </property>
+      <property name="flat">
+       <bool>true</bool>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QLabel" name="PitchGearIconLabel">
+     <property name="geometry">
+      <rect>
+       <x>667</x>
+       <y>42</y>
+       <width>98</width>
+       <height>10</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">border-image: url(:/ImageResources/homepage/1-10.png);</string>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+    </widget>
+    <widget class="QSlider" name="PitchGearSlider">
+     <property name="geometry">
+      <rect>
+       <x>669</x>
+       <y>20</y>
+       <width>98</width>
+       <height>17</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="minimum">
+      <number>11</number>
+     </property>
+     <property name="maximum">
+      <number>110</number>
+     </property>
+     <property name="singleStep">
+      <number>11</number>
+     </property>
+     <property name="pageStep">
+      <number>11</number>
+     </property>
+     <property name="value">
+      <number>11</number>
+     </property>
+     <property name="tracking">
+      <bool>false</bool>
+     </property>
+     <property name="orientation">
+      <enum>Qt::Horizontal</enum>
+     </property>
+    </widget>
+    <zorder>PowerBtn</zorder>
+    <zorder>CloseBtn</zorder>
+    <zorder>Turn90Btn</zorder>
+    <zorder>DefogBtn</zorder>
+    <zorder>FocusBtn</zorder>
+    <zorder>Turn360Btn</zorder>
+    <zorder>GpsBtn</zorder>
+    <zorder>LaserBtn</zorder>
+    <zorder>DefogWidget</zorder>
+    <zorder>FocusWidget</zorder>
+    <zorder>TakeupMarkTop</zorder>
+    <zorder>TakeupMarkBottom</zorder>
+    <zorder>TakeupBtn</zorder>
+    <zorder>TakeupAutoBtn</zorder>
+    <zorder>TakeupAutoWidget</zorder>
+    <zorder>TakeupWidget</zorder>
+    <zorder>LiftUpBtn</zorder>
+    <zorder>LiftDownBtn</zorder>
+    <zorder>PtzGearText</zorder>
+    <zorder>AssistLightSlider</zorder>
+    <zorder>MainLightText</zorder>
+    <zorder>CarGearText</zorder>
+    <zorder>MainLightIconLabel</zorder>
+    <zorder>BackLightText</zorder>
+    <zorder>MainLightGearLabel</zorder>
+    <zorder>BackLightSlider</zorder>
+    <zorder>AssistLightGearLabel</zorder>
+    <zorder>CarGearSlider</zorder>
+    <zorder>PtzGearSlider</zorder>
+    <zorder>BackLightIconLabel</zorder>
+    <zorder>AssistLightIconLabel</zorder>
+    <zorder>PtzGearIconLabel</zorder>
+    <zorder>CarlGearIconLabel</zorder>
+    <zorder>PtzGearLabel</zorder>
+    <zorder>CarGearLabel</zorder>
+    <zorder>MainLightSlider</zorder>
+    <zorder>AssistLightText</zorder>
+    <zorder>BackLightGearLabel</zorder>
+    <zorder>CarGearWidget</zorder>
+    <zorder>PtzGearWidget</zorder>
+    <zorder>CarGearSubBtn</zorder>
+    <zorder>PtzGearAddBtn</zorder>
+    <zorder>BackLightSubBtn</zorder>
+    <zorder>MainLightSubBtn</zorder>
+    <zorder>AssistLightSubBtn</zorder>
+    <zorder>AssistLightAddBtn</zorder>
+    <zorder>BackLightAddBtn</zorder>
+    <zorder>MainLightAddBtn</zorder>
+    <zorder>PtzGearSubBtn</zorder>
+    <zorder>CarGearAddBtn</zorder>
+    <zorder>PitchGearIconLabel</zorder>
+    <zorder>PitchGearSlider</zorder>
+   </widget>
+   <widget class="QLabel" name="VideoLabel">
+    <property name="geometry">
+     <rect>
+      <x>186</x>
+      <y>58</y>
+      <width>1548</width>
+      <height>870</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-image: url(:/ImageResources/homepage/home-video-bg.png);</string>
+    </property>
+    <property name="text">
+     <string notr="true"/>
+    </property>
+   </widget>
+   <widget class="QWidget" name="RightWidget" native="true">
+    <property name="geometry">
+     <rect>
+      <x>1734</x>
+      <y>58</y>
+      <width>186</width>
+      <height>771</height>
+     </rect>
+    </property>
+    <widget class="QLabel" name="RobotHighText">
+     <property name="geometry">
+      <rect>
+       <x>19</x>
+       <y>100</y>
+       <width>81</width>
+       <height>40</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>高度
+(mm)</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="RobotHighValue">
+     <property name="geometry">
+      <rect>
+       <x>110</x>
+       <y>110</y>
+       <width>50</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true">00</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="RobotLRAngleValue">
+     <property name="geometry">
+      <rect>
+       <x>110</x>
+       <y>250</y>
+       <width>60</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true">00</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="RobotLRAngleText">
+     <property name="geometry">
+      <rect>
+       <x>19</x>
+       <y>240</y>
+       <width>81</width>
+       <height>40</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>左右
+倾角</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="RobotFRAngleText">
+     <property name="geometry">
+      <rect>
+       <x>19</x>
+       <y>370</y>
+       <width>81</width>
+       <height>40</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>前后
+倾角</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="RobotFLRAngleValue">
+     <property name="geometry">
+      <rect>
+       <x>110</x>
+       <y>380</y>
+       <width>60</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true">00</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="PtzRollAngleValue">
+     <property name="geometry">
+      <rect>
+       <x>108</x>
+       <y>520</y>
+       <width>60</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true">00</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="PtzRollAngleText">
+     <property name="geometry">
+      <rect>
+       <x>19</x>
+       <y>520</y>
+       <width>81</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>横滚角度</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="PtzAngleIcon">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>440</y>
+       <width>135</width>
+       <height>67</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+    </widget>
+    <widget class="QWidget" name="DistanceWidget" native="true">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>604</y>
+       <width>186</width>
+       <height>80</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <widget class="QLabel" name="DistanceText">
+      <property name="geometry">
+       <rect>
+        <x>5</x>
+        <y>40</y>
+        <width>101</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string>行进距离</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="DistanceValue">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>20</y>
+        <width>70</width>
+        <height>16</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string notr="true">0.00</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="DistanceUnit">
+      <property name="geometry">
+       <rect>
+        <x>80</x>
+        <y>20</y>
+        <width>45</width>
+        <height>16</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string notr="true">m</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="DistanceSetBtn">
+      <property name="geometry">
+       <rect>
+        <x>130</x>
+        <y>25</y>
+        <width>48</width>
+        <height>28</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string>设置</string>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="SpeedWidget" native="true">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>684</y>
+       <width>186</width>
+       <height>80</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <widget class="QPushButton" name="SpeedSetBtn">
+      <property name="geometry">
+       <rect>
+        <x>130</x>
+        <y>25</y>
+        <width>48</width>
+        <height>28</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string>设置</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="SpeedText">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>40</y>
+        <width>101</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string>行进速度</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="SpeedUnit">
+      <property name="geometry">
+       <rect>
+        <x>80</x>
+        <y>20</y>
+        <width>50</width>
+        <height>16</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string notr="true">m/s</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="SpeedValue">
+      <property name="geometry">
+       <rect>
+        <x>5</x>
+        <y>20</y>
+        <width>70</width>
+        <height>16</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string notr="true">0.00</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QLabel" name="LiftBottomLabel">
+     <property name="geometry">
+      <rect>
+       <x>64</x>
+       <y>64</y>
+       <width>54</width>
+       <height>29</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QLabel" name="LiftMidLabel">
+     <property name="geometry">
+      <rect>
+       <x>88</x>
+       <y>58</y>
+       <width>6</width>
+       <height>7</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QLabel" name="LiftTopLabel">
+     <property name="geometry">
+      <rect>
+       <x>80</x>
+       <y>40</y>
+       <width>22</width>
+       <height>18</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QLabel" name="PtzPitchAngleText">
+     <property name="geometry">
+      <rect>
+       <x>19</x>
+       <y>560</y>
+       <width>81</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>俯仰角度</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="PtzPitchAngleValue">
+     <property name="geometry">
+      <rect>
+       <x>108</x>
+       <y>560</y>
+       <width>60</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true">00</string>
+     </property>
+    </widget>
+    <widget class="QWidget" name="SetDistanceWidget" native="true">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>584</y>
+       <width>186</width>
+       <height>100</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <widget class="QPushButton" name="MeterSetBtn">
+      <property name="geometry">
+       <rect>
+        <x>130</x>
+        <y>60</y>
+        <width>48</width>
+        <height>28</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string>设置</string>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="DistanceLEdit">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>60</y>
+        <width>100</width>
+        <height>28</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="inputMask">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string notr="true">0.00</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="DistanceClearBtn">
+      <property name="geometry">
+       <rect>
+        <x>40</x>
+        <y>15</y>
+        <width>60</width>
+        <height>28</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string>清零</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="CloseDistanceBtn">
+      <property name="geometry">
+       <rect>
+        <x>130</x>
+        <y>15</y>
+        <width>48</width>
+        <height>28</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string>关闭</string>
+      </property>
+     </widget>
+     <zorder>MeterSetBtn</zorder>
+     <zorder>DistanceClearBtn</zorder>
+     <zorder>CloseDistanceBtn</zorder>
+     <zorder>DistanceLEdit</zorder>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="CarCtrlWidget" native="true">
+    <property name="geometry">
+     <rect>
+      <x>1735</x>
+      <y>895</y>
+      <width>175</width>
+      <height>175</height>
+     </rect>
+    </property>
+    <widget class="QPushButton" name="CarForwardBtn">
+     <property name="geometry">
+      <rect>
+       <x>25</x>
+       <y>1</y>
+       <width>125</width>
+       <height>70</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="CarStopBtn">
+     <property name="geometry">
+      <rect>
+       <x>60</x>
+       <y>60</y>
+       <width>55</width>
+       <height>55</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="CarBackBtn">
+     <property name="geometry">
+      <rect>
+       <x>24</x>
+       <y>104</y>
+       <width>127</width>
+       <height>70</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="CarLeftBtn">
+     <property name="geometry">
+      <rect>
+       <x>1</x>
+       <y>27</y>
+       <width>69</width>
+       <height>121</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="CarRightBtn">
+     <property name="geometry">
+      <rect>
+       <x>108</x>
+       <y>27</y>
+       <width>66</width>
+       <height>121</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+    </widget>
+    <zorder>CarForwardBtn</zorder>
+    <zorder>CarBackBtn</zorder>
+    <zorder>CarLeftBtn</zorder>
+    <zorder>CarRightBtn</zorder>
+    <zorder>CarStopBtn</zorder>
+   </widget>
+   <widget class="QLabel" name="AngleLabel">
+    <property name="geometry">
+     <rect>
+      <x>50</x>
+      <y>850</y>
+      <width>121</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string>俯仰</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="MoveLabel">
+    <property name="geometry">
+     <rect>
+      <x>1760</x>
+      <y>850</y>
+      <width>121</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string>停止</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="WarningIcon">
+    <property name="geometry">
+     <rect>
+      <x>1460</x>
+      <y>20</y>
+      <width>25</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string notr="true"/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="WarningText1">
+    <property name="geometry">
+     <rect>
+      <x>1170</x>
+      <y>18</y>
+      <width>200</width>
+      <height>27</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string>警告</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="BatteryIcon">
+    <property name="geometry">
+     <rect>
+      <x>1500</x>
+      <y>25</y>
+      <width>20</width>
+      <height>12</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string notr="true"/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="BatteryText">
+    <property name="geometry">
+     <rect>
+      <x>1530</x>
+      <y>20</y>
+      <width>90</width>
+      <height>23</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string>电池供电</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="CarPowerValue">
+    <property name="geometry">
+     <rect>
+      <x>1740</x>
+      <y>24</y>
+      <width>35</width>
+      <height>15</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string notr="true">100%</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="CarPower">
+    <property name="geometry">
+     <rect>
+      <x>1600</x>
+      <y>20</y>
+      <width>101</width>
+      <height>23</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string>车体电量</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="CarPowerIcon">
+    <property name="geometry">
+     <rect>
+      <x>1710</x>
+      <y>25</y>
+      <width>27</width>
+      <height>13</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="HostPowerValue">
+    <property name="geometry">
+     <rect>
+      <x>1870</x>
+      <y>24</y>
+      <width>35</width>
+      <height>15</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string notr="true">100%</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="HostPowerIcon">
+    <property name="geometry">
+     <rect>
+      <x>1840</x>
+      <y>25</y>
+      <width>27</width>
+      <height>13</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string notr="true"/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="HostLabel">
+    <property name="geometry">
+     <rect>
+      <x>1780</x>
+      <y>20</y>
+      <width>54</width>
+      <height>23</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string>主机</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+    </property>
+   </widget>
+   <widget class="QWidget" name="video2" native="true">
+    <property name="geometry">
+     <rect>
+      <x>186</x>
+      <y>58</y>
+      <width>1548</width>
+      <height>870</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QWidget" name="video1" native="true">
+    <property name="geometry">
+     <rect>
+      <x>186</x>
+      <y>58</y>
+      <width>1548</width>
+      <height>870</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="WarningText2">
+    <property name="geometry">
+     <rect>
+      <x>970</x>
+      <y>18</y>
+      <width>200</width>
+      <height>27</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string>警告</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="WarningText3">
+    <property name="geometry">
+     <rect>
+      <x>770</x>
+      <y>18</y>
+      <width>200</width>
+      <height>27</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string>警告</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="WincanBtn">
+    <property name="geometry">
+     <rect>
+      <x>230</x>
+      <y>15</y>
+      <width>75</width>
+      <height>26</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string notr="true">wincan</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="PressWarning">
+    <property name="geometry">
+     <rect>
+      <x>320</x>
+      <y>17</y>
+      <width>470</width>
+      <height>24</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton">
+    <property name="geometry">
+     <rect>
+      <x>1430</x>
+      <y>20</y>
+      <width>25</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton{
+border-image: url(:/ImageResources/homepage/older.png);
+background:transparent;
+}
+QPushButton::pressed{
+border-image: url(:/ImageResources/homepage/older-press.png);
+}</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="autoDefault">
+     <bool>true</bool>
+    </property>
+    <property name="flat">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="CheckBtn">
+    <property name="geometry">
+     <rect>
+      <x>1390</x>
+      <y>20</y>
+      <width>25</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">  border-image: url(:/ImageResources/media/okicon.png);</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="autoDefault">
+     <bool>true</bool>
+    </property>
+    <property name="flat">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="lineEdit">
+    <property name="geometry">
+     <rect>
+      <x>550</x>
+      <y>20</y>
+      <width>113</width>
+      <height>20</height>
+     </rect>
+    </property>
+   </widget>
+   <zorder>TitleLabel</zorder>
+   <zorder>TitleLogLabel</zorder>
+   <zorder>LeftWidget</zorder>
+   <zorder>PtzWidget</zorder>
+   <zorder>BottomWidget</zorder>
+   <zorder>CarCtrlWidget</zorder>
+   <zorder>AngleLabel</zorder>
+   <zorder>MoveLabel</zorder>
+   <zorder>RightWidget</zorder>
+   <zorder>VideoLabel</zorder>
+   <zorder>WarningIcon</zorder>
+   <zorder>WarningText1</zorder>
+   <zorder>BatteryIcon</zorder>
+   <zorder>BatteryText</zorder>
+   <zorder>CarPowerValue</zorder>
+   <zorder>CarPower</zorder>
+   <zorder>CarPowerIcon</zorder>
+   <zorder>HostPowerValue</zorder>
+   <zorder>HostPowerIcon</zorder>
+   <zorder>HostLabel</zorder>
+   <zorder>video2</zorder>
+   <zorder>video1</zorder>
+   <zorder>WarningText2</zorder>
+   <zorder>WarningText3</zorder>
+   <zorder>WincanBtn</zorder>
+   <zorder>PressWarning</zorder>
+   <zorder>pushButton</zorder>
+   <zorder>CheckBtn</zorder>
+   <zorder>lineEdit</zorder>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

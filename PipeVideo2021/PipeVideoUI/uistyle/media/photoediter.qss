@@ -1,0 +1,287 @@
+QLabel{
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+line-height: 72px;
+color: #FFFFFF;
+}
+
+QLineEdit{
+background: transparent;
+border: 1px solid #3373C4;
+border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FFFFFF;
+line-height: 46px;
+}
+
+QComboBox {
+	background: transparent;
+	border: 1px solid #3373C4;
+	border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #0071FF;
+line-height: 46px;
+padding-left: 20px;
+}
+QComboBox::drop-down {
+	width: 30px;
+	height: 30px;
+    margin-right: 5px;
+    margin-top: 4px;
+}
+QComboBox::down-arrow {
+border-image: url(:/ImageResources/media/edit-lefticon-down-1.png);
+width: 15px; margin-right: 5px;
+}
+
+QComboBox QAbstractItemView
+{
+	selection-background-color: #1C90D5;
+	background: #133D7E;	
+    border: 1px solid #3373C4;
+	padding-left: 10px;
+	color:#1DB9E5;
+}
+
+#DefLengthValue{
+	padding-left: 20px;
+}
+
+#StartPosValue,
+#StopPosValue{
+	background: transparent;
+	border: 1px solid #3373C4;
+	border-radius: 6px;
+font-size: 18px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FFFFFF;
+line-height: 46px;
+padding-left: 10px;
+}
+#StartPosValue::drop-down,
+#StopPosValue::drop-down{
+	width: 20px;
+	height: 20px;
+    margin-right: 5px;
+    margin-top: 6px;
+}
+#StartPosValue::down-arrow,
+#StopPosValue::down-arrow{
+	border-image:  url(:/ImageResources/media/edit-lefticon-down-1.png);
+	width: 10px;
+	height: 20px;
+    margin-right: 5px;
+    margin-top: 6px;
+}
+
+#DefectWidget{
+	background-color:#14294A;
+	border-radius: 6px;
+}
+
+#BodyWidget{
+	background: #0D213F;
+}
+
+#DialogNameLab {
+    font-size: 20px;
+    font-family: Microsoft YaHei;
+    font-weight: bold;
+    color: #FEFEFE;
+    line-height: 72px;
+}
+
+#CloseBtn {
+	background-color: rgba(255, 255, 255, 0);
+	border-image: url(:/ImageResources/media/set-lefticon-del1.png);
+}
+#CloseBtn:pressed {
+	background-color: rgba(255, 255, 255, 0);
+    border-image: url(:/ImageResources/media/set-lefticon-del2.png);
+}
+
+#TitleLabel{
+background: #133D7E;
+border-top-left-radius: 13px;
+border-top-right-radius: 13px;
+}
+
+#BottomLabel{
+background: #133D7E;
+border-bottom-left-radius: 13px;
+border-bottom-right-radius: 13px;
+}
+
+QPushButton{
+	background-color: rgba(255, 255, 255, 0);
+	border-radius: 10px;
+color:#FFFFFF;
+}
+
+#DefStateTextEdit{
+	background:transparent;	
+border: 1px solid #3373C4;
+	border-radius: 6px;
+font-size: 20px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FFFFFF;
+line-height: 72px;
+}
+
+#FileName{
+	background-color: transparent;
+	border:none;
+font-size: 20px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FEFEFE;
+line-height: 46px;
+}
+
+#DefStateBackupLab,
+#StatementLab{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #FEFEFE;
+line-height: 72px;
+}
+
+QCheckBox{
+	font-size: 14px;	
+	font-family: Microsoft YaHei;
+	font-weight: 400;
+	line-height: 46px;
+	color: #FEFEFE;
+	border-radius: 6px;
+}
+QCheckBox::checked {
+	background: #000B1F;
+	color: #0071FF;
+}
+
+QCheckBox::indicator:unchecked {
+   border-image: url(:/ImageResources/setting/editicon-check1.png);
+}
+QCheckBox::indicator:checked {
+	border-image: url(:/ImageResources/setting/editicon-check2.png);
+}
+
+
+#PositionLab{
+	border-image: url(:/ImageResources/media/position.png);
+}
+
+#CancelBtn,
+#pushButton,
+#RevokeBtn,
+#SaveBtn{
+background: #1867AA;
+border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FEFEFE;
+line-height: 72px;
+}
+#CancelBtn::pressed,
+#pushButton::pressed,
+#RevokeBtn::pressed,
+#SaveBtn::pressed{
+color: #FEFEFE;
+background: #1DB9E5;
+}
+#RevokeBtn,#pushButton{
+font-size: 12px;
+}
+
+#LaserPointerBtn{
+	border-image: url(:/ImageResources/media/laser_off.png);
+}
+#LaserPointerBtn::checked{
+	border-image: url(:/ImageResources/media/laser_on.png);
+}
+
+#LineBtn{
+	border-image: url(:/ImageResources/media/laser1_off.png);
+}
+#LineBtn::checked{
+	border-image: url(:/ImageResources/media/laser1_on.png);
+}
+
+#InsertLineBtn{
+	border-image: url(:/ImageResources/media/laser2_off.png);
+}
+#InsertLineBtn:pressed{
+	border-image: url(:/ImageResources/media/laser2_on.png);
+}
+
+#PipeNum,
+#DistanceText,
+#TimeText{
+	background-color:transparent;
+	border: none;
+	color: #FEFEFE;
+}
+
+#SelectBtn{
+	border-image: url(:/ImageResources/media/edit-lefticon-icon1-1.png);
+}
+#SelectBtn::checked{
+	border-image: url(:/ImageResources/media/edit-lefticon-icon1-2.png);
+}
+
+#SquareBtn{
+	border-image: url(:/ImageResources/media/square.png);
+}
+#SquareBtn::checked{
+	border-image: url(:/ImageResources/media/square1.png);
+}
+
+#DrawLineBtn{
+	border-image: url(:/ImageResources/media/drawline.png);
+}
+#DrawLineBtn::checked{
+	border-image: url(:/ImageResources/media/drawline1.png);
+}
+
+#ArrowBtn{
+	border-image: url(:/ImageResources/media/edit-lefticon-icon3-1.png);
+}
+#ArrowBtn::checked{
+	border-image: url(:/ImageResources/media/edit-lefticon-icon3-2.png);
+}
+
+#TextBtn{
+	border-image: url(:/ImageResources/media/edit-lefticon-icon4-1.png);
+}
+#TextBtn::checked{
+	border-image: url(:/ImageResources/media/edit-lefticon-icon4-2.png);
+}
+
+QScrollBar::vertical{
+	margin: 0px 0px 0px 0px;
+	width: 12px;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 rgba(0, 0, 0, 50), stop:1 rgba(87, 98, 116, 255));
+	border: 1px solid #000000;
+	border-radius: 4px;
+}
+QScrollBar::handle:vertical{
+	border-radius: 4px;
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 rgba(0, 0, 0, 50), stop:1 rgba(87, 98, 116, 255));
+	border: 1px solid #000000;
+}
+
+QScrollBar::sub-page:vertical{
+	background-color:transparent;
+}
+QScrollBar::add-page:vertical{
+	background-color:transparent;
+}

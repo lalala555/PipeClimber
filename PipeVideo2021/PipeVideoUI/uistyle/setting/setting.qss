@@ -1,0 +1,108 @@
+#BodyWidget{
+background:#0D213F;
+}
+
+#HeadWidget{
+background: #031636;
+border-radius: 6x;
+}
+
+#AdvancedSetBtn,
+#OSDSetBtn,
+#OtherSetBtn,
+#SystemSetBtn,
+#UserSetBtn{
+color: #1C90D5;
+border-radius: 6px;
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+background: #133D7E;
+line-height: 72px;
+}
+#AdvancedSetBtn::pressed,
+#OSDSetBtn::pressed,
+#OtherSetBtn::pressed,
+#SystemSetBtn::pressed,
+#UserSetBtn::pressed{
+background: #1DB9E5;
+color: #FFFFFF;
+}
+#AdvancedSetBtn:checked,
+#OSDSetBtn:checked,
+#OtherSetBtn:checked,
+#SystemSetBtn:checked,
+#UserSetBtn:checked{
+background: #1DB9E5;
+color: #FFFFFF;
+}
+
+#CancelBtn,
+#SaveBtn{
+background: #165999;
+border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FEFEFE;
+line-height: 72px;
+}
+#CancelBtn::pressed,
+#SaveBtn::pressed{
+color: #FFFFFF;
+ background: #1DB9E5;
+}
+
+#TitleLabel{
+background: #133D7E;
+border: 2px solid #133D7E;
+border-top-left-radius: 13px;
+border-top-right-radius: 13px;
+}
+
+#BottomLabel{
+background: #133D7E;
+border: 2px solid #133D7E;
+border-bottom-left-radius: 13px;
+border-bottom-right-radius: 13px;
+}
+
+#TitleText{
+font-size: 20px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #FEFEFE;
+line-height: 72px;
+}
+
+#CloseBtn{
+border-image: url(:/ImageResources/media/set-lefticon-del1.png);
+}
+#CloseBtn::pressed{
+	border-image: url(:/ImageResources/media/set-lefticon-del2.png);
+}
+QTabWidget{	
+background:#133D7E;
+	border-radius: 6px;
+}
+
+QTabBar::tab{
+	width:200px;
+	height:40px;
+	font-size: 15px;
+	font-family: Microsoft YaHei;
+	font-weight: 400;
+	color: #1C90D5;
+	line-height: 72px;
+	border-color: rgba(255, 255, 255, 0);
+}
+QTabBar::tab:selected{
+	font-weight: bold;
+	font-size: 15px;
+	color: #FFFFFF;
+	line-height: 72px;
+	border-bottom: #FFFFFF;
+}
+
+
+

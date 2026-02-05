@@ -1,0 +1,1502 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>JoystickSettingDialog</class>
+ <widget class="QDialog" name="JoystickSettingDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1650</width>
+    <height>1029</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true"/>
+  </property>
+  <widget class="QWidget" name="centralWidget" native="true">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1650</width>
+     <height>1031</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel{
+font-size: 18px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #1C90D5;
+line-height: 72px;
+}
+
+QLineEdit{
+background: rgba(28,144,213,0.1000);
+border: 1px solid #1C90D5;
+border-radius: 6px;
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #000000;
+line-height: 72px;
+}
+
+#bodywidget{
+background:#FFFFFF;
+}
+
+#titleLabel {
+    font-size: 20px;
+    font-family: Microsoft YaHei;
+    font-weight: bold;
+    color: #FEFEFE;
+    line-height: 72px;
+}
+
+#closeButton{
+        background-color: rgba(255, 255, 255, 0);
+        border-image: url(:/ImageResources/media/set-lefticon-del1.png);
+}
+#closeButton:pressed {
+        background-color: rgba(255, 255, 255, 0);
+    border-image: url(:/ImageResources/media/set-lefticon-del2.png);
+}
+
+#titleWidget{
+background: #1C90D5;
+border-top-left-radius: 13px;
+border-top-right-radius: 13px;
+}
+
+#buttonWidget{
+background: #1C90D5;
+border-bottom-left-radius: 13px;
+border-bottom-right-radius: 13px;
+}
+
+QPushButton{
+background: #1DB9E5;
+border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FEFEFE;
+line-height: 72px;
+}
+
+QPushButton:pressed{
+color: #1C9BD9;
+background: #FFFFFF;
+}
+#Btn1,
+#Btn2,
+#Btn3,
+#Btn4,
+#Btn5,
+#Btn6,
+#Btn7,
+#Btn8{
+        border-image: url(:/ImageResources/joystick/btn3.png);
+}
+
+
+#SearchBtn{
+        background-color: rgba(255, 255, 255, 0);
+        border-image: url(:/ImageResources/joystick/btn1.png);
+}
+#SearchBtn:pressed{
+        border-image: url(:/ImageResources/joystick/btn2.png);
+}
+
+#TestBtn{
+        background-color: rgba(255, 255, 255, 0);
+        border-image: url(:/ImageResources/joystick/btn1.png);
+}
+#TestBtn:checked{
+        border-image: url(:/ImageResources/joystick/btn2.png);
+}
+
+#okBtn,
+#cancelBtn{
+background: #1DB9E5;
+border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FEFEFE;
+line-height: 72px;
+}
+#okBtn:pressed,
+#cancelBtn:pressed{
+color: #1C9BD9;
+background: #FFFFFF;
+}
+
+QComboBox{
+background: rgba(28,144,213,0.1000);
+border: 2px solid #1C90D5;
+border-radius: 10px;
+font-size: 18px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #1DB9E5;
+line-height: 72px;
+}
+#sidePicLabel
+{
+border-image: url(:/ImageResources/joystick/手柄-侧面.back.png);
+}
+#frontPicLabel
+{
+border-image: url(:/ImageResources/joystick/手柄-正面.back.png);
+}
+
+
+</string>
+   </property>
+   <widget class="QLabel" name="ltLabel">
+    <property name="geometry">
+     <rect>
+      <x>1470</x>
+      <y>200</y>
+      <width>171</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>按键-LT</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="testXLabel">
+    <property name="geometry">
+     <rect>
+      <x>927</x>
+      <y>480</y>
+      <width>40</width>
+      <height>40</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>:/main_1080/resources/main_1080/joystick/测试键.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="testGuideRightLabel">
+    <property name="geometry">
+     <rect>
+      <x>738</x>
+      <y>598</y>
+      <width>25</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>:/main_1080/resources/main_1080/joystick/测试键.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="guideDownLabel">
+    <property name="geometry">
+     <rect>
+      <x>9</x>
+      <y>660</y>
+      <width>161</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>导航键-下</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="testLTLabel">
+    <property name="geometry">
+     <rect>
+      <x>1005</x>
+      <y>270</y>
+      <width>35</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>:/main_1080/resources/main_1080/joystick/测试键.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="guideUpLabel">
+    <property name="geometry">
+     <rect>
+      <x>9</x>
+      <y>520</y>
+      <width>161</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>导航键-上</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="pidLineEdit">
+    <property name="geometry">
+     <rect>
+      <x>890</x>
+      <y>890</y>
+      <width>91</width>
+      <height>40</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Microsoft YaHei</family>
+      <pointsize>-1</pointsize>
+      <weight>50</weight>
+      <bold>false</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="inputMask">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string notr="true">0000</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+    <property name="readOnly">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="rightStickCenterComboBox">
+    <property name="enabled">
+     <bool>false</bool>
+    </property>
+    <property name="geometry">
+     <rect>
+      <x>1200</x>
+      <y>730</y>
+      <width>250</width>
+      <height>50</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QWidget" name="buttonWidget" native="true">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>970</y>
+      <width>1650</width>
+      <height>60</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <widget class="QPushButton" name="cancelButton">
+     <property name="geometry">
+      <rect>
+       <x>670</x>
+       <y>16</y>
+       <width>110</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="maximumSize">
+      <size>
+       <width>16777215</width>
+       <height>32</height>
+      </size>
+     </property>
+     <property name="font">
+      <font>
+       <family>Microsoft YaHei</family>
+       <pointsize>-1</pointsize>
+       <weight>50</weight>
+       <bold>false</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>取消</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="okButton">
+     <property name="geometry">
+      <rect>
+       <x>875</x>
+       <y>16</y>
+       <width>110</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="maximumSize">
+      <size>
+       <width>16777215</width>
+       <height>32</height>
+      </size>
+     </property>
+     <property name="font">
+      <font>
+       <family>Microsoft YaHei</family>
+       <pointsize>-1</pointsize>
+       <weight>50</weight>
+       <bold>false</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>确认</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QLabel" name="leftStickCenterLabel">
+    <property name="geometry">
+     <rect>
+      <x>9</x>
+      <y>380</y>
+      <width>161</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>左摇杆按键</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="guideLeftComboBox">
+    <property name="enabled">
+     <bool>true</bool>
+    </property>
+    <property name="geometry">
+     <rect>
+      <x>190</x>
+      <y>590</y>
+      <width>250</width>
+      <height>50</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="testRBLabel">
+    <property name="geometry">
+     <rect>
+      <x>605</x>
+      <y>220</y>
+      <width>35</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>:/main_1080/resources/main_1080/joystick/测试键.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="startLabel">
+    <property name="geometry">
+     <rect>
+      <x>1470</x>
+      <y>310</y>
+      <width>171</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>按键-Start</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="searchDevButton">
+    <property name="geometry">
+     <rect>
+      <x>550</x>
+      <y>830</y>
+      <width>100</width>
+      <height>100</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Microsoft YaHei</family>
+      <pointsize>-1</pointsize>
+      <weight>50</weight>
+      <bold>false</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">#searchDevButton{
+	border-image: url(:/main_1080/resources/main_1080/joystick/点击_默认.png);
+	color: rgba(255,255,255,255);
+}
+#searchDevButton::pressed{
+	border-image: url(:/main_1080/resources/main_1080/joystick/点击_按下.png);
+	color: rgba(255,255,255,128);
+}</string>
+    </property>
+    <property name="text">
+     <string>搜 索</string>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="leftStickComboBox">
+    <property name="enabled">
+     <bool>false</bool>
+    </property>
+    <property name="geometry">
+     <rect>
+      <x>190</x>
+      <y>310</y>
+      <width>250</width>
+      <height>50</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="lbComboBox">
+    <property name="enabled">
+     <bool>true</bool>
+    </property>
+    <property name="geometry">
+     <rect>
+      <x>1200</x>
+      <y>130</y>
+      <width>250</width>
+      <height>50</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="backLabel">
+    <property name="geometry">
+     <rect>
+      <x>9</x>
+      <y>450</y>
+      <width>161</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>按键-Back</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="yLabel">
+    <property name="geometry">
+     <rect>
+      <x>1470</x>
+      <y>380</y>
+      <width>171</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>按键-Y</string>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="guideRightComboBox">
+    <property name="enabled">
+     <bool>true</bool>
+    </property>
+    <property name="geometry">
+     <rect>
+      <x>190</x>
+      <y>730</y>
+      <width>250</width>
+      <height>50</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="testBLabel">
+    <property name="geometry">
+     <rect>
+      <x>1025</x>
+      <y>480</y>
+      <width>40</width>
+      <height>40</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>:/main_1080/resources/main_1080/joystick/测试键.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="guideDownComboBox">
+    <property name="enabled">
+     <bool>true</bool>
+    </property>
+    <property name="geometry">
+     <rect>
+      <x>190</x>
+      <y>660</y>
+      <width>250</width>
+      <height>50</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="testLSCLabel">
+    <property name="geometry">
+     <rect>
+      <x>598</x>
+      <y>484</y>
+      <width>24</width>
+      <height>24</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>:/ImageResources/joystick/测试键.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="testRSLabel">
+    <property name="geometry">
+     <rect>
+      <x>890</x>
+      <y>603</y>
+      <width>20</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>:/ImageResources/joystick/摇杆.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="rightStickCenterLabel">
+    <property name="geometry">
+     <rect>
+      <x>1470</x>
+      <y>730</y>
+      <width>171</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>右摇杆按键</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="pidLabel">
+    <property name="geometry">
+     <rect>
+      <x>840</x>
+      <y>890</y>
+      <width>50</width>
+      <height>40</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string notr="true">PID:</string>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="leftStickCenterComboBox">
+    <property name="enabled">
+     <bool>false</bool>
+    </property>
+    <property name="geometry">
+     <rect>
+      <x>190</x>
+      <y>380</y>
+      <width>250</width>
+      <height>50</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="backComboBox">
+    <property name="enabled">
+     <bool>true</bool>
+    </property>
+    <property name="geometry">
+     <rect>
+      <x>190</x>
+      <y>450</y>
+      <width>250</width>
+      <height>50</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="rbLabel">
+    <property name="geometry">
+     <rect>
+      <x>9</x>
+      <y>130</y>
+      <width>161</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>按键-RB</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="testALabel">
+    <property name="geometry">
+     <rect>
+      <x>977</x>
+      <y>530</y>
+      <width>40</width>
+      <height>40</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>:/main_1080/resources/main_1080/joystick/测试键.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="ltComboBox">
+    <property name="enabled">
+     <bool>true</bool>
+    </property>
+    <property name="geometry">
+     <rect>
+      <x>1200</x>
+      <y>200</y>
+      <width>250</width>
+      <height>50</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="testStartLabel">
+    <property name="geometry">
+     <rect>
+      <x>861</x>
+      <y>492</y>
+      <width>25</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>:/main_1080/resources/main_1080/joystick/测试键.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="testGuideLeftLabel">
+    <property name="geometry">
+     <rect>
+      <x>667</x>
+      <y>600</y>
+      <width>25</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>:/main_1080/resources/main_1080/joystick/测试键.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="bComboBox">
+    <property name="enabled">
+     <bool>true</bool>
+    </property>
+    <property name="geometry">
+     <rect>
+      <x>1200</x>
+      <y>590</y>
+      <width>250</width>
+      <height>50</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="devsComboBox">
+    <property name="geometry">
+     <rect>
+      <x>670</x>
+      <y>830</y>
+      <width>311</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="currentText">
+     <string notr="true"/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="testYLabel">
+    <property name="geometry">
+     <rect>
+      <x>976</x>
+      <y>430</y>
+      <width>40</width>
+      <height>40</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>:/main_1080/resources/main_1080/joystick/测试键.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="testBackLabel">
+    <property name="geometry">
+     <rect>
+      <x>739</x>
+      <y>493</y>
+      <width>25</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>:/main_1080/resources/main_1080/joystick/测试键.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="vidLabel">
+    <property name="geometry">
+     <rect>
+      <x>670</x>
+      <y>890</y>
+      <width>50</width>
+      <height>40</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string notr="true">VID:</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="testLBLabel">
+    <property name="geometry">
+     <rect>
+      <x>990</x>
+      <y>223</y>
+      <width>35</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>:/main_1080/resources/main_1080/joystick/测试键.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="rtComboBox">
+    <property name="enabled">
+     <bool>true</bool>
+    </property>
+    <property name="geometry">
+     <rect>
+      <x>190</x>
+      <y>200</y>
+      <width>250</width>
+      <height>50</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="testDevButton">
+    <property name="geometry">
+     <rect>
+      <x>1000</x>
+      <y>830</y>
+      <width>100</width>
+      <height>100</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Microsoft YaHei</family>
+      <pointsize>-1</pointsize>
+      <weight>50</weight>
+      <bold>false</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">#testDevButton{
+	border-image: url(:/main_1080/resources/main_1080/joystick/点击_默认.png);
+	color: rgba(255,255,255,255);
+}
+#testDevButton::checked{
+	border-image: url(:/main_1080/resources/main_1080/joystick/点击_按下.png);
+	color: rgba(255,255,255,128);
+}</string>
+    </property>
+    <property name="text">
+     <string>测 试</string>
+    </property>
+    <property name="checkable">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="sidePicLabel">
+    <property name="geometry">
+     <rect>
+      <x>520</x>
+      <y>80</y>
+      <width>600</width>
+      <height>300</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="guideUpComboBox">
+    <property name="enabled">
+     <bool>true</bool>
+    </property>
+    <property name="geometry">
+     <rect>
+      <x>190</x>
+      <y>520</y>
+      <width>250</width>
+      <height>50</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="rtLabel">
+    <property name="geometry">
+     <rect>
+      <x>9</x>
+      <y>200</y>
+      <width>161</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>按键-RT</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="xLabel">
+    <property name="geometry">
+     <rect>
+      <x>1470</x>
+      <y>450</y>
+      <width>171</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>按键-X</string>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="rightStickComboBox">
+    <property name="enabled">
+     <bool>false</bool>
+    </property>
+    <property name="geometry">
+     <rect>
+      <x>1200</x>
+      <y>660</y>
+      <width>250</width>
+      <height>50</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="startComboBox">
+    <property name="enabled">
+     <bool>true</bool>
+    </property>
+    <property name="geometry">
+     <rect>
+      <x>1200</x>
+      <y>310</y>
+      <width>250</width>
+      <height>50</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="rbComboBox">
+    <property name="enabled">
+     <bool>true</bool>
+    </property>
+    <property name="geometry">
+     <rect>
+      <x>190</x>
+      <y>130</y>
+      <width>250</width>
+      <height>50</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="frontPicLabel">
+    <property name="geometry">
+     <rect>
+      <x>521</x>
+      <y>383</y>
+      <width>600</width>
+      <height>418</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="vidLineEdit">
+    <property name="geometry">
+     <rect>
+      <x>720</x>
+      <y>890</y>
+      <width>91</width>
+      <height>40</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Microsoft YaHei</family>
+      <pointsize>-1</pointsize>
+      <weight>50</weight>
+      <bold>false</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="inputMask">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string notr="true">0000</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+    <property name="readOnly">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="lbLabel">
+    <property name="geometry">
+     <rect>
+      <x>1470</x>
+      <y>130</y>
+      <width>171</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>按键-LB</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="leftStickLabel">
+    <property name="geometry">
+     <rect>
+      <x>9</x>
+      <y>310</y>
+      <width>161</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>左摇杆</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="testRSCLabel">
+    <property name="geometry">
+     <rect>
+      <x>888</x>
+      <y>601</y>
+      <width>24</width>
+      <height>24</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>:/ImageResources/joystick/测试键.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="testGuideUpLabel">
+    <property name="geometry">
+     <rect>
+      <x>702</x>
+      <y>567</y>
+      <width>25</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>:/main_1080/resources/main_1080/joystick/测试键.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="yComboBox">
+    <property name="enabled">
+     <bool>true</bool>
+    </property>
+    <property name="geometry">
+     <rect>
+      <x>1200</x>
+      <y>380</y>
+      <width>250</width>
+      <height>50</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="testGuideDownLabel">
+    <property name="geometry">
+     <rect>
+      <x>701</x>
+      <y>634</y>
+      <width>25</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>:/main_1080/resources/main_1080/joystick/测试键.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QWidget" name="titleWidget" native="true">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>1650</width>
+      <height>60</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <widget class="QPushButton" name="closeButton">
+     <property name="geometry">
+      <rect>
+       <x>1600</x>
+       <y>15</y>
+       <width>30</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="default">
+      <bool>false</bool>
+     </property>
+     <property name="flat">
+      <bool>false</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="titleLabel">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>13</y>
+       <width>300</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Microsoft YaHei</family>
+       <pointsize>-1</pointsize>
+       <weight>75</weight>
+       <italic>false</italic>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #ffffff;
+image: url(&quot;&quot;);</string>
+     </property>
+     <property name="text">
+      <string>遥控器配置</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QLabel" name="testLSLabel">
+    <property name="geometry">
+     <rect>
+      <x>600</x>
+      <y>486</y>
+      <width>20</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>:/ImageResources/joystick/摇杆.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="guideRightLabel">
+    <property name="geometry">
+     <rect>
+      <x>9</x>
+      <y>730</y>
+      <width>161</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>导航键-右</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="setDefaultButton">
+    <property name="geometry">
+     <rect>
+      <x>750</x>
+      <y>750</y>
+      <width>150</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Microsoft YaHei</family>
+      <pointsize>-1</pointsize>
+      <weight>50</weight>
+      <bold>false</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">#setDefaultButton{
+	border: 0px;
+	color: #ffffff;
+	border-image: url(:/main_1080/resources/main_1080/btn/btn_control.png);
+}
+#setDefaultButton:pressed{
+	border-image: url(:/main_1080/resources/main_1080/btn/btn_control_pre.png);
+}</string>
+    </property>
+    <property name="text">
+     <string>默认值</string>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="aComboBox">
+    <property name="enabled">
+     <bool>true</bool>
+    </property>
+    <property name="geometry">
+     <rect>
+      <x>1200</x>
+      <y>520</y>
+      <width>250</width>
+      <height>50</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="guideLeftLabel">
+    <property name="geometry">
+     <rect>
+      <x>9</x>
+      <y>590</y>
+      <width>161</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>导航键-左</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="testRTLabel">
+    <property name="geometry">
+     <rect>
+      <x>592</x>
+      <y>267</y>
+      <width>35</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>:/main_1080/resources/main_1080/joystick/测试键.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="xComboBox">
+    <property name="enabled">
+     <bool>true</bool>
+    </property>
+    <property name="geometry">
+     <rect>
+      <x>1200</x>
+      <y>450</y>
+      <width>250</width>
+      <height>50</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="aLabel">
+    <property name="geometry">
+     <rect>
+      <x>1470</x>
+      <y>520</y>
+      <width>171</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>按键-A</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="rightStickLabel">
+    <property name="geometry">
+     <rect>
+      <x>1470</x>
+      <y>660</y>
+      <width>171</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>右摇杆</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="bLabel">
+    <property name="geometry">
+     <rect>
+      <x>1470</x>
+      <y>590</y>
+      <width>171</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>按键-B</string>
+    </property>
+   </widget>
+   <widget class="QWidget" name="bodywidget" native="true">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>59</y>
+      <width>1650</width>
+      <height>911</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+   </widget>
+   <zorder>bodywidget</zorder>
+   <zorder>ltLabel</zorder>
+   <zorder>guideDownLabel</zorder>
+   <zorder>guideUpLabel</zorder>
+   <zorder>pidLineEdit</zorder>
+   <zorder>rightStickCenterComboBox</zorder>
+   <zorder>buttonWidget</zorder>
+   <zorder>leftStickCenterLabel</zorder>
+   <zorder>guideLeftComboBox</zorder>
+   <zorder>searchDevButton</zorder>
+   <zorder>leftStickComboBox</zorder>
+   <zorder>lbComboBox</zorder>
+   <zorder>backLabel</zorder>
+   <zorder>yLabel</zorder>
+   <zorder>guideRightComboBox</zorder>
+   <zorder>guideDownComboBox</zorder>
+   <zorder>rightStickCenterLabel</zorder>
+   <zorder>pidLabel</zorder>
+   <zorder>leftStickCenterComboBox</zorder>
+   <zorder>backComboBox</zorder>
+   <zorder>rbLabel</zorder>
+   <zorder>ltComboBox</zorder>
+   <zorder>bComboBox</zorder>
+   <zorder>devsComboBox</zorder>
+   <zorder>vidLabel</zorder>
+   <zorder>rtComboBox</zorder>
+   <zorder>testDevButton</zorder>
+   <zorder>sidePicLabel</zorder>
+   <zorder>guideUpComboBox</zorder>
+   <zorder>rtLabel</zorder>
+   <zorder>xLabel</zorder>
+   <zorder>rightStickComboBox</zorder>
+   <zorder>startComboBox</zorder>
+   <zorder>rbComboBox</zorder>
+   <zorder>frontPicLabel</zorder>
+   <zorder>vidLineEdit</zorder>
+   <zorder>lbLabel</zorder>
+   <zorder>leftStickLabel</zorder>
+   <zorder>testGuideUpLabel</zorder>
+   <zorder>yComboBox</zorder>
+   <zorder>testGuideDownLabel</zorder>
+   <zorder>titleWidget</zorder>
+   <zorder>testLSLabel</zorder>
+   <zorder>guideRightLabel</zorder>
+   <zorder>setDefaultButton</zorder>
+   <zorder>aComboBox</zorder>
+   <zorder>guideLeftLabel</zorder>
+   <zorder>testRTLabel</zorder>
+   <zorder>xComboBox</zorder>
+   <zorder>aLabel</zorder>
+   <zorder>rightStickLabel</zorder>
+   <zorder>bLabel</zorder>
+   <zorder>testLTLabel</zorder>
+   <zorder>testLBLabel</zorder>
+   <zorder>testGuideRightLabel</zorder>
+   <zorder>testGuideLeftLabel</zorder>
+   <zorder>testBackLabel</zorder>
+   <zorder>testBLabel</zorder>
+   <zorder>testALabel</zorder>
+   <zorder>startLabel</zorder>
+   <zorder>testStartLabel</zorder>
+   <zorder>testXLabel</zorder>
+   <zorder>testYLabel</zorder>
+   <zorder>testLSCLabel</zorder>
+   <zorder>testRSLabel</zorder>
+   <zorder>testRSCLabel</zorder>
+   <zorder>testRBLabel</zorder>
+  </widget>
+ </widget>
+ <resources>
+  <include location="../themelight.qrc"/>
+ </resources>
+ <connections/>
+</ui>

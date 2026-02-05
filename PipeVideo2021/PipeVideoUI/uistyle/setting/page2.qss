@@ -1,0 +1,128 @@
+QWidget{
+background:#0F2952;
+}
+
+QLabel{
+font-size:14px;
+font-family:Microsoft YaHei;
+font-weight:400;
+color:#FFFFFF;
+line-height:72px;
+background:transparent;
+}
+
+QComboBox{
+background:#133D7E;
+border:1px solid #3373C4;
+border-radius:6px;
+font-size:14px;
+font-family:Microsoft YaHei;
+font-weight:400;
+color:#72CDFF;
+line-height:46px;
+padding-left:10px;
+}
+QComboBox::drop-down{
+	width:20px;
+	border-top-right-radius:8px;
+	border-bottom-right-radius:8px;
+margin-right:5px;
+}
+QComboBox::down-arrow {
+	border-image: url(:/ImageResources/media/edit-lefticon-down-1.png);
+	width: 20px;
+	height: 20px;
+}
+QComboBox QAbstractItemView
+{
+	selection-background-color: #1C90D5;
+	background: #133D7E;	
+    border: 1px solid #3373C4;
+	padding-left: 5px;
+	color:#1DB9E5;
+}
+
+QLineEdit{
+background: #133D7E;
+border: 1px solid #3373C4;
+border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #72CDFF;
+line-height: 46px;
+}
+
+QPushButton{
+background: #3373C4;
+border: 1px solid #3373C4;
+border-radius: 6px;
+font-size: 18px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FFFFFF;
+line-height: 42px;
+}
+
+QPushButton::pressed{
+	background: #1C90D5;
+}
+
+#FilePathBtn{
+	font-size: 20px;
+}
+#JoystickBtn{
+    font-size: 14px;
+}
+QCheckBox::indicator:unchecked {
+	image: url(:/ImageResources/media/editicon-check1.png);
+	border: 2px;
+}
+QCheckBox::indicator:checked {
+	image: url(:/ImageResources/media/editicon-check2.png);
+	border: 2px;	
+}
+QCheckBox{
+	font-size: 14px;	
+	font-family: Microsoft YaHei;
+	font-weight: 400;
+	line-height: 46px;
+	color: #FEFEFE;
+	border-radius: 6px;
+	padding-left: 10px;
+}
+QCheckBox::checked {
+	background: #000B1F;
+	color: #0071FF;
+}
+
+#NamingTip{
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color:#72CDFF;
+line-height: 72px;
+opacity: 0.6;
+}
+
+#TimeCBox::indicator:unchecked {
+	image: url(:/ImageResources/media/editicon-check1.png);
+	border: 2px;	
+}
+#TimeCBox::indicator:checked {
+	image: url(:/ImageResources/media/editicon-check2.png);
+	border: 2px;
+}
+#TimeCBox{
+	font-size: 14px;
+	font-family: Microsoft YaHei;
+	font-weight: 400;
+	color:#FFFFFF;
+	line-height: 72px;
+	background-color:transparent
+}
+#TimeCBox::checked {
+	background: #000B1F;
+	color: #0071FF;
+}
+

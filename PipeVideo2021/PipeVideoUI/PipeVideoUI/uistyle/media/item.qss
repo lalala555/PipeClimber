@@ -1,0 +1,97 @@
+﻿#BgWidget{
+background-color: rgb(255, 255, 255);
+border-radius: 8px;
+}
+
+QLabel{
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #393939;
+line-height: 46px;
+opacity: 0.8;
+}
+
+QPushButton{
+        border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FEFEFE;
+line-height: 46px;
+}
+
+QCheckBox{
+        background: #FFFFFF;
+        border: 1px solid #9B9B9B;
+        border-radius: 3px;
+}
+QCheckBox::indicator:unchecked {
+        image: url(:/ImageResources/media/meiti-listicon-check1.png);
+}
+QCheckBox::indicator:checked {
+        border-image: url(:/ImageResources/media/meiti-listicon-check2.png);
+}
+
+#DeleteBtn {
+        border-image: url(:/ImageResources/media/meiti-listicon-del1.png);
+}
+#DeleteBtn:pressed {
+    border-image: url(:/ImageResources/media/meiti-listicon-del2.png);
+}
+
+#EditBtn{
+        border-image: url(:/ImageResources/media/meiti-listicon-edit1.png);
+}
+#EditBtn::pressed{
+        border-image: url(:/ImageResources/media/meiti-listicon-edit2.png);
+}
+
+#CheckBtn{
+        border-image: url(:/ImageResources/media/meiti-listicon-view1.png);
+}
+#CheckBtn::pressed{
+        border-image: url(:/ImageResources/media/meiti-listicon-view2.png);
+}
+
+#MoreBtn{
+        border-image: url(:/ImageResources/media/meiti-listicon-iconbg1.png);
+}
+#MoreBtn::pressed{
+        border-image: url(:/ImageResources/media/meiti-listicon-iconbg2.png);
+}
+QListView
+{
+      show-decoration-selected: 1; /* make the selection span the entire width of the view */
+}
+
+QListView::item:alternate
+{
+      background: #EEEEEE;
+}
+
+QListView::item:selected
+{
+        background-color: rgba(255, 255, 255, 0);
+}
+
+QListView::item:selected:!active
+{
+        background-color: rgba(255, 255, 255, 0);
+}
+
+QListView::item:selected:active
+{
+        background-color: rgb(85, 0, 255);
+}
+
+QListView::item:hover
+{
+        background-color: #1C90D5;
+        border-radius: 6px;
+}
+/*适用于开启交替颜色*/
+QListWidget#listWidget
+{
+    alternate-background-color:blue;background:yellow
+}

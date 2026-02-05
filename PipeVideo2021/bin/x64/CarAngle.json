@@ -1,0 +1,74 @@
+{
+ "params": {
+  "4": {
+   "calibrating_low": 0,
+   "calibrating_high": 0,
+   "measure_low": 0,
+   "measure_high": 0,
+   "limit_low": 0,
+   "limit_high": 0,
+   "alarm_low": 0,
+   "alarm_high": 0
+  },
+  "3": {
+   "calibrating_low": 0,
+   "calibrating_high": 0,
+   "measure_low": 0,
+   "measure_high": 0,
+   "limit_low": 0,
+   "limit_high": 0,
+   "alarm_low": 0,
+   "alarm_high": 0
+  },
+  "5": {
+   "calibrating_low": 0,
+   "calibrating_high": 0,
+   "measure_low": 0,
+   "measure_high": 0,
+   "limit_low": 0,
+   "limit_high": 0,
+   "alarm_low": 0,
+   "alarm_high": 0
+  },
+  "1": {
+   "calibrating_low": 0,
+   "calibrating_high": 0,
+   "measure_low": 0,
+   "measure_high": 0,
+   "limit_low": 0,
+   "limit_high": 0,
+   "alarm_low": 0,
+   "alarm_high": 0
+  },
+  "2": {
+   "calibrating_low": 0,
+   "calibrating_high": 0,
+   "measure_low": 0,
+   "measure_high": 0,
+   "limit_low": 0,
+   "limit_high": 0,
+   "alarm_low": 0,
+   "alarm_high": 0
+  },
+  "7": {
+   "calibrating_low": 0,
+   "calibrating_high": 0,
+   "measure_low": 0,
+   "measure_high": 0,
+   "limit_low": 0,
+   "limit_high": 0,
+   "alarm_low": 0,
+   "alarm_high": 0
+  },
+  "6": {
+   "calibrating_low": 0,
+   "calibrating_high": 0,
+   "measure_low": 0,
+   "measure_high": 0,
+   "limit_low": 0,
+   "limit_high": 0,
+   "alarm_low": 0,
+   "alarm_high": 0
+  }
+ }
+}

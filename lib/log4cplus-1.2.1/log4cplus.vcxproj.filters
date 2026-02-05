@@ -1,0 +1,236 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source files">
+      <UniqueIdentifier>{d53a30ba-57b8-4213-8a08-6d01ff4b2acf}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header files">
+      <UniqueIdentifier>{781a2dd1-42cd-4cf5-ab3a-ce0c4b5faa35}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource files">
+      <UniqueIdentifier>{632dd3c9-2ab7-43cd-81cf-657255b327b9}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav</Extensions>
+    </Filter>
+    <Filter Include="Make files">
+      <UniqueIdentifier>{dff31195-4d1c-4af4-8aab-06c70ff46113}</UniqueIdentifier>
+      <Extensions>*.mak</Extensions>
+    </Filter>
+    <Filter Include="VisualGDB settings">
+      <UniqueIdentifier>{83779db2-42df-4994-a3c0-6cd888b13a80}</UniqueIdentifier>
+      <Extensions>*.vgdbsettings</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Makefile" />
+    <None Include="debug.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="log4cplus-Debug.vgdbsettings">
+      <Filter>VisualGDB settings</Filter>
+    </None>
+    <None Include="release.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="log4cplus-Release.vgdbsettings">
+      <Filter>VisualGDB settings</Filter>
+    </None>
+    <None Include="src\Makefile.am" />
+    <None Include="debug2.mak" />
+    <None Include="debug_pjf.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="Debug_arm.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="debug_x86_zr.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="debug_arm_zr.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="debug_arm_cgl.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="debug_arm_old.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="debug_x86_cgl.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="debug_x86_lrx.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="dbg_zzp.mak">
+      <Filter>Make files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\appender.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\appenderattachableimpl.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\asyncappender.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\clogger.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\configurator.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\connectorthread.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\consoleappender.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\cygwin-win32.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\env.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\factory.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\fileappender.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\fileinfo.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\filter.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\global-init.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\hierarchy.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\hierarchylocker.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\layout.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lockfile.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\log4judpappender.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\logger.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\loggerimpl.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\loggingevent.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\loggingmacros.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\loglevel.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\loglog.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\logloguser.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\mdc.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ndc.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\nteventlogappender.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\nullappender.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\objectregistry.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\patternlayout.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\pointer.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\property.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\queue.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\rootlogger.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\sleep.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\snprintf.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\socket.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\socketappender.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\socketbuffer.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\socket-unix.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\socket-win32.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\stringhelper.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\stringhelper-clocale.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\stringhelper-cxxlocale.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\stringhelper-iconv.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\syncprims.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\syslogappender.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\threads.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\timehelper.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\tls.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\version.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\win32consoleappender.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\win32debugappender.cxx">
+      <Filter>Source files</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

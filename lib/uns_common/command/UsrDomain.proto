@@ -1,0 +1,1526 @@
+﻿syntax = "proto3";
+package usr;
+
+//E:\USR\lib\third_lib\protobuf\bin_win32\protoc.exe --cpp_out=./ person.proto
+//E:\USR\lib\third_lib\protobuf\bin_win32\protoc.exe --csharp_out=./csharp person.proto
+
+enum TeDvsType
+{
+    ENM_DVS_ROBOT      = 0;    //Robot
+    ENM_DVS_CLIENT     = 1;    //Client
+    ENM_MEDIA_PRODUCER = 2;    //媒体生产者
+    ENM_MEDIA_CONSUMER = 3;    //媒体消费者
+    ENM_S2E_PROXY      = 4;    //路基转换器代理
+    ENM_DVS_IVAS       = 10;   //图片分析
+    ENM_DVS_SERVER     = 11;   //服务器
+    ENM_DVS_SDK        = 12;   //sdk
+}
+
+/**
+* @brief 登录信息
+*/
+message TsLoginInfo
+{
+    string     _user          = 1; ///< 用户账号
+    string     _pwd           = 2; ///< 密码
+    string     _dvs_id        = 3; ///< 设备ID，设备类型为机器人时有效
+    TeDvsType  _dvs_type      = 4; ///< 设备类型，见TeDvsType
+    uint32     _timeout_msec  = 5; ///< 会话超时时间，单位豪秒，取值[0,30000]，默认5000毫秒
+}
+
+enum TeQueryType
+{
+    ENM_QUERY_UNKNOWN         = 0;
+    ENM_QUERY_SELECTED        = 1;  //指定记录查询，查询 1 - MAX_PAGE_NUM 条
+    ENM_QUERY_LIST            = 2;  //列表查询
+    ENM_QUERY_LIST_BY_GALLERY = 3;  //根据管廊查询列表(目前用于查询管廊内的站点)
+}
+
+/***** 查询条件 *****/
+message TsQueryCondition
+{
+    TeQueryType      _query_type   = 1;  //查询类型，见TeQueryType
+    uint32           _query_num    = 2;  //指定查询记录数的个数
+    repeated uint32  _query_params = 3;  //查询参数，指定记录查询时填充指定参数，列表查询时为起始位置
+}
+
+/***** 角色信息 *****/
+message TsRoleInfo
+{
+    uint32   _role_id   = 1;    //角色ID
+    string   _role_name = 2;  //角色名称
+}
+
+/***** 角色信息查询结果 *****/
+message TsRoleInfoQueryResult
+{
+    uint32               _begin_pos  = 1;   //开始位置
+    uint32               _total_num  = 2;   //总条数
+    uint32               _num        = 3;        //当前结果中的记录数
+    repeated TsRoleInfo  _role_infos = 4;
+}
+
+enum TeModule
+{
+    option allow_alias          = true;
+    ENM_MODULE_UNKNOWN          = 0;
+    ENM_MODULE_MIN              = 1;                   //模块开始
+    ENM_MODULE_RT_INFO          = 1;      //实时界面->实时信息查询
+    ENM_MODULE_RT_LIVE_PRIVIEW  = 2;                   //实时界面->实时视频控制
+    ENM_MODULE_RT_ROBOT_CTRL    = 3;                   //实时界面->机器人控制
+    ENM_MODULE_RT_MOUNT_CTRL    = 4;                   //实时界面->挂载设备控制
+    ENM_MODULE_RT_ROADBASE_CTRL = 5;                   //实时界面->路基控制
+    ENM_MODULE_DATA_ALARM       = 6;                   //数据报表界面->报警信息查询
+    ENM_MODULE_DATA_TOUR_REPORT = 7;                   //数据报表界面->巡检报告查询
+    ENM_MODULE_SYS_TOUR         = 8;                   //系统配置->巡检配置
+    ENM_MODULE_SYS_ROADBASE     = 9;                   //系统配置->路基配置
+    ENM_MODULE_SYS_ALARM        = 10;                  //系统配置->告警配置
+    ENM_MODULE_SYS_USER         = 11;                  //系统配置->用户管理
+    ENM_MODULE_SYS_ROLE         = 12;                  //系统配置->角色管理
+    ENM_MODULE_MAX              = 12;  //模块最大值
+}
+/***** 模块权限 *****/
+message TsModulePrivilege
+{
+    TeModule  _module_id = 1;    //模块ID，见 TeModule
+    uint32    _privilege = 2;    //模块权限
+}
+
+//角色权限
+message TsRolePrivilege
+{
+    uint32                _role_id           = 1;                                //角色ID
+    uint32              _privilege_num       = 2;                          //权限个数
+    repeated TsModulePrivilege   _privileges = 3;     //角色模块权限
+}
+
+/***** 用户信息 *****/
+message TsUserInfo
+{
+    string        _user_id    = 1;          //用户账号
+    string        _user_name  = 2;      //用户名称
+    string        _pwd        = 3;                 //用户密码
+    uint32        _role_id    = 4;                            //用户ID
+    string        _department = 5;    //用户部门
+    string        _position   = 6;      //用户职务
+    string        _mobile     = 7;           //用户电话
+}
+
+/***** 用户信息查询结果 *****/
+message TsUserInfoQueryResult
+{
+    uint32  _begin_pos                   = 1;   //开始位置
+    uint32  _total_num                   = 2;   //总条数
+    uint32  _num                         = 3;    //当前结果中的记录数
+    repeated TsUserInfo      _user_infos = 4;
+}
+
+/***** 摄像机类型 *****/
+enum TeIPCameraType
+{
+    ENM_IPC_XM   = 0;  //雄迈
+    ENM_IPC_HYDF = 1;  //华源大方
+    ENM_IPC_HYK  = 2;   //海运康
+}
+
+/***** 音频支持类型 *****/
+enum TeAudioSupported
+{
+    AUDIO_NO       = 0;  //不支持音频
+    AUDIO_ONE_WAY  = 1;  //单向音频
+    AUDIO_TALKBACK = 2;   //对讲
+}
+
+/***** 摄像机信息 *****/
+message TsIPCameraInfo //长度为86 Bytes
+{
+    uint32  _channel_id                             = 1;         //通道ID
+    TeIPCameraType  _dvs_type                       = 2;         //设备类型 TeIPCameraType
+    string    _name                                 = 3;      //通道名称
+    string    _ip                                   = 4;        //设备IP
+    uint32  _port                                   = 5;          //设备端口
+    string    _user                                 = 6;      //用户账号
+    string    _pwd                                  = 7;       //密码
+    TeAudioSupported               _audio_supported = 8;             //是否支持音频,见TeAudioSupported
+}
+
+/***** 摄像机摘要信息 *****/
+message TsIPCSummaryInfo
+{
+    uint32  _channel_id                  = 1;         //通道ID
+    string    _name                      = 2;      //通道名称
+    int32               _audio_supported = 3;             //是否支持音频,见TeAudioSupported
+}
+
+
+/***** 媒体通道信息 *****/
+message TsMediaChannelInfo
+{
+    string           _robot_id                     = 1;   //机器人ID
+    uint32         _camera_num                     = 2;      //摄像机个数
+    repeated TsIPCameraInfo       _ipcamera_infos = 3; //机器人信息列表
+}
+
+/***** 媒体通道摘要信息 *****/
+message TsMediaSummaryInfo
+{
+    string           _robot_id                       = 1;   //机器人ID
+    uint32         _camera_num                       = 2;      //摄像机个数
+    repeated TsIPCSummaryInfo     _ipc_summary_infos = 3; //机器人信息列表
+}
+
+
+/***** 机器人延伸臂类型 *****/
+enum TeRobotArmType
+{
+    ENM_ARM_NON     = 0;    //无
+    ENM_ARM_SixAxis = 1;            //六轴机械臂
+    ENM_ARM_CRANE   = 2;               //升降架
+}
+
+enum SensorType
+{
+ CST_SENSOR_UNKNOWN = 0;
+ CST_SENSOR_O2 = 0x00000001;       //氧气
+ CST_SENSOR_CH4 = 0x00000002;       //甲烷
+ CST_SENSOR_H2S = 0x00000004;       //硫化氢
+ CST_SENSOR_NH3 = 0x00000008;       //氨气
+ CST_SENSOR_Temperature = 0x00000010;       //温度
+ CST_SENSOR_Humidity = 0x00000020;       //湿度
+}
+
+
+/***** 机器人信息 *****/
+message TsRobotInfo
+{
+    string   _robot_id           = 1;     //机器人ID
+    string   _name               = 2;        //机器人名称
+    string            _type      = 3;        //机器人类型
+    string            _model     = 4;      //机器人型号
+    float           _max_speed   = 5;                  //最大速度, 单位：m/s
+    float           _rated_speed = 6;                //额定速度, 单位：m/s
+    //续航时间
+    //量程
+    uint32  _camera_num          = 7;                 //摄像机个数
+    bool   _supported_thermal    = 8;          //是否支持热成像
+    uint32   _ptz_num            = 9;                    //云台个数
+    TeRobotArmType   _arm_type           = 10;                   //是否支持机械臂
+    SensorType    _sensor_type       = 11;                //气体传感器类型
+}
+
+/***** 机器人信息查询结果 *****/
+message TsRobotInfoQueryResult
+{
+    uint32  _begin_pos                     = 1;   //开始位置
+    uint32  _total_num                     = 2;   //总条数
+    uint32  _num                           = 3;    //当前结果中的记录数
+    repeated TsRobotInfo      _robot_infos = 4;
+}
+
+
+/***** 数据源信息 *****/
+message TsMediaSourceID
+{
+    string    _robot_id = 1;
+    uint32  _channel_id = 2;
+    uint32  _stream_id  = 3;
+}
+
+
+/***** 数据包类型 *****/
+enum TePacketPayloadType
+{
+    ENM_PACKET_PAYLOAD_CMD   = 0; //命令
+    ENM_PACKET_PAYLOAD_MEDIA = 1; //媒体数据
+    ENM_PACKET_PAYLOAD_FILE  = 2;   //文件
+}
+
+/***** 流数据类型 *****/
+enum TeStreamType
+{
+    ENM_STREAM_TYPE_UNKNOWN = 0; //未知类型
+    ENM_STREAM_TYPE_VIDEO   = 1; //视频流
+    ENM_STREAM_TYPE_AUDIO   = 2; //音频流
+}
+
+/***** 流编码类型 *****/
+enum TeEncoderType
+{
+    ENM_ENCODER_TYPE_UNKNOWN = 0; //未知类型
+    ENM_ENCODER_TYPE_H264    = 1; //视频H264编码
+    ENM_ENCODER_TYPE_H265    = 2; //视频H265编码
+    ENM_ENCODER_TYPE_G711    = 10; //音频G711编码
+}
+
+/***** 帧类型 *****/
+enum TeFrameType
+{
+    ENM_FRAME_TYPE_UNKNOWN = 0; //未知类型
+    ENM_FRAME_TYPE_I       = 1; //I帧
+    ENM_FRAME_TYPE_P       = 2; //P帧
+}
+
+/***** 视频制式 *****/
+enum TeVideoFormat
+{
+    ENM_VIDEO_FORMAT_UNKNOWN = 0; //未知类型
+    ENM_VIDEO_FORMAT_NTSC    = 1;  //N制
+    ENM_VIDEO_FORMAT_PAL     = 2;  //P制
+}
+
+/***** 视频数据头 *****/
+message TsMediaFrameHead
+{
+    string   _device_id              = 1;            //设备ID
+    uint32 _channel_id               = 2;             //视频通道号
+    uint32 _stream_id                = 3;              //流编号
+    TeFrameType _stream_type         = 4;       //流类型，TeStreamType
+    TeEncoderType _encoder_type      = 5;    //编码格式,TeEncoderType
+    uint32 _sequence_id              = 6;            //数据帧序号
+    TeFrameType _frame_type          = 7;        //数据帧类型,TeFrameType
+    uint32 _frame_rate               = 8;             //帧率
+    uint32 _bit_rate                 = 9;               //当前码率　
+    uint32 _image_width              = 10;            //视频宽度
+    uint32 _image_height             = 11;           //视频高度
+    TeVideoFormat _video_format      = 12;           //当前视频制式,TeVideoFormat
+    int64   _timestamp               = 13;            //数据采集时间戳，单位为毫秒
+    uint32 _data_length              = 14;            //数据有效长度
+}
+//const int32 CST_MEDIA_FRAME_HEAD_LEN = sizeof(TsMediaFrameHead);
+
+/***** 视频帧 *****/
+message TsMediaFrame
+{
+    TsMediaFrameHead tsMediaFrameHead = 1;
+    string    _data                  = 2;        //数据
+    uint32  _data_buf_size            = 3;       //当前缓冲长度
+}
+
+
+/***** 存储类型 *****/
+enum TeStorageType
+{
+    ENM_STORAGE_T_RECORD   = 0; //录像存储
+    ENM_STORAGE_T_SNAPSHOT = 1;  //抓拍存储
+}
+
+/***** 回放控制类型 *****/
+enum TeRetrievalCtrlType
+{
+    ENM_RETRIEVAL_NEXT_FRAME       = 0;  //下一帧，对应操作：正常播放、慢播、单帧
+    ENM_RETRIEVAL_NEXT_I_FRAME     = 1;   //下一个I帧，对应操作：快进
+    ENM_RETRIEVAL_PREVIOUS_I_FRAME = 2;  //上一个I帧，对应操作：快退
+    ENM_RETRIEVAL_LOCATE           = 3;    //定位，对应操作：定位时间点
+    ENM_RETRIEVAL_PAUSE            = 4;    //暂停，对应操作：暂停
+}
+
+/***** 抓拍控制 *****/
+enum TeSnapshotCtrlType
+{
+    ENM_START_SNAPSHOT = 0; //开始抓拍
+    ENM_STOP_SNAPSHOT  = 1;   //停止抓拍
+}
+
+//媒体SDK类型
+enum TeMediaSdkType
+{
+    SDK_LIVE_PREVIEW      = 0; //实时预览
+    SDK_STORAGE_RETRIEVAL = 1;   //录像取回
+}
+
+/***** 通道录像策略 *****/
+message TsChannelRecordPolicy //长度5
+{
+    uint32  _channel_id = 1;       //通道ID
+    uint32  _stream_id  = 2;       //通道ID
+    bool    _enable     = 3;       //使能
+}
+
+/***** 机器人录像策略 *****/
+message TsRecordPolicy //长度746
+{
+    string     _robot_id = 1;     //机器人ID
+    uint32   _policy_num = 2;
+    repeated TsChannelRecordPolicy _channel_record_policys = 3;
+}
+
+
+/***** 机器人录像日历 *****/
+message TsRecordCalendar
+{
+    string     _robot_id = 1;     //机器人ID
+    uint32            _year_month = 2;
+    uint32            _record_calendar = 3;
+}
+
+/***** 存储查询条件 *****/
+message TsStorageQueryCondition
+{
+    string   _robot_id          = 1; //机器人ID
+    uint32 _channel_id          = 2;
+    TeStorageType _storage_type = 3; //存储类型，参见TeStorageType
+    int64   _begin_time_mesc    = 4;  //单位：毫秒
+    int64   _end_time_mesc      = 5;  //单位：毫秒
+}
+
+
+/***** 录像片段 *****/
+message TsRecordSlip
+{
+    int64   _begin_time_mesc = 1;
+    int64   _end_time_mesc   = 2;
+}
+
+
+/***** 存储查询结果 *****/
+message TsStorageQueryResult
+{
+    string    _robot_id          = 1; //机器人ID
+    uint32  _channel_id          = 2;    //通道ID
+    uint32  _total_slip          = 3;    //查询总分片个数
+    uint32  _slip_num            = 4;    //当前分片个数
+    repeated  TsRecordSlip _storage_slips = 5;   //录像、抓拍数据分片
+}
+
+
+/***** 存储数据回放条件 *****/
+message TsRetrievalInfo
+{
+    string     _robot_id          = 1; //机器人ID
+    uint32   _channel_id          = 2;    //通道ID
+    TeStorageType   _storage_type = 3;   //存储类型，参见：TeStorageType
+    int64     _begin_time_mesc    = 4;    //开始时间，单位：毫秒(为兼容抓拍时间)
+    int64     _end_time_mesc      = 5;    //结束时间，单位：毫秒
+}
+
+/***** 机器人回放定位时间 *****/
+message TsRetrievalLocateTime
+{
+    string            _robot_id = 1; //机器人ID
+    repeated int64           _frame_timestamps = 2;
+}
+
+/***** 抓拍类型 *****/
+enum TeSnapshotType
+{
+    ENM_SNAPSHOT_MANUAL   = 0;  //手动抓拍
+    ENM_SNAPSHOT_SCHEDULE = 1;  //计划抓拍
+}
+
+/***** 抓拍任务 *****/
+message TsSnapshotTask
+{
+    uint32  _snapshot_type      = 1;  //抓拍类型，0 手动抓拍，1 计划抓拍
+    uint32  _snapshot_times = 2;  //抓拍次数
+    uint32   _interval_sec      = 3;  //抓拍间隔，单位:秒
+}
+
+/***** 磁盘使用情况 *****/
+message TsDiskState
+{
+    string   _name = 1;//磁盘名称,不含/dev，如sdb
+    int64   _total_size = 2;
+    int64   _remain_size = 3;
+
+}
+
+/***** 磁盘使用概览 *****/
+message TsDiskOverview
+{
+    uint32  _disk_num = 1;
+    repeated TsDiskState   _disk_states = 2;
+}
+
+
+/***** 升级状态 *****/
+message TsDvsUpgradeStatus
+{
+    int32     _status = 1;  //升级状态
+    uint32  _dataLen = 2;  //已接收的数据长度，字节
+    uint32  _total_size = 3;  //数据总长，字节
+}
+
+
+/***** 机器人运动控制参数 *****/
+message TsRobotMotion
+{
+    string    _robot_id = 1;  //机器人ID
+    int32    _speed = 2;      //机器人运行速度，单位：毫米每秒，取值[-1000, 1000]。符号表示方向，> 0 表示前进，= 0 表示停止，< 0 表示后退；速度值越大，车速越快
+}
+
+/***** 机器人压力轮参数 *****/
+message TsRobotPressure
+{
+    string    _robot_id = 1;  //机器人ID
+    uint32  _pressure = 2;     //压力值，取值[0, 100]
+}
+
+/***** 灯光参数 *****/
+message TsLampParam
+{
+    uint32  _lamp_id = 1;     //灯编号
+    uint32  _lamp = 2;      //灯光亮度，取值[0, 100]
+}
+
+/***** 机器人灯光控制参数 *****/
+message TsRobotLamp
+{
+    string    _robot_id = 1;  //机器人ID
+    TsLampParam         _lamp_param = 2;                       //灯光参数
+}
+
+/***** 机器人灯光状态参数 *****/
+message TsRobotLampStatus
+{
+    string    _robot_id = 1;  //机器人ID
+    uint32              _lamp_num = 2;                   //灯光参数个数
+    repeated TsLampParam         _lamps = 3;      //灯光参数
+}
+
+/***** 机器人避障参数 *****/
+message TsRobotAvoidObstacle
+{
+    string    _robot_id = 1;  //机器人ID
+    uint32              _avoid_obstacle = 2;             //避障开关，0 表示关，非 0 表示开
+}
+
+/***** 机器人驻车控制 *****/
+message TsRobotParking
+{
+    string    _robot_id = 1;  //机器人ID
+    uint32  _parking = 2;     //驻车标识，取值[0, 1]。1 表示驻车， 0 表示未驻车
+}
+
+/***** 机器人暂停巡检控制 *****/
+message TsRobotTourCtrl
+{
+    string    _robot_id = 1;  //机器人ID
+    TeRobotTourCtrl  _action = 2;     //驻车标识，取值[0,255]。 TeRobotTourCtrl
+}
+
+/***** 机器人位置 *****/
+message TsRobotLocation
+{
+    string    _robot_id = 1;  //机器人ID
+    int32     _location = 2;     //位置，单位：毫米
+}
+
+
+/***** 机械臂角度 *****/
+message TsRobotArmAngle
+{
+    float  _arm1 = 1; //机械臂转动角度，取值[-180, 180]
+    float  _arm2 = 2;
+    float  _arm3 = 3;
+    float  _arm4 = 4;
+    float  _arm5 = 5;
+    float  _arm6 = 6;
+}
+
+
+enum TeRobotArmCmdType
+{
+    ENM_ROBOT_ARM_CMD_TYPE_MOVE_REL_J    = 0;
+    ENM_ROBOT_ARM_CMD_TYPE_MOVE_J        = 1;
+    ENM_ROBOT_ARM_CMD_TYPE_PICKUP        = 2;          //机械臂收起
+    ENM_ROBOT_ARM_CMD_TYPE_POWER_ON      = 3;        //使能
+    ENM_ROBOT_ARM_CMD_TYPE_POWER_OFF     = 4;       //去使能
+    ENM_ROBOT_ARM_CMD_TYPE_TEACH_ON      = 5;        //开启零力示教
+    ENM_ROBOT_ARM_CMD_TYPE_TEACH_OFF     = 6;       //关闭零力示教
+    ENM_ROBOT_ARM_CMD_TYPE_START_MASTER  = 7;    //启动主站
+    ENM_ROBOT_ARM_CMD_TYPE_CLOSE_MASTER  = 8;    //关闭主站
+    ENM_ROBOT_ARM_CMD_TYPE_SET_SPEED     = 9;       //设置机械臂运动速度
+    ENM_ROBOT_ARM_CMD_TYPE_MOVE_STOP     = 10;       //运动停止
+    ENM_ROBOT_ARM_CMD_TYPE_MOVE_FRONT    = 11;      //向前运动
+    ENM_ROBOT_ARM_CMD_TYPE_MOVE_BACK     = 12;       //向后运动
+    ENM_ROBOT_ARM_CMD_TYPE_MOVE_LEFT     = 13;       //向左运动
+    ENM_ROBOT_ARM_CMD_TYPE_MOVE_RIGHT    = 14;      //向右运动
+    ENM_ROBOT_ARM_CMD_TYPE_MOVE_UP       = 15;         //向上运动
+    ENM_ROBOT_ARM_CMD_TYPE_MOVE_DOWN     = 16;   //向下运动
+}
+
+/***** 机械臂控制命令 *****/
+message TsRobotArmCtrl
+{
+    string    _robot_id = 1;  //机器人ID
+    TeRobotArmCmdType    _arm_ctrl_cmd = 2;     //TeRobotArmCmdType
+    int32    _speed = 3;      //armCtrlCmd 为 SET_SPEED 时使用，范围[0, 100]
+    int32    _arm_id = 4;      //armCtrlCmd 为 MOVE_REL_J 时使用，范围[1, 6]
+    int32    _step = 5;      //配合 armID 使用,范围[1, 10]
+    TsRobotArmAngle  _arm_angle = 6;     //armCtrlCmd 为 MOVE_J 时使用
+}
+
+enum TeRobotTourCtrl
+{
+    ENM_ROBOT_TOUR_CTR_IDE  = 0;
+    ENM_ROBOT_TOUR_PAUSE    = 1;         //暂停巡检
+    ENM_ROBOT_TOUR_CONTINUE = 2;          //继续巡检
+    ENM_ROBOT_TOUR_STOP     = 3;         //终止巡检
+}
+
+
+enum TeMountDvsType
+{
+    ENM_MOUNT_UNKNOWN  = 0;
+    ENM_MOUNT_SENSOR   = 1; //传感器数据采集
+    ENM_MOUNT_ARM      = 2;    //机械臂
+    ENM_MOUNT_LIFT_PTZ = 3;  //升降云台，含普通云台
+    ENM_MOUNT_LR_PTZ   = 4;       //左右云台
+}
+
+/***** 抓拍位置 *****/
+message TsSnapshotPosition
+{
+    bool               _enable = 1;        //抓拍使能标记
+    TsRobotArmAngle    _arm_angle = 2;     //机械臂、云台角度等
+    uint32              _zoom = 3;          //镜头变倍，0 无意义，大于0 表示镜头倍数
+    bool               _thermal = 4;       //采集热成像最高温的标记
+}
+
+/***** 巡检动作 *****/
+message TsTourAction
+{
+    TeMountDvsType          _mount_dvs_type                   = 1;            //挂载设备类型，见 TeMountDvsType
+    string    _name                                   = 2; //动作名称
+    uint32                _detected_dvs_type           = 3;           //检测设备的类型，用于图片分析，根据项目专门配置
+    uint32              _delay_time_sec              = 4;                 //准备时间
+    uint32               _snapshot_times              = 5;             //抓拍次数
+    uint32               _snamshot_interval           = 6;          //抓拍间隔，秒
+    repeated TsSnapshotPosition  _snapshot_positions = 7;     //抓拍位置（1、机械臂、升降云台只用第一个；2、左右云台，左云台用第一个、右云台用第二个
+}
+
+/***** 管廊信息 *****/
+message TsPipeGallery
+{
+    uint32  _gallery_id = 1;     //管廊ID
+    string    _name     = 2; //管廊名称
+    uint32  _length     = 3;     //管廊长度
+    bool  _is_circle     = 4;     //是否环形轨道
+}
+
+/***** 管廊信息查询结果 *****/
+message TsPipeGalleryQueryResult
+{
+    uint32  _begin_pos = 1;   //开始位置
+    uint32  _total_num = 2;   //总条数
+    uint32  _num = 3;    //当前结果中的记录数
+    repeated TsPipeGallery  _pipe_gallerys = 4;
+}
+
+
+/***** 机器人巡检站点 *****/
+message TsTourStation
+{
+    uint32  _station_id             = 1;       //巡检站点_id 
+    uint32  _gallery_id             = 2;       //巡检点所在的管廊ID
+    string    _name                 = 3;   //站点名称
+    uint32  _begin_location_mm         = 4;      //开始位置，单位：毫米
+    uint32  _end_location_mm           = 5;      //结束位置，单位：毫米
+    uint32  _speed                  = 6;        //站点运行速度
+    uint32  _action_num             = 7;       //动作个数
+    repeated TsTourAction  _actions = 8;  //站点动作列表
+}
+
+/***** 巡检站点查询结果 *****/
+message TsTourStationQueryResult
+{
+    uint32  _begin_pos = 1;   //开始位置,仅列表查询时有效
+    uint32  _total_num = 2;   //总条数
+    uint32  _num = 3;    //当前结果中的记录数
+    repeated TsTourStation  _tour_stations = 4;
+}
+
+
+//#define MAX_TOUR_LINE_STATION_NUM   64
+/***** 机器人巡检线路 *****/
+message TsTourLine
+{
+    uint32  _line_id = 1;        //巡检线路_id
+    string    _name = 2;    //线路名称
+    uint32  _station_num = 3;       //巡检站点个数
+    repeated uint32  _stations = 4; //巡检站点ID列表
+}
+
+/***** 巡检线路查询结果 *****/
+message TsTourLineQueryResult
+{
+    uint32  _begin_pos = 1;   //开始位置,仅列表查询时有效
+    uint32  _total_num = 2;   //总条数
+    uint32  _num = 3;    //当前结果中的记录数
+    repeated TsTourLine   _tour_lines = 4;
+}
+
+enum TeWeekDay
+{
+    SUNDAY    = 0; //星期天; linux时间从0开始
+    MONDAY    = 1; //星期一
+    TUESDAY   = 2; //星期二
+    WEDNESDAY = 3; //星期三
+    THURSDAY  = 4; //星期四
+    FRIDAY    = 5; //星期五
+    SATURDAY  = 6;  //星期六
+}
+
+//#define MAX_WEEK_DAYS   7 //一周最大天数
+//#define MAX_DAY_SCHEDULE_NUM 3 //一天最多计划数
+
+message TsScheduleItem
+{
+    uint32  _begin_time_sec = 1;  //秒，0 - 86400
+    string    _robot_id = 2;
+}
+
+message TsScheduleWeek
+{
+    TeWeekDay _week_day = 1;         //星期,见TeWeekDay
+    repeated TsScheduleItem _schedule_items = 2;  //计划时间点列表
+}
+
+enum TeTourType
+{
+    ENM_TOUR_TYPE_SCHEDULE = 0; //计划巡检
+    ENM_TOUR_TYPE_ONCE     = 1;        //单次立即巡检
+    ENM_TOUR_TYPE_MANUAL   = 2;                //手动巡检
+    ENM_TOUR_TYPE_ALL      = 10;
+
+}
+
+/***** 机器人巡检任务 *****/
+message TsTourTask
+{
+    uint32          _task_id                     = 1;       //巡检任务_id
+    string    _name                              = 2;   //任务名称
+    uint32        _line_id                       = 3;       //巡检线路ID
+    bool         _enable                         = 4;       //使能标记
+    TeTourType         _tour_type                = 5;          //巡检类型，见TeTourType
+    uint32               _is_intelligent_analysis = 6;             //是否智能分析
+    string    _robot_id                          = 7;    //单次立即执行时，机器人ID
+    uint32                _perform_time_mesc     = 8;                       //执行时间，服务器下发任务到机器人时使用
+    repeated TsScheduleWeek  _schedule_weeks    = 9;  //计划时间
+}
+
+/***** 巡检任务查询结果 *****/
+message TsTourTaskQueryResult
+{
+    uint32  _begin_pos = 1;   //开始位置,仅列表查询时有效
+    uint32  _total_num = 2;   //总条数
+    uint32  _num = 3;    //当前结果中的记录数
+    repeated TsTourTask   _tour_tasks = 4;
+}
+
+
+/***** 巡检任务调度查询条件 *****/
+message TsTourTaskDispatchQueryCondition
+{
+    TeWeekDay  _weekday     = 1;  //星期
+    uint32  _begin_time_mesc = 2;  //开始时间
+    uint32  _end_time_mesc   = 3;  //结束时间
+    uint32  _query_pos       = 4;  //查询下标
+}
+
+/***** 巡检任务ID查询结果 *****/
+message TsTourTaskIDQueryResult
+{
+    uint32  _begin_pos         = 1;   //开始位置,仅列表查询时有效
+    uint32  _total_num         = 2;   //总条数
+    uint32  _num               = 3;    //当前结果中的记录数
+    repeated uint32  _task_ids = 4;
+}
+
+/***** 机器人手动巡检操作类型 *****/
+enum TeManualTourAction
+{
+    ENM_MANUAL_TOUR_STOP     = 0;    //停止手动巡检
+    ENM_MANUAL_TOUR_START    = 1;               //开始手动巡检
+    ENM_MANUAL_TOUR_SENSOR   = 2;             //气体传感器采集
+    ENM_MANUAL_TOUR_SNAPSHOT = 3;           //抓拍
+    ENM_MANUAL_TOUR_THERMAL  = 4;            //采集热成像最高温
+}
+
+/***** 机器人手动巡检参数 *****/
+message TsManualTourParam
+{
+    string   _robot_id                  = 1;  //机器人ID
+    TeManualTourAction          _action = 2;     //手动巡检动作，见 TeManualTourAction
+}
+
+///***** 巡检状态 *****/
+message TsTourStatus
+{
+    uint32          _task_id                    = 1;         //任务ID
+    string   _task_name                         = 2; //任务名称
+    TeTourType          _tour_type              = 3;            //执行类型，见TeTourType
+    bool               _is_intelligent_analysis = 4;         //是否智能分析
+    string    _robot_id                         = 5;      //机器人ID
+    string    _robot_name                       = 6;  //机器人名称
+    uint32          _begin_time_mesc            = 7;         //开始时间，单位秒
+    uint32             _update_time_mesc        = 8;     //更新状态的时间，任务结束后为结束时间，单位秒
+    uint32              _detected_num           = 9;                   //已检测站点个数
+    uint32              _total_station_num      = 10;               //总巡检点个数
+    uint32          _status                     = 11;         //巡检状态，见TeTourStatus
+    int32    _status_param                      = 12;        //状态参数，Status为 RUNNING 的两种状态时，为StationID
+    int32               _err_code               = 13;                       //0正常、<0 错误
+    string    _file                             = 14;     //报告文件名，不含路径
+    uint32          _fileLen                    = 15;         //文件长度
+}
+
+/***** 上传下载巡检报告 *****/
+message TsUploadDownloadTourReport
+{
+    TsTourStatus        _tour_status      = 1;                     //巡检状态，下载时只用到文件名
+    bool                _get_image        = 2;                     //是否下载图片标记
+    uint32  _data_channel                 = 3;           //数据传输通道
+    bool                _is_single_station = 4;                 //单一站点的巡检信息
+}
+
+/***** 巡检报告查询条件 *****/
+message TsTourReportQueryCondition
+{
+    string    _robot_id               = 1;   //机器人ID
+    TeTourType       _tour_type        = 2;      //巡检类型
+    uint32        _tour_report_status = 3;    //巡检报告状态
+    uint32  _begin_time_mesc          = 4;      //开始时间，秒
+    uint32  _end_time_mesc            = 5;      //结束时间，秒
+    uint32  _query_pos                = 6;      //查询下标
+}
+
+/***** 巡检报告查询结果 *****/
+message TsTourReportQueryResult
+{
+    uint32  _begin_pos              = 1;   //开始位置,仅列表查询时有效
+    uint32  _total_num              = 2;   //总条数
+    uint32  _num                    = 3;    //当前结果中的记录数
+    repeated TsTourStatus  _reports = 4; //巡检报告信息
+}
+
+///***** 巡检状态摘要 *****/
+message TsSummaryTourStatus
+{
+    string    _robot_id                 = 1;      //机器人ID
+    uint32              _tour_sucessed_num = 2;                 //巡检完成数量
+    uint32              _tourring_num   = 3;                   //正在巡检的数量
+    uint32              _tour_feiled_num = 4;                 //巡检失败数量
+}
+
+
+/***** 巡检报告查询结果 *****/
+message TsSummaryTourReportQueryResult
+{
+    uint32  _begin_pos                      = 1;   //开始位置,仅列表查询时有效
+    uint32  _total_num                      = 2;   //总条数
+    uint32  _num                            = 3;    //当前结果中的记录数
+    repeated TsSummaryTourStatus  _reports = 4; //巡检报告信息
+}
+
+
+/***** 机器人巡检参数 *****/
+message TsRobotTour
+{
+    string    _robot_id               = 1;    //机器人ID
+    uint32  _concern_num              = 2;      //兴趣点个数
+    repeated TsTourStation  _stations = 3; //巡检兴趣点
+}
+
+/***** 机器人自动巡检参数 *****/
+message TsRobotAutoTour
+{
+    string    _robot_id     = 1;  //机器人ID
+    uint32  _begin_location = 2;    //巡检开始位置
+    uint32  _end_location   = 3;    //巡检开始位置
+    uint32  _tour_times = 4;     //巡检次数
+}
+
+/***** 充电操作类型 *****/
+enum TeChargeOperation
+{
+    ENM_CHARGE_STOP  = 0; //停止充电
+    ENM_CHARGE_AUTO  = 1;  //自动充电
+    ENM_CHARGE_START = 2;  //手动开始充电
+}
+
+/***** 机器人充电控制 *****/
+message TsRobotChargeCtrl
+{
+    string    _robot_id = 1;  //机器人ID
+    TeChargeOperation  _charge_operation = 2;     //充电操作,见TeChargeOperation
+}
+
+/***** 云台控制类型 *****/
+enum TePtzCtrlType
+{
+    ENM_PTZ_CTRL_UNKNOWN           = 0;
+    ENM_PTZ_CTRL_LAMP_ON           = 1;  //开灯
+    ENM_PTZ_CTRL_LAMP_OFF          = 2;  //关灯
+    ENM_PTZ_CTRL_ZOOM_IN           = 3;  //变倍拉近
+    ENM_PTZ_CTRL_ZOOM_OUT          = 4;  //变倍拉远
+    ENM_PTZ_CTRL_FOUCS_NEAR        = 5;  //近焦
+    ENM_PTZ_CTRL_FOUCS_FAR         = 6;  //远焦
+    ENM_PTZ_CTRL_FOUCS_AUTO        = 7;  //自动聚焦
+    ENM_PTZ_CTRL_WIPER_RUN         = 8;  //雨刮
+    ENM_PTZ_CTRL_DEMIST_RUN        = 9;  //除雾
+    ENM_PTZ_CTRL_ROTATE_UP         = 10; //向上
+    ENM_PTZ_CTRL_ROTATE_DOWN       = 11; //向下
+    ENM_PTZ_CTRL_ROTATE_LEFT       = 12; //向左
+    ENM_PTZ_CTRL_ROTATE_RIGHT      = 13; //向右
+    ENM_PTZ_CTRL_ROTATE_LEFT_UP    = 14; //左上
+    ENM_PTZ_CTRL_ROTATE_LEFT_DOWN  = 15; //左下
+    ENM_PTZ_CTRL_ROTATE_RIGHT_UP   = 16; //右上
+    ENM_PTZ_CTRL_ROTATE_RIGHT_DOWN = 17; //右下
+    ENM_PTZ_CTRL_RESET             = 18; //复位
+    ENM_PTZ_CTRL_SET_CENTER        = 19; //设置云台中心
+    ENM_PTZ_PRESET_FRONT           = 20; //前
+    ENM_PTZ_PRESET_BACK            = 21; //后
+    ENM_PTZ_PRESET_LEFT            = 22; //左
+    ENM_PTZ_PRESET_RIGHT           = 23; //右
+    ENM_PTZ_PRESET_LEFT_FRONT      = 24; //左前
+    ENM_PTZ_PRESET_LEFT_BACK       = 25; //左后
+    ENM_PTZ_PRESET_RIGHT_FRONT     = 26; //右前
+    ENM_PTZ_PRESET_RIGHT_BACK      = 27; //右后
+    ENM_PTZ_PRESET_DOWN            = 28; //下
+    ENM_LIFT_CTRL_RESET            = 29; //升降架复位
+    ENM_LIFT_CTRL_STOP             = 30; //升降架停止
+    ENM_LIFT_CTRL_UP               = 31; //升降架上升
+    ENM_LIFT_CTRL_DOWN             = 32; //升降架下降
+}
+
+/***** 云台控制参数 *****/
+message TsRobotPtzCtrl
+{
+    string    _robot_id = 1;  //机器人ID
+    uint32  _ptz_id = 2;      //云台ID
+    TePtzCtrlType  _ctrl_type = 3;     //控制类型，见TePtzCtrlType
+    uint32  _ctrl_param = 4;     //控制参数，由控制类型确定
+}
+
+/***** 路基设备类型 *****/
+enum TeRoadbaseType
+{
+    ENM_ROADBASE_UNKNOWN           = 0;    //未定义类型
+    ENM_ROADBASE_FIREDOOR          = 1;    //防火门 PLC控制
+    ENM_ROADBASE_PLATE_TRANSFER    = 2;    //老变轨盘
+    ENM_ROADBASE_CHARGE_STATION    = 3;    //充电桩
+    ENM_ROADBASE_FLOOD_VALVE       = 4;    //防溢阀
+    ENM_ROADBASE_PLATE_TRANSFER_V1 = 5;    //新变轨盘
+    ENM_ROADBASE_BATTERY           = 6;    //北京高碑店485电池
+    ENM_ROADBASE_FIREDOOR_V1       = 7;    //新防火门 单片机控制
+    ENM_ROADBASE_LEVEL_SENSOR      = 8;    //液位传感器, 型号:ABSD-136-C4
+}
+
+/***** 防火门状态 *****/
+enum TeFireDoorStatus
+{
+    ENM_FIRE_DOOR_STATUS_OPEN       = 0;    //0 打开状态
+    ENM_FIRE_DOOR_STATUS_CLOSE      = 1;    //1 关闭状态
+    ENM_FIRE_DOOR_STATUS_CLOSE_OPEN = 2;    //2 正在打开防火门
+    ENM_FIRE_DOOR_STATUS_OPEN_CLOSE = 3;    //3 正在关闭防火门
+    ENM_FIRE_DOOR_STATUS_FAULT      = 4;    //4 故障
+    ENM_FIRE_DOOR_STATUS_RUNNING    = 5;    //5 位置介于打开与关闭之间（或者正在运行）
+    ENM_FIRE_DOOR_STATUS_DISCONNECT = 6;    //6 通信失败
+}
+
+/***** 变轨盘状态 *****/
+enum TePlateTransferStatus
+{
+    ENM_PLATE_TRANSFER_STATUS_STRAIGHT           = 0;   //0 直轨状态
+    ENM_PLATE_TRANSFER_STATUS_CURVE              = 1;   //1 弯轨状态
+    ENM_PLATE_TRANSFER_STATUS_STRAIGHT_CHANGEING = 2;   //2 变轨盘直轨变弯轨
+    ENM_PLATE_TRANSFER_STATUS_CURVE_CHANGEING    = 3;   //3 变轨盘弯轨变直轨
+    ENM_PLATE_TRANSFER_STATUS_FAULT              = 4;   //4 故障
+    ENM_PLATE_TRANSFER_STATUS_RUNNING            = 5;   //5 位置介于打开与关闭之间（或者正在运行）
+    ENM_PLATE_TRANSFER_STATUS_DISCONNECT         = 6;   //6 通信失败
+}
+
+/***** 充电电池状态 *****/
+enum TeBatteryStatus
+{
+    ENM_BATTERY_IDEL                       = 0;  //
+    ENM_BATTERY_TRANSFER_STATUS_FAULT      = 1;  //1、功能码不存在
+    ENM_BATTERY_TRANSFER_STATUS_ADDRESS    = 2;  //2、通信地址错误（设备不存在）
+    ENM_BATTERY_TRANSFER_STATUS_OPERATION  = 3;  //3、不允许此操作
+    ENM_BATTERY_TRANSFER_STATUS_DISCONNECT = 4;  //4、通信失败
+    ENM_BATTERY_TRANSFER_STATUS_NORMAL     = 5;  //5、通信正常
+}
+
+/***** 液位传感器状态 *****/
+enum TeLevelSensorStatus
+{
+    ENM_LEVEL_SENSOR_IDEL       = 0; //
+    ENM_LEVEL_SENSOR_FAULT      = 1; //1、功能码不存在
+    ENM_LEVEL_SENSOR_ADDRESS    = 2; //2、通信地址错误（设备不存在）
+    ENM_LEVEL_SENSOR_OPERATION  = 3; //3、不允许此操作
+    ENM_LEVEL_SENSOR_DISCONNECT = 4; //4、通信失败
+    ENM_LEVEL_SENSOR_USABLE     = 5; //5、通信正常
+}
+
+/*****  UINT16 state : 3; 充电桩当前的运行状态  *****/
+enum TeChargeStationStatus
+{
+    ENM_CHARGE_STATION_STATUS_FRE           = 0;    /**< 空闲状态 */
+    ENM_CHARGE_STATION_STATUS_TOUCH         = 1;    /**< 充电顶针正在插入 */
+    ENM_CHARGE_STATION_STATUS_WAIT_RELAY_ON = 2;    /**< 等待继电器打开  充电顶针插入后3s再打开继电器 */
+    ENM_CHARGE_STATION_STATUS_CHARGING      = 3;    /**< 正在充电 */
+    ENM_CHARGE_STATION_STATUS_NEEDLE_OUT    = 4;    /**< 充电顶针正在拔出 */
+    ENM_CHARGE_STATION_STATUS_DISCONNECT    = 10;    /**< 通信失败 */
+}
+
+/***** 防溢阀状态 *****/
+enum TeFloodValveStatus
+{
+    ENM_FLOOD_UNKNOWN                 = 0;
+    ENM_FLOOD_VALVE_STATUS_CLOSE      = 1;   //1 关闭状态
+    ENM_FLOOD_VALVE_STATUS_OPEN       = 2;   //2 打开状态
+    ENM_FLOOD_VALVE_STATUS_FAULT      = 3;   //3 故障
+    ENM_FLOOD_VALVE_STATUS_RUNNING    = 4;   //4 位置介于打开与关闭之间（或者正在运行）
+    ENM_FLOOD_VALVE_STATUS_DISCONNECT = 5;   //5 通信失败
+}
+
+/***** 路基转换器 *****/
+message TsRoadbaseS2E //S2E 是 serial port to ethernet module 的简写
+{
+    //路基设备按转换器分组
+    uint32          _s2e_id             = 1;            //路基转换器ID
+    uint32        _gallery_id           = 2;        //路基组所在的管廊ID
+    string    _name                     = 3; //路基转换器名称
+    string    _iP                       = 4;   //路基转换器IP
+    uint32        _port                 = 5;      //路基转换器端口
+    bool    _enable                   = 6;     //使能标记
+    bool                _proxy_enable = 7;               //是否启用代理
+    string    _proxy_id                 = 8;     //路基转换器代理ID,跟机器人ID保持一致
+}
+
+/***** 路基转换器查询结果 *****/
+message TsRoadbaseS2EQueryResult
+{
+    uint32          _begin_pos       = 1;       //开始位置,仅列表查询时有效
+    uint32          _total_num       = 2;       //总条数
+    uint32          _num             = 3;        //当前结果中的记录数
+    repeated TsRoadbaseS2E     _s2es = 4; //转换器信息
+}
+
+
+/***** 路基设备信息 *****/
+message TsRoadbase
+{
+    uint32          _roadbase_id           = 1;     //路基设备ID
+    uint32        _s2e_id                  = 2;             //路基转换器ID
+    uint32        _gallery_id              = 3;         //路基所在的管廊ID
+    TeRoadbaseType          _roadbase_type = 4;     //路基设备类型，见TeRoadbaseType
+    string    _name                        = 5;  //路基设备名称
+    int32                 _location        = 6;                   //路基设备的位置, 单位：毫米
+    uint32          _status                = 7;      //路基设备状态
+}
+
+//充电电池信息
+message TsRoadbaseBattery
+{
+    TsRoadbase    _roadbase       = 1;
+    float         _vbat           = 2;         //充电电池电压
+    repeated float         _currs = 3;      //充电电池电流  Curr[0]充电电流，Curr[1]放电电流；
+    uint32        _soc            = 4;          //电池电量百分比
+    float         _cap_now        = 5;       // 电池当前容量  0.1AH
+}
+
+/***** 路基设备查询结果 *****/
+message TsRoadbaseQueryResult
+{
+    uint32      _begin_pos             = 1;           //开始位置,仅列表查询时有效
+    uint32      _total_num             = 2;           //总条数
+    uint32      _num                   = 3;            //当前结果中的记录数
+    repeated TsRoadbase     _roadbases = 4; //路基设备信息
+}
+
+//液位传感器状态
+message TsLevelSensorStatus
+{
+    /*
+    当测量值 <= 0, 实际液位 <= 零位偏移值
+    当测量值 > 0,  实际液位                  =  测量值 + 零位偏移值
+    */
+    TsRoadbase    _roadbase          = 1;
+    int32           _detectin_value  = 2;     //测量值,单位：毫米
+    int32           _zero_offset      = 3;        //零位偏移,单位：毫米
+    uint32          _detect_sec      = 4;         //检测时间,单位：秒
+    string          _gallery_name  = 5;   //箱涵名称
+}
+
+
+/***** 路基设备操作类型 *****/
+enum TeRoadbaseAction
+{
+    option allow_alias          = true;
+    ENM_ROADBASE_CLOSE          = 0;                      //关闭
+    ENM_ROADBASE_OPEN           = 1;                       //打开
+    ENM_ROADBASE_CURVE          = 0;      //弯轨
+    ENM_ROADBASE_STRAIGHT       = 1;       //直轨
+    ENM_ROADBASE_STOP_CHARGE    = 0;      //停止充电
+    ENM_ROADBASE_START_CHARGE   = 1;       //充电
+    ENM_ROADBASE_PREPARE_CHARGE = 2;                       //准备开始充电
+    ENM_ROADBASE_RESET          = 3;                       //复位
+    ENM_ROADBASE_READ           = 10;                       //读状态
+}
+
+/***** 路基控制命令结构（下发到路基节点） *****/
+message TsRoadbaseActionParam
+{
+    TeRoadbaseType  _roadbase_type = 1;  //路基设备类型，见TeRoadbaseType
+    TeRoadbaseAction  _action      = 2;      //操作类型，见TeRoadbaseAction
+    uint32  _function              = 3;              //功能码
+    uint32  _addr                  = 4;                  //地址
+    uint32  _param                 = 5;                 //参数
+}
+
+/***** 路基控制参数 *****/
+message TsRoadbaseCtrl
+{
+    uint32  _group_id              = 1;                    //路基转换器ID
+    uint32  _roadbase_id           = 2;                 //路基设备ID
+    TeRoadbaseType  _roadbase_type = 3;       //路基设备类型，见TeRoadbaseType
+    TeRoadbaseAction  _action      = 4;           //路基控制类型，见TeRoadbaseAction
+    int32      _param              = 5;                   //路基控制参数
+}
+
+enum TeIvasStatus
+{
+    ENM_IVAS_DISCONNECT = 0;  //未连接
+    ENM_IVAS_LEARNING   = 1;  //学习中
+    ENM_IVAS_READY      = 2;  //就绪
+    ENM_IVAS_ERROR      = 3;  //异常
+}
+
+
+/***** 最大报警策略项个数 *****/
+//#define MAX_ALARM_POLICY_ITEM_NUM  9
+
+/***** 报警设备类型 *****/
+enum TeAlarmType
+{
+    ENM_UNKNOWN                 = 0;
+    ENM_BATTERY_PRIMARY         = 1;        //动力电池
+    ENM_BATTERY_AUXILIARY       = 2;        //辅助电池（目前用于机械臂供电）
+    ENM_O2                      = 3;        //氧气
+    ENM_H2S                     = 4;        //硫化氢
+    ENM_CH4                     = 5;        //甲烷
+    ENM_NH3                     = 6;        //氨气
+    ENM_ENVIRONMENT_TEMPERATURE = 7;        //环境温度
+    ENM_HUMIDITY                = 8;        //湿度
+    ENM_THERMAL_TEMPERATURE     = 9;        //热成像最高温
+    ENM_FOG                     = 10;       //烟感
+    ENM_LEVEL_SENSOR            = 100;      //液位传感器
+}
+
+/***** 报警策略项参数 *****/
+message TsAlarmPolicyItem
+{
+    TeAlarmType _type        = 1;     //报警类型，见TeAlarmType
+    bool _enable             = 2;    //是否启用报警
+    int32   _early_warning   = 3;   //预警阈值
+    int32   _alarm_threshold = 4;  //报警阈值
+    uint32 _interval_sec         = 5;    //报警间隔，单位:秒
+}
+
+/***** 报警策略参数 *****/
+message TsAlarmPolicy
+{
+    string     _robot_id               = 1;    //机器人ID,注：机器人ID为空时，配置系统通用报警策略
+    bool   _apply_to_all              = 2;       //是否应用到所有机器人
+    uint32   _item_num                 = 3;       //配置项个数
+    repeated TsAlarmPolicyItem  _items = 4; //配置项
+}
+
+/***** 报警级别 *****/
+enum TeAlarmLevel
+{
+    ENM_ALARM_UNKNOWN = 0;
+    ENM_EARLY_WARNING = 1;  //预警
+    ENM_ALARM         = 2;  //报警
+}
+
+/***** 报警信息 *****/
+message TsAlarmInfo
+{
+    string        _alarm_id                  = 1;                //报警源ID {机器人ID 或者 （转换器ID*1000 + 路基ID）}
+    TeAlarmType   _alarm_type                    = 2;                  //报警类型，见TeAlarmType
+    TeAlarmLevel   _alarm_level              = 3;                //报警级别，见TeAlarmLevel
+    float     _alarm_value          = 4;     //报警值
+    int64     _alarm_time_mesc               = 5;                 //报警时间
+    uint32   _location_mm                       = 6;                 //机器人位置
+    string        _pipe_gallery_name         = 7;    //管廊名称
+    string                     _alarm_source = 8;       //报警源名称
+}
+
+/***** 报警日志查询条件 *****/
+message TsAlarmLogQueryCondition
+{
+    string   _robot_id           = 1; //机器人ID，为空时，查所有机器人
+    TeAlarmType   _alarm_type        = 2;           //报警类型，见TeAlarmType
+    TeAlarmLevel   _alarm_level = 3;        //报警级别，见TeAlarmLevel
+    int64   _begin_time_mesc     = 4;          //单位：毫秒
+    int64   _end_time_mesc       = 5;          //单位：毫秒
+    uint32   _begin_location_mm     = 6;         //开始位置
+    uint32   _end_location_mm       = 7;         //结束位置
+    uint32   _begin_pos          = 8;          //开始位置，分页查询从第几条开始返回
+}
+
+/***** 报警日志查询结果 *****/
+message TsAlarmLogQueryResult
+{
+    uint32  _begin_pos                  = 1;   //开始位置
+    uint32  _total_num                  = 2;   //总条数
+    uint32  _num                        = 3;    //当前结果中的记录数
+    repeated TsAlarmInfo   _alarm_infos = 4;
+}
+
+/***** 报警摘要 *****/
+message TsAlarmSummary
+{
+    string   _robot_id                   = 1; //机器人ID
+    uint32            _early_warning_cnt = 2;      //预警数量
+    uint32            _alarm_cnt         = 3;             //报警数量
+}
+
+/***** 报警摘要查询结果 *****/
+message TsAlarmSummaryQueryResult
+{
+    uint32  _num                                 = 1;    //当前结果中的记录数
+    repeated TsAlarmSummary      _alarm_summarys = 2;
+}
+
+/********************************************** 以下是通知消息体 *********************************************************************/
+
+/***** 机器人在线状态 *****/
+enum TeRobotStatus
+{
+    ENM_ROBOT_STATUS_IDLE    = 0;   //空闲
+    ENM_ROBOT_STATUS_ONLINE  = 1;   //在线
+    ENM_ROBOT_STATUS_READY   = 2;   //就绪
+    ENM_ROBOT_STATUS_USING   = 3;   //占用
+    ENM_ROBOT_STATUS_OFFLINE = 4;   //离线
+}
+
+/***** 机器人在线状态 *****/
+message TsRobotStatus
+{
+    string   _robot_id      = 1; //机器人ID
+    TeRobotStatus   _status = 2;    //机器人状态,参见 TeRobotStatus
+}
+
+/***** 报警日志查询结果 *****/
+message TsRobotStatusQueryResult
+{
+    uint32  _begin_pos                    = 1;   //开始位置
+    uint32  _total_num                    = 2;   //总条数
+    uint32  _num                          = 3;    //当前结果中的记录数
+    repeated TsRobotStatus  _robot_status = 4;
+}
+
+/***** 机器人运行状态 *****/
+message TsRobotRunningLog
+{
+    string   _robot_id = 1; //机器人ID
+    string    _status  = 2;
+}
+
+
+/***** 机器人上下线记录 *****/
+message TsRobotOnlineCount
+{
+    string   _robot_id                   = 1;     //机器人ID
+    string   _name                       = 2;        //机器人名称
+    int32             _online_time_mesc  = 3;                 //机器人上线时间
+    int32             _offline_time_mesc = 4;                //机器人下线时间
+}
+
+/*****  机器人上下线查询条件 *****/
+message TsRobotOnlineQueryCondition
+{
+    string                _robot_id = 1; // 机器人ID
+    uint32  _begin_time_mesc        = 2;          //开始时间
+    uint32  _end_time_mesc          = 3;          //结束时间
+    uint32  _query_pos              = 4;          //查询下标
+}
+
+
+/***** 机器人上下线记录查询结果 *****/
+message TsRobotOnlineCountQueryResult
+{
+    uint32  _begin_pos = 1;   //开始位置
+    uint32  _total_num = 2;   //总条数
+    uint32  _num       = 3;    //当前结果中的记录数
+    repeated TsRobotOnlineCount  _robot_online_counts = 4;
+}
+
+/***** 机器人传感器项 *****/
+message TsSensorItem
+{
+    bool _enable             = 1;    //是否支持
+    float _value             = 2;    //采样值
+    TeSensorStatus _analysis = 3;   //分析结果,取值见TeSensorStatus
+}
+
+
+/***** 机器人传感器状态 *****/
+message TsSensorInfo
+{
+    string   _robot_id       = 1; //机器人ID
+    TsSensorItem _O2          = 2;      //氧气浓度，取值[0.0, 100.0]
+    TsSensorItem _CH4         = 3;     //甲烷浓度，取值[0.0, 100.0]
+    TsSensorItem _H2S         = 4;     //硫化氢浓度，取值[0.0, 100.0]
+    TsSensorItem _NH3         = 5;     //氨气浓度，取值[0.0, 100.0]
+    TsSensorItem _temperature = 6;   //环境温度，单位：摄氏度，取值[0.0, 100.0]
+    TsSensorItem _humidity    = 7;    //湿度，取值[0.0, 100.0]
+}
+
+
+/***** 机器人车体状态 *****/
+message TsCarStatus
+{
+    string      _robot_id         = 1; // 机器人ID
+    uint32 _gallery_id            = 2;    //管廊ID
+    int32       _location_mm         = 3;    // 计米位置，单位：毫米
+    int32      _run_speed          = 4;    // 运行速度，单位：毫米每秒
+    string      _state            = 5;    // 小车当前的状态
+   // bool            _type       = 6;                // false:location  true:sensor
+ //   TsensorInfo    _sensor_info = 7;           //传感器信息
+ //   int64           _time       = 8;                //  秒
+}
+
+enum TeSensorStatus
+{
+    SENSOR_UNKNOWN      = 0;
+    SENSOR_LOW_ALARM    = 1;  //低值报警
+    SENSOR_LOW_WARNING  = 2;  //低值警告
+    SENSOR_NORMAL       = 3;  //正常
+    SENSOR_HIGH_WARNING = 4;  //高值警告
+    SENSOR_HIGH_ALARM   = 5;  //高值报警
+}
+
+/***** 设备传感器状态 *****/
+message TsMonitoredDvsInfo
+{
+    string   _source_id      = 1;     //机器人ID
+    TsSensorItem _level_sensor = 2;      //液体传感器，取值[0.0, 100.0]
+}
+
+
+/***** 机器人电池单元状态 *****/
+message TsBatteryCell
+{
+    bool _battery_id       = 1;  //电池编号
+    float   _voltage       = 2;  //电压，单位：mV
+    float   _electricity   = 3; //电流，单位：mA
+    float   _total_energy  = 4; //总电量，单位：mAH
+    float   _remain_energy = 5; //剩余电量，单位：mAH
+    float   _temperature   = 6; //电池温度，单位：摄氏度
+}
+
+//#define MAX_BATTERY_CELL 2  //目前USR最多两个电池单元
+/***** 机器人电池参数 *****/
+message TsBatteryInfo
+{
+    string   _robot_id                    = 1;    //机器人ID
+    bool _battery_num                     = 2;       //电池个数，取值[0, 2]
+    repeated TsBatteryCell _battery_cells = 4; //电池单元信息
+}
+
+/***** 热成像仪最高温点参数 *****/
+message TsRobotThermal
+{
+    string    _robot_id     = 1; //机器人ID
+    uint32  _channel_id     = 2;    //通道ID
+    uint32  _x              = 3;      //最高温点 X 坐标
+    uint32  _y              = 4;      //最高温点 Y 坐标
+    TsSensorItem  _thermal = 5;    //热成像采样
+}
+
+/***** 采样数据 *****/
+message TsSnapshotSample
+{
+    string                _image     = 1;          //采样图片名称
+    string                _analysis = 2;     //图片分析结果
+    TsSensorItem  _thermal          = 3;       //热成像采样
+    uint32                _seconds   = 4;                           //抓拍的时间
+}
+
+/***** 机械臂状态 *****/
+message TsRobotArmStatus
+{
+    string    _robot_id         = 1; //机器人ID
+    bool  _is_connected        = 2;   //是否连接
+    bool  _is_moving          = 3;    //是否移动
+    bool  _is_power_on        = 4;    //是否上电
+    bool  _is_error           = 5;    //是否出错
+    bool  _isBrake              = 6;    //抱闸
+    int32    _err_code          = 7;    //错误码
+    int32    _errAxis           = 8;    //出错的轴
+    TsRobotArmAngle  _arm_angle = 9;    //机械臂角度
+}
+
+message TsPtzStatus
+{
+    float   _horizontal_angle = 1;   //水平角度
+    float   _vertical_angle   = 2;     //垂直角度
+    float   _liftHeight       = 3;        //升降高度
+    uint32  _zoom             = 4;              //镜头变倍，0 无意义，大于0 表示镜头倍数
+}
+
+message TsRobotPtzStatus
+{
+    string    _robot_id                      = 1;             //机器人ID
+    TeMountDvsType          _dvs_type          = 2;                 //设备类型，见TeMountDvsType
+    repeated TsPtzStatus         _ptz_status = 3;    //云台状态
+}
+
+/***** 巡检状态 *****/
+enum TeTourStatus
+{
+    ENM_TOUR_STOP                 = 0;   //等待巡检
+    ENM_TOUR_DISPATCH             = 1;   //等待调度
+    ENM_TOUR_READY                = 2;   //准备执行
+    ENM_TOUR_RUNNING_MOVE         = 3;   //正在执行，移动到下一点
+    ENM_TOUR_RUNNING_DETECTON     = 4;   //正在执行，站点检测
+    ENM_TOUR_UPLOAD_REPORT        = 5;   //上传报告
+    ENM_TOUR_INTELLIGENT_ANALYSIS = 6;   //智能分析
+    ENM_TOUR_FINISH               = 7;   //任务结束
+    ENM_ROBOT_STATUS_PAUSE        = 8;   //巡检暂停
+}
+/***** 巡检报告状态 *****/
+enum TeTourReportStatus
+{
+    ENM_TOUR_REPORT_ALL    = 0;  //所有状态
+    ENM_TOUR_REPOTR_SUCESS = 1;  //巡检完成
+    ENM_TOUR_COUNTTING     = 2;  //正在巡查
+    ENM_TOUR_REPOTR_FAILED = 3;  //巡查异常
+}
+
+/***** 回放状态 *****/
+message TsRetrievalStatus
+{
+    string    _robot_id                       = 1;  //机器人ID
+    uint32              _channel_id           = 2;
+    int32               _status               = 3;
+    int64               _next_frame_timestamp = 4;
+}
+
+message TsChannelMediaStatus
+{
+    uint32 _channel_id = 1;
+    int32   _media_status = 2;       //0 表示录像正常，负值 表示录像错误码
+}
+
+message TsRobotMediaStatus
+{
+    string                    _robot_id    = 1;
+    uint32                  _camera_num      = 2;
+    repeated TsChannelMediaStatus    _status = 3;
+}
+
+enum TeLanguegeType
+{
+    ENM_LANGUEGE_CHINESE = 0;   //中文
+    ENM_LANGUEGE_ENGLISH = 1;   //英文
+}
+
+/***** 操作记录 *****/
+message TsOperationRecord
+{
+    uint32    _time                           = 1;                                       //操作时间
+    string        _iP                         = 2;                               //操作机器IP
+    string                 _name              = 3;                    //操作用户
+    int32                  _cmd_id            = 4;                                      //操作命令
+    string                 _cmd_id_explain    = 5;        //操作命令说明
+    int32                  _operation_result  = 6;                            //操作结果
+    string                 _operation_explain = 7;    //操作重要参数
+}
+
+/*****  操作记录查询条件 *****/
+message TsOperationRecordQueryCondition
+{
+    string                _iP = 1;          // IP
+    uint32  _begin_time_mesc  = 2;           //开始时间
+    uint32  _end_time_mesc    = 3;           //结束时间
+    uint32  _query_pos        = 4;           //查询下标
+}
+
+/***** 操作记录查询结果 *****/
+message TsOperationRecordQueryResult
+{
+    uint32     _begin_pos                           = 1;   //开始位置
+    uint32     _total_num                           = 2;   //总条数
+    uint32     _num                                 = 3;    //当前结果中的记录数
+    repeated TsOperationRecord    _operation_records = 4;
+}
+
+/***** 液位传感器数据记录 *****/
+message TsMonitoredDvsRecord
+{
+    string         _source_id     = 1;         //传感器数的源ID
+    int32                  _value = 2;                          //单位： mm
+    int64            _time_sec        = 3;                           //操作时间 秒
+}
+
+/*****  小车状态及传感器记录查询条件 *****/
+message TsCarStatusQueryCondition
+{
+    string        _source_id        = 1;     //传感器数的源ID
+    uint32        _location_begin     = 2;                //起始位置
+    uint32        _location_end     = 3;                //结束位置
+    int64          _begin_time_mesc = 4;               //开始时间
+    int64          _end_time_mesc   = 5;               //结束时间
+    int32                _type       = 6;                       //查询数据类型 0：小车状态   1 传感器状态 
+    uint32  _query_pos              = 7;               //查询下标
+}
+
+/***** 小车状态及传感器记录查询结果 *****/
+message TsCarStatusRecordQueryResult
+{
+    uint32     _begin_pos                    = 1;   //开始位置
+    uint32     _total_num                    = 2;   //总条数
+    uint32     _num                          = 3;    //当前结果中的记录数
+    repeated TsCarStatus            _records = 4;
+}
+
+/*****  路基设备数据记录查询条件 *****/
+message TsMonitoredDvsRecrdQueryCondition
+{
+    string         _source_id       = 1;     //传感器数的源ID
+    int64          _begin_time_mesc = 2;               //开始时间
+    int64          _end_time_mesc   = 3;               //结束时间
+    uint32  _query_pos              = 4;               //查询下标
+}
+
+/*****路基设备数据记录查询结果 *****/
+message TsMonitoredDvsRecordQueryResult
+{
+    uint32     _begin_pos                     = 1;   //开始位置
+    uint32     _total_num                     = 2;   //总条数
+    uint32     _num                           = 3;    //当前结果中的记录数
+    repeated TsMonitoredDvsRecord    _records = 4;
+}
+
+/***** 爬行器叠加字符类型 *****/
+enum SrodFilterType
+{
+    Srod_Filter_UNKNOWN = 0;   //未定义
+    Srod_Filter_HEADER  = 1;   //片头
+    Srod_Filter_BODY    = 2;   //正文
+    Srod_Filter_TAIL    = 3;   //片尾
+}
+
+/***** 爬行器叠加字体 *****/
+message SrodFilterFont
+{
+    string   _font_file  = 1;
+    string   _font_color = 2;
+    int32     _font_size = 3;
+}
+
+//#define SROD_MAX_FILTER_TEXT_LEN 300
+/***** 爬行器叠加文本 *****/
+message SrodFilterText
+{
+    int32     _type = 1; //0 time 1 text 2 image
+    int32     _x    = 2;
+    int32     _y    = 3;
+    string    _text = 4;
+}
+

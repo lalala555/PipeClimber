@@ -1,0 +1,579 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>PlayerDialog</class>
+ <widget class="QDialog" name="PlayerDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1630</width>
+    <height>940</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string notr="true"/>
+  </property>
+  <property name="styleSheet">
+   <string notr="true"/>
+  </property>
+  <widget class="QLabel" name="BottomLabel">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>886</y>
+     <width>1630</width>
+     <height>55</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="TitleLabel">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1630</width>
+     <height>64</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QWidget" name="BodyWidget" native="true">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1630</width>
+     <height>940</height>
+    </rect>
+   </property>
+   <widget class="QWidget" name="RightWidget" native="true">
+    <property name="geometry">
+     <rect>
+      <x>1263</x>
+      <y>84</y>
+      <width>340</width>
+      <height>790</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">
+QListView::item:hover{
+        background: #1C9BD9;
+}
+
+QScrollBar:vertical
+{
+    width:6px;
+    background:rgba(0,0,0,0%);
+    margin:0px,0px,0px,0px;
+}
+QScrollBar::handle:vertical
+{
+    width:6px;
+    background:rgba(0,0,0,25%);
+    border-radius:3px;
+    min-height:15;
+}
+QScrollBar::handle:vertical:hover
+{
+        width:6px;
+    background:rgba(0,0,0,50%);
+        border-radius:3px;
+    min-height:15;
+}
+QScrollBar::add-line:vertical
+{
+        background-color: rgba(255, 255, 255, 0);
+    height:6px;width:6px;
+    subcontrol-position:bottom;
+}
+QScrollBar::sub-line:vertical
+{
+        background-color: rgba(255, 255, 255, 0);
+    height:6px;width:6px;
+    subcontrol-position:top;
+}
+/*当滚动条滚动的时候，上面的部分和下面的部分*/
+QScrollBar::add-page:vertical,
+QScrollBar::sub-page:vertical
+{
+    background:rgba(0,0,0,10%);
+    border-radius:3px;
+}
+
+QScrollBar:horizontal
+{
+    height:6px;
+    background:rgba(0,0,0,0%);
+    margin:0px,0px,0px,0px;
+}
+QScrollBar::handle:horizontal
+{
+    height:6px;
+    background:rgba(0,0,0,25%);
+    border-radius:3px;
+    min-width:20px;
+}
+QScrollBar::handle:horizontal:hover
+{
+        height:6px;
+    background:rgba(0,0,0,50%);
+        border-radius:3px;
+    min-width:20px;
+}
+QScrollBar::add-line:horizontal
+{
+        background-color: rgba(255, 255, 255, 0);
+    height:6px;width:6px;
+    subcontrol-position:right;
+}
+QScrollBar::sub-line:horizontal
+{
+        background-color: rgba(255, 255, 255, 0);
+    height:6px;width:6px;
+    subcontrol-position:left;
+}
+QScrollBar::add-page:horizontal,
+QScrollBar::sub-page:horizontal
+{
+    background:rgba(0,0,0,10%);
+    border-radius:3px;
+}
+
+#PackupIcon{
+border-image: url(:/ImageResources/media/shipin-footicon5-2.png);
+}
+
+</string>
+    </property>
+    <widget class="QLabel" name="VideoListLab">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>10</y>
+       <width>151</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>视频列表</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="PackupIcon">
+     <property name="geometry">
+      <rect>
+       <x>290</x>
+       <y>11</y>
+       <width>30</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string notr="true"/>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="PackupBtn">
+     <property name="geometry">
+      <rect>
+       <x>200</x>
+       <y>10</y>
+       <width>115</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>收起</string>
+     </property>
+     <property name="flat">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QListWidget" name="VideoListWidget">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>60</y>
+       <width>340</width>
+       <height>700</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+    </widget>
+    <widget class="Line" name="line">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>45</y>
+       <width>300</width>
+       <height>4</height>
+      </rect>
+     </property>
+     <property name="orientation">
+      <enum>Qt::Horizontal</enum>
+     </property>
+    </widget>
+    <zorder>VideoListLab</zorder>
+    <zorder>PackupIcon</zorder>
+    <zorder>PackupBtn</zorder>
+    <zorder>line</zorder>
+    <zorder>VideoListWidget</zorder>
+   </widget>
+   <widget class="QPushButton" name="ListBtn">
+    <property name="geometry">
+     <rect>
+      <x>1604</x>
+      <y>400</y>
+      <width>24</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string notr="true"/>
+    </property>
+    <property name="checkable">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="VideoLab">
+    <property name="geometry">
+     <rect>
+      <x>40</x>
+      <y>84</y>
+      <width>1200</width>
+      <height>675</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string notr="true"/>
+    </property>
+   </widget>
+   <widget class="QWidget" name="widget" native="true">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>764</y>
+      <width>1630</width>
+      <height>176</height>
+     </rect>
+    </property>
+    <widget class="QWidget" name="VideoCtrlWidget" native="true">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>65</y>
+       <width>1200</width>
+       <height>44</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">#SoundBtn{
+        border-image: url(:/ImageResources/media/shipin-footicon1-1.png);
+}
+#SoundBtn::pressed{
+        border-image: url(:/ImageResources/media/shipin-footicon1-2.png);
+}
+
+#SpeedBtn{
+        border-image: url(:/ImageResources/media/shipin-footicon2-1.png);
+}
+#SpeedBtn::pressed{
+        border-image: url(:/ImageResources/media/shipin-footicon2-2.png);
+}
+
+
+#FullBtn{
+        border-image: url(:/ImageResources/media/shipin-footicon4-1.png);
+}
+#FullBtn::pressed{
+        border-image: url(:/ImageResources/media/shipin-footicon4-2.png);
+}
+#CropBtn{
+	border-image: url(:/ImageResources/media/shipin-footicon3-1.png);
+}
+#CropBtn::pressed{
+	border-image: url(:/ImageResources/media/shipin-footicon3-2.png);
+}</string>
+     </property>
+     <widget class="QPushButton" name="PlayBtn">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>7</y>
+        <width>30</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string notr="true"/>
+      </property>
+      <property name="icon">
+       <iconset>
+        <normaloff>:/ImageResources/media/shipin-footicon5-1.png</normaloff>
+        <normalon>:/ImageResources/media/shipin-footicon6-2.png</normalon>:/ImageResources/media/shipin-footicon5-1.png</iconset>
+      </property>
+      <property name="iconSize">
+       <size>
+        <width>32</width>
+        <height>32</height>
+       </size>
+      </property>
+      <property name="checkable">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="MySlider" name="VideoSlider">
+      <property name="geometry">
+       <rect>
+        <x>50</x>
+        <y>10</y>
+        <width>871</width>
+        <height>26</height>
+       </rect>
+      </property>
+      <property name="maximum">
+       <number>1000</number>
+      </property>
+      <property name="singleStep">
+       <number>2</number>
+      </property>
+      <property name="pageStep">
+       <number>100</number>
+      </property>
+      <property name="tracking">
+       <bool>false</bool>
+      </property>
+      <property name="orientation">
+       <enum>Qt::Horizontal</enum>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="SpeedBtn">
+      <property name="geometry">
+       <rect>
+        <x>1010</x>
+        <y>7</y>
+        <width>44</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string notr="true"/>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="CropBtn">
+      <property name="geometry">
+       <rect>
+        <x>1070</x>
+        <y>7</y>
+        <width>44</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string notr="true"/>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="FullBtn">
+      <property name="geometry">
+       <rect>
+        <x>1130</x>
+        <y>7</y>
+        <width>44</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string notr="true"/>
+      </property>
+      <property name="checkable">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="StopBtn">
+      <property name="geometry">
+       <rect>
+        <x>930</x>
+        <y>7</y>
+        <width>41</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>stop</string>
+      </property>
+     </widget>
+    </widget>
+   </widget>
+   <zorder>ListBtn</zorder>
+   <zorder>widget</zorder>
+   <zorder>RightWidget</zorder>
+   <zorder>VideoLab</zorder>
+  </widget>
+  <widget class="QPushButton" name="CloseBtn">
+   <property name="geometry">
+    <rect>
+     <x>1568</x>
+     <y>17</y>
+     <width>30</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string notr="true"/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="DialogNameLab">
+   <property name="geometry">
+    <rect>
+     <x>33</x>
+     <y>22</y>
+     <width>180</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>视频回放</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="CurrVideoLab">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>900</y>
+     <width>141</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string>当前视频:</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="CurrVideoValue">
+   <property name="geometry">
+    <rect>
+     <x>180</x>
+     <y>900</y>
+     <width>421</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string notr="true"/>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="CurrTime">
+   <property name="enabled">
+    <bool>false</bool>
+   </property>
+   <property name="geometry">
+    <rect>
+     <x>630</x>
+     <y>896</y>
+     <width>200</width>
+     <height>38</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font-size:28px;</string>
+   </property>
+   <property name="inputMask">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string notr="true"/>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+   <property name="readOnly">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="ReportBtn">
+   <property name="geometry">
+    <rect>
+     <x>1464</x>
+     <y>900</y>
+     <width>111</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>生成报告</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="SlopeBtn">
+   <property name="geometry">
+    <rect>
+     <x>1310</x>
+     <y>900</y>
+     <width>110</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>坡度表</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="TestBtn">
+   <property name="geometry">
+    <rect>
+     <x>420</x>
+     <y>900</y>
+     <width>75</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>PushButton</string>
+   </property>
+  </widget>
+  <zorder>BodyWidget</zorder>
+  <zorder>TitleLabel</zorder>
+  <zorder>DialogNameLab</zorder>
+  <zorder>CloseBtn</zorder>
+  <zorder>BottomLabel</zorder>
+  <zorder>CurrTime</zorder>
+  <zorder>CurrVideoLab</zorder>
+  <zorder>CurrVideoValue</zorder>
+  <zorder>ReportBtn</zorder>
+  <zorder>SlopeBtn</zorder>
+  <zorder>TestBtn</zorder>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>MySlider</class>
+   <extends>QSlider</extends>
+   <header location="global">myslider.h</header>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>

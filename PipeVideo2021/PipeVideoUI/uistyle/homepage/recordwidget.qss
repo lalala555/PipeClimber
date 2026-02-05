@@ -1,0 +1,18 @@
+#timer{
+border:none;
+width: 100px;
+height: 14px;
+font-size:8px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #1C9BD9;
+line-height: 30px;
+}
+#label{
+border-image: url(:/ImageResources/homepage/record_ico.png); 
+}
+QWidget{
+border-image: url(:/ImageResources/homepage/record_border.png); 
+}
+
+

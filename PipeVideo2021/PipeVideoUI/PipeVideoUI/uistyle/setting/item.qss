@@ -1,0 +1,18 @@
+﻿
+QPushButton{
+        background-color: rgba(255, 255, 255, 0);
+        border-image: url(:/ImageResources/setting/set-lefticon-add1.png);
+}
+QPushButton::pressed{
+        border-image: url(:/ImageResources/setting/set-lefticon-add2.png);
+}
+
+QLabel{
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #333333;
+line-height: 72px;
+        padding-left: 50px;
+	border-image: url(:/ImageResources/setting/set-leftinpu-listbgt1.png);
+}

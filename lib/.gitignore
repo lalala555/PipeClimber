@@ -1,0 +1,47 @@
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Compiled Dynamic libraries
+#*.so
+*.dylib
+#*.dll
+
+# Compiled Static libraries
+*.lai
+*.la
+#*.a
+#*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# user
+*[Dd]ebug*/
+*[Rr]elease*/
+*_bak/
+*VisualGDBCache/
+*CodeDB/
+*.sdf
+*.suo
+*.opensdf
+*.old
+*.ipch
+*.aps
+*.cppcheck
+*.VC.db
+*.VC.VC.opendb
+*.vcxproj.usr
+*.log
+uns_sdk_dll/package_spider_sdk/spider_sdk*
+uns_sdk_dll/package_usr_sdk/usr_sdk*
+usr_report/win32_bin*
+ffmpeg/lib/*.a
+usr_web_plugin/intstall_plugin_cab/*
+
+# not ignore
+!third_lib/protobuf/bin_win32/protoc.exe

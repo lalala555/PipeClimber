@@ -1,0 +1,23 @@
+一、X86编译
+./config --prefix=$(pwd)/bin_hl no-shared -fPIC
+make
+make install
+
+
+二、交叉编译
+
+setarch i386 ./config no-shared --prefix=/install/openssl/openssl-1.0.2_arm4.7/bin_hl no-asm
+
+vi Makefile
+修改一下几项
+
+CC= /opt/gcc-linaro-arm-linux-gnueabihf-4.7-2013.03-20130313_linux/bin/arm-linux-gnueabihf-gcc
+AR= /opt/gcc-linaro-arm-linux-gnueabihf-4.7-2013.03-20130313_linux/bin/arm-linux-gnueabihf-ar $(ARFLAGS) r
+RANLIB= /opt/gcc-linaro-arm-linux-gnueabihf-4.7-2013.03-20130313_linux/bin/arm-linux-gnueabihf-ranlib
+NM= /opt/gcc-linaro-arm-linux-gnueabihf-4.7-2013.03-20130313_linux/bin/arm-linux-gnueabihf-nm
+MAKEDEPPROG= /opt/gcc-linaro-arm-linux-gnueabihf-4.7-2013.03-20130313_linux/bin/arm-linux-gnueabihf-gcc
+
+
+
+make
+make install

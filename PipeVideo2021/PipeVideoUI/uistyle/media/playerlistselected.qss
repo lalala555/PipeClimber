@@ -1,0 +1,27 @@
+QWidget{
+background: #3068A5;
+border-radius: 6px;
+}
+
+QLabel{
+font-size: 12px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FEFEFE;
+opacity: 0.5;
+}
+
+#ImageLab{
+background: #000000;
+border: 2px solid #FFFFFF;
+border-radius: 10px;
+}
+
+#NameLab{
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FEFEFE;
+line-height: 46px;
+opacity: 0.8;
+}

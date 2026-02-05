@@ -1,0 +1,30 @@
+{
+ "users": [
+  {
+   "id": "admin",
+   "username": "admin",
+   "password": "123456",
+   "user_type": "ADMIN",
+   "real_name": "admin",
+   "nick_name": "admin",
+   "mobile_number": "",
+   "email": "",
+   "district": "",
+   "organization_name": "",
+   "construction_team": ""
+  },
+  {
+   "id": "BFEBFBFF000906EA",
+   "username": "ANONYMOUS_USER",
+   "password": "BFEBFBFF000906EA",
+   "user_type": "ANONYMOUS_USER",
+   "real_name": "BFEBFBFF000906EA",
+   "nick_name": "BFEBFBFF000906EA",
+   "mobile_number": "",
+   "email": "",
+   "district": "",
+   "organization_name": "",
+   "construction_team": ""
+  }
+ ]
+}

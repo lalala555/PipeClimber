@@ -1,0 +1,437 @@
+{
+ "osds": [
+  {
+   "id": "1",
+   "username": "ANONYMOUS_USER",
+   "updated_ts": "1755248763243",
+   "head_font": {
+    "file": "微软雅黑",
+    "color": "FFFFFF",
+    "size": 24
+   },
+   "body_font": {
+    "file": "微软雅黑",
+    "color": "FFFFFF",
+    "size": 24
+   },
+   "tail_font": {
+    "file": "微软雅黑",
+    "color": "FFFFFF",
+    "size": 24
+   },
+   "osds": {
+    "longitude": {
+     "type": "OSD_FIELD_TEXT",
+     "enable": 0,
+     "head_pos": {
+      "x": 50,
+      "y": 500
+     },
+     "body_pos": {
+      "x": 800,
+      "y": 245
+     },
+     "tail_pos": {
+      "x": 50,
+      "y": 500
+     },
+     "text": "经度:"
+    },
+    "slope": {
+     "type": "OSD_FIELD_TEXT",
+     "enable": 2,
+     "head_pos": {
+      "x": 0,
+      "y": 0
+     },
+     "body_pos": {
+      "x": 800,
+      "y": 485
+     },
+     "tail_pos": {
+      "x": 0,
+      "y": 0
+     },
+     "text": "坡度:0"
+    },
+    "task_number": {
+     "type": "OSD_FIELD_TEXT",
+     "enable": 7,
+     "head_pos": {
+      "x": 120,
+      "y": 180
+     },
+     "body_pos": {
+      "x": 75,
+      "y": 55
+     },
+     "tail_pos": {
+      "x": 120,
+      "y": 180
+     },
+     "text": "任务编号:PC20"
+    },
+    "manhole_start_depth": {
+     "type": "OSD_FIELD_TEXT",
+     "enable": 7,
+     "head_pos": {
+      "x": 640,
+      "y": 210
+     },
+     "body_pos": {
+      "x": 410,
+      "y": 410
+     },
+     "tail_pos": {
+      "x": 640,
+      "y": 210
+     },
+     "text": "沙井深度:0"
+    },
+    "zoom": {
+     "type": "OSD_FIELD_TEXT",
+     "enable": 2,
+     "head_pos": {
+      "x": 0,
+      "y": 0
+     },
+     "body_pos": {
+      "x": 800,
+      "y": 460
+     },
+     "tail_pos": {
+      "x": 0,
+      "y": 0
+     },
+     "text": "倍数:0"
+    },
+    "speed": {
+     "type": "OSD_FIELD_TEXT",
+     "enable": 2,
+     "head_pos": {
+      "x": 0,
+      "y": 0
+     },
+     "body_pos": {
+      "x": 800,
+      "y": 435
+     },
+     "tail_pos": {
+      "x": 0,
+      "y": 0
+     },
+     "text": "速度:0"
+    },
+    "end_manhole_code": {
+     "type": "OSD_FIELD_TEXT",
+     "enable": 7,
+     "head_pos": {
+      "x": 640,
+      "y": 180
+     },
+     "body_pos": {
+      "x": 410,
+      "y": 55
+     },
+     "tail_pos": {
+      "x": 640,
+      "y": 180
+     },
+     "text": "结束井号:Y060"
+    },
+    "pipe_length": {
+     "type": "OSD_FIELD_TEXT",
+     "enable": 7,
+     "head_pos": {
+      "x": 640,
+      "y": 270
+     },
+     "body_pos": {
+      "x": 410,
+      "y": 460
+     },
+     "tail_pos": {
+      "x": 640,
+      "y": 270
+     },
+     "text": "管道长度:0"
+    },
+    "latitude": {
+     "type": "OSD_FIELD_TEXT",
+     "enable": 0,
+     "head_pos": {
+      "x": 50,
+      "y": 530
+     },
+     "body_pos": {
+      "x": 800,
+      "y": 270
+     },
+     "tail_pos": {
+      "x": 50,
+      "y": 530
+     },
+     "text": "纬度:"
+    },
+    "inspect_org": {
+     "type": "OSD_FIELD_TEXT",
+     "enable": 7,
+     "head_pos": {
+      "x": 120,
+      "y": 270
+     },
+     "body_pos": {
+      "x": 75,
+      "y": 435
+     },
+     "tail_pos": {
+      "x": 120,
+      "y": 270
+     },
+     "text": "检测单位:深圳市施罗德工业集团"
+    },
+    "distance": {
+     "type": "OSD_FIELD_TEXT",
+     "enable": 2,
+     "head_pos": {
+      "x": 0,
+      "y": 0
+     },
+     "body_pos": {
+      "x": 800,
+      "y": 410
+     },
+     "tail_pos": {
+      "x": 0,
+      "y": 0
+     },
+     "text": "计米距离:0"
+    },
+    "remark": {
+     "type": "OSD_FIELD_TEXT",
+     "enable": 7,
+     "head_pos": {
+      "x": 320,
+      "y": 360
+     },
+     "body_pos": {
+      "x": 75,
+      "y": 485
+     },
+     "tail_pos": {
+      "x": 320,
+      "y": 360
+     },
+     "text": "备注:"
+    },
+    "title": {
+     "type": "OSD_FIELD_TEXT",
+     "enable": 5,
+     "head_pos": {
+      "x": 410,
+      "y": 50
+     },
+     "body_pos": {
+      "x": 0,
+      "y": 0
+     },
+     "tail_pos": {
+      "x": 410,
+      "y": 50
+     },
+     "text": ""
+    },
+    "inspect_direction": {
+     "type": "OSD_FIELD_TEXT",
+     "enable": 7,
+     "head_pos": {
+      "x": 120,
+      "y": 330
+     },
+     "body_pos": {
+      "x": 410,
+      "y": 80
+     },
+     "tail_pos": {
+      "x": 120,
+      "y": 330
+     },
+     "text": "检测方向:顺流"
+    },
+    "altitude": {
+     "type": "OSD_FIELD_TEXT",
+     "enable": 0,
+     "head_pos": {
+      "x": 50,
+      "y": 560
+     },
+     "body_pos": {
+      "x": 800,
+      "y": 295
+     },
+     "tail_pos": {
+      "x": 50,
+      "y": 560
+     },
+     "text": "海拔:"
+    },
+    "pipe_matrial": {
+     "type": "OSD_FIELD_TEXT",
+     "enable": 7,
+     "head_pos": {
+      "x": 640,
+      "y": 330
+     },
+     "body_pos": {
+      "x": 800,
+      "y": 80
+     },
+     "tail_pos": {
+      "x": 640,
+      "y": 330
+     },
+     "text": "管道材料:混凝土管"
+    },
+    "inspect_location": {
+     "type": "OSD_FIELD_TEXT",
+     "enable": 7,
+     "head_pos": {
+      "x": 120,
+      "y": 300
+     },
+     "body_pos": {
+      "x": 75,
+      "y": 460
+     },
+     "tail_pos": {
+      "x": 120,
+      "y": 300
+     },
+     "text": "检测地点:深圳市龙华区"
+    },
+    "task_name": {
+     "type": "OSD_FIELD_TEXT",
+     "enable": 7,
+     "head_pos": {
+      "x": 120,
+      "y": 150
+     },
+     "body_pos": {
+      "x": 75,
+      "y": 30
+     },
+     "tail_pos": {
+      "x": 120,
+      "y": 150
+     },
+     "text": "任务名称:排水管道普查"
+    },
+    "start_manhole_code": {
+     "type": "OSD_FIELD_TEXT",
+     "enable": 7,
+     "head_pos": {
+      "x": 640,
+      "y": 150
+     },
+     "body_pos": {
+      "x": 410,
+      "y": 30
+     },
+     "tail_pos": {
+      "x": 640,
+      "y": 150
+     },
+     "text": "起始井号:Y010"
+    },
+    "pipe_type": {
+     "type": "OSD_FIELD_TEXT",
+     "enable": 7,
+     "head_pos": {
+      "x": 640,
+      "y": 300
+     },
+     "body_pos": {
+      "x": 800,
+      "y": 55
+     },
+     "tail_pos": {
+      "x": 640,
+      "y": 300
+     },
+     "text": "管道类型:雨水"
+    },
+    "inspect_date": {
+     "type": "OSD_FIELD_TEXT",
+     "enable": 7,
+     "head_pos": {
+      "x": 120,
+      "y": 210
+     },
+     "body_pos": {
+      "x": 75,
+      "y": 80
+     },
+     "tail_pos": {
+      "x": 120,
+      "y": 210
+     },
+     "text": "检测日期:0"
+    },
+    "pipe_diameter": {
+     "type": "OSD_FIELD_TEXT",
+     "enable": 7,
+     "head_pos": {
+      "x": 640,
+      "y": 240
+     },
+     "body_pos": {
+      "x": 410,
+      "y": 435
+     },
+     "tail_pos": {
+      "x": 640,
+      "y": 240
+     },
+     "text": "管径:0"
+    },
+    "time": {
+     "type": "OSD_FIELD_TIME",
+     "enable": 7,
+     "head_pos": {
+      "x": 410,
+      "y": 100
+     },
+     "body_pos": {
+      "x": 800,
+      "y": 30
+     },
+     "tail_pos": {
+      "x": 410,
+      "y": 100
+     },
+     "text": "时间:0"
+    },
+    "inspector": {
+     "type": "OSD_FIELD_TEXT",
+     "enable": 7,
+     "head_pos": {
+      "x": 120,
+      "y": 240
+     },
+     "body_pos": {
+      "x": 75,
+      "y": 410
+     },
+     "tail_pos": {
+      "x": 120,
+      "y": 240
+     },
+     "text": "检测员:大为"
+    }
+   },
+   "head_effective": 5,
+   "body_effective": 0,
+   "tail_effective": 5
+  }
+ ]
+}

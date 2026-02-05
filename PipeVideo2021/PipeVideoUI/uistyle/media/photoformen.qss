@@ -1,0 +1,96 @@
+#PhotoFormEn{
+	background-color: rgba(255, 255, 255, 0);
+}
+
+#DefectWidgetEn{
+background: #14294A;
+border-radius: 6px;
+}
+
+#line_3,
+#line_4,
+#line_5,
+#line_6,
+#line_7,
+#line_8,
+#line_9{
+background: #999999;
+opacity: 0.46;
+}
+
+QLabel{
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FFFFFF;
+background-color: #14294A;
+border: none;
+}
+
+#CodeValEn,
+#DistanceValEn,
+#FirstValEn,
+#JointValEn,
+#LocationValEn1,
+#LocationValEn2,
+#PercentValEn,
+#SecondValEn{
+font-size: 12px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #737B8A;
+background: #14294A;
+line-height: 72px;
+}
+
+#RefValueEn,
+#RemarksValEn{
+border: none;
+font-size: 12px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #737B8A;
+line-height: 72px;
+background:transparent;
+}
+
+#ModifierCBoxEn,
+#ContinuousCBoxEn,
+#ValueCBoxEn{       
+        background: #000B1F;
+        border: 1px solid #3373C4;
+        border-radius: 6px;
+font-size: 12px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FFFFFF;
+line-height: 46px;
+padding-left: 10px;
+}
+
+#ModifierCBoxEn::down-arrow,
+#ContinuousCBoxEn::down-arrow,
+#ValueCBoxEn::down-arrow{
+        border-image: url(:/ImageResources/setting/Thedrop-down.png);
+        width: 16px;
+        height: 20px;
+    margin-bottom: 7px;
+		padding-left:7px;
+		margin-right:0px;
+	   padding-right:0px;
+}
+#ModifierCBoxEn::drop-down,
+#ContinuousCBoxEn::drop-down,
+#ValueCBoxEn::drop-down{
+       border:none;
+	   margin-right:0px;
+	   padding-right:0px;
+}
+#ToLabEn{
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FFFFFF;
+background-color: transparent;
+border: none;
+}

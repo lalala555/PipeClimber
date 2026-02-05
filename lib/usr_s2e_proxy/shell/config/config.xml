@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<S2EProxyConfig>
+    <Access>
+        <UnsAddr ip="42.159.93.179" port="5656"/>
+        <LoginInfo user="root" pwd="123456" dvsID="s2e0000" timeoutMsc="3000"/>
+        <ConnectIntervalMsc>3000</ConnectIntervalMsc>
+    </Access>
+</S2EProxyConfig>

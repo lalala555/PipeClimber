@@ -1,0 +1,717 @@
+﻿#centralwidget{
+border-image: url(:/ImageResources/homepage/home-bg2.png);
+}
+
+#TitleLabel{
+border-image: url(:/ImageResources/homepage/home-top-bg.png);
+}
+
+#TitleLogLabel{
+border-image: url(:/ImageResources/homepage/top-logo.png);
+}
+
+#WarningText1,
+#WarningText2,
+#WarningText3{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #F59600;
+line-height: 8px;
+opacity: 0.7;
+}
+
+#LiftUpBtn{
+qproperty-icon:url(:/ImageResources/homepage/footright-icon3-1.png);
+}
+
+#LiftDownBtn{
+qproperty-icon:url(:/ImageResources/homepage/footright-icon4-1.png);
+}
+
+#TakeupBtn{
+qproperty-icon:url(:/ImageResources/homepage/home-takeup1.png)off,url(:/ImageResources/homepage/home-takeup2.png)on;
+}
+
+#TakeupAutoBtn{
+qproperty-icon:url(:/ImageResources/homepage/home-takeupauto1.png)off,url(:/ImageResources/homepage/home-takeupauto2.png)on;
+}
+
+
+#WarningIcon{
+border-image: url(:/ImageResources/homepage/home-topicon-warning.png);
+}
+
+#BatteryIcon{
+border-image: url(:/ImageResources/homepage/home-topicon-battery.png);
+}
+
+#BatteryText,
+#CarPower,
+#CarPowerValue,
+#HostLabel,
+#HostPowerValue{
+font-size: 12px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #FFFFFF;
+line-height: 8px;
+opacity: 0.6;
+}
+
+#CarPowerIcon,
+#HostPowerIcon{
+border-image: url(:/ImageResources/homepage/home-topicon-bat5.png);
+}
+
+QPushButton{
+font-size: 18px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #FFFFFF;
+opacity: 0.6;
+}
+QPushButton::pressed{
+color: #1DB9E5;
+}
+QPushButton::checked{
+color: #1DB9E5;
+}
+
+#MediaBtn{
+	border-image: url(:/ImageResources/homepage/home-media1.png);
+}
+#MediaBtn::pressed{
+	border-image: url(:/ImageResources/homepage/home-media2.png);
+}
+
+#SettingBtn{
+	border-image: url(:/ImageResources/homepage/home-setting1.png);
+}
+#SettingBtn::pressed{
+	border-image: url(:/ImageResources/homepage/home-setting2.png);
+}
+
+#VideoSetBtn{
+	border-image: url(:/ImageResources/homepage/home-videoset1.png);
+}
+#VideoSetBtn::pressed{
+	border-image: url(:/ImageResources/homepage/home-videoset2.png);
+}
+
+#RecordBtn{
+	border-image: url(:/ImageResources/homepage/home-record1.png);
+}
+
+#SnapshotBtn{
+	border-image: url(:/ImageResources/homepage/home-snapshot1.png);
+}
+#SnapshotBtn::pressed{
+	border-image: url(:/ImageResources/homepage/home-snapshot2.png);
+}
+
+#CameraSwitchBtn{
+	border-image: url(:/ImageResources/homepage/home-switch1.png);
+}
+#CameraSwitchBtn::checked{
+	border-image: url(:/ImageResources/homepage/home-switch2.png);
+}
+
+QToolButton{
+border-style: flat;
+background: transparent;
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #FFFFFF;
+line-height: 18px;
+}
+
+#TakeupWidget{
+	border-image: url(:/ImageResources/homepage/home-takeup-bg.png);
+}
+
+#TakeupAutoWidget{
+	border-image: url(:/ImageResources/homepage/home-takeupauto-bg.png);
+}
+
+#TakeupSlider,
+#TakeupAutoSlider{
+	border-image: url(:/ImageResources/homepage/home-takeup-gear1.png);
+}
+
+#TakeupSlider::groove:Horizontal,
+#TakeupAutoSlider::groove:Horizontal{
+	background-color: rgba(0, 0, 0, 0);
+}
+
+#TakeupSlider::sub-page:Horizontal,
+#TakeupAutoSlider::sub-page:Horizontal{
+	border-image: url(:/ImageResources/homepage/home-takeup-gear2.png);
+}
+
+#TakeupSlider::handle:Horizontal,
+#TakeupAutoSlider::handle:Horizontal{
+	background-color: rgba(0, 0, 0, 0);
+	width: 10px;
+}
+
+#PullBtn,
+#ReleaseBtn,
+#CloseDistanceBtn,
+#DistanceClearBtn,
+#MeterSetBtn,
+#DistanceSetBtn,
+#SpeedSetBtn{
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #FFFFFF;
+line-height: 37px;
+}
+
+
+#PullBtn,
+#ReleaseBtn,
+#CloseDistanceBtn,
+#DistanceClearBtn,
+#MeterSetBtn,
+#DistanceSetBtn,
+#SpeedSetBtn{
+	border-image: url(:/ImageResources/homepage/home-takeup-1.png);
+}
+#PullBtn::pressed,
+#ReleaseBtn::pressed,
+#CloseDistanceBtn::pressed,
+#DistanceClearBtn::pressed,
+#MeterSetBtn::pressed,
+#DistanceSetBtn::pressed,
+#SpeedSetBtn::pressed{
+	border-image: url(:/ImageResources/homepage/home-takeup-2.png);
+}
+
+#PowerBtn{
+	border-image: url(:/ImageResources/homepage/home-foot-duan1.png);
+}
+#PowerBtn:checked{
+	border-image: url(:/ImageResources/homepage/home-foot-duan2.png);
+}
+
+#CloseBtn{
+	border-image: url(:/ImageResources/homepage/home-foot-exit1.png);
+}
+#CloseBtn:pressed{
+	border-image: url(:/ImageResources/homepage/home-foot-exit2.png);
+}
+
+#MainLightText,
+#AssistLightText,
+#BackLightText,
+#CarGearText,
+#PtzGearText{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #FFFFFF;
+line-height: 18px;
+}
+
+#MainLightGearLabel,
+#BackLightGearLabel,
+#AssistLightGearLabel,
+#CarGearLabel,
+#PtzGearLabel{
+font-size: 28px;
+font-family: Bahnschrift;
+font-weight: bold;
+color: #FFFFFF;
+line-height: 97px;
+}
+
+#MainLightSubBtn{
+	border-image: url(:/ImageResources/homepage/home-footdang1-2.png);
+}
+#MainLightSubBtn:pressed{
+	border-image: url(:/ImageResources/homepage/home-footdang1-1.png);
+}
+
+#MainLightAddBtn{
+	border-image: url(:/ImageResources/homepage/home-footdang2-2.png);
+}
+#MainLightAddBtn:pressed{
+	border-image: url(:/ImageResources/homepage/home-footdang2-1.png);
+}
+
+#BackLightSubBtn{
+	border-image: url(:/ImageResources/homepage/home-footdang1-2.png);
+}
+#BackLightSubBtn:pressed{
+	border-image: url(:/ImageResources/homepage/home-footdang1-1.png);
+}
+
+#BackLightAddBtn{
+	border-image: url(:/ImageResources/homepage/home-footdang2-2.png);
+}
+#BackLightAddBtn:pressed{
+	border-image: url(:/ImageResources/homepage/home-footdang2-1.png);
+}
+
+#AssistLightSubBtn{
+	border-image: url(:/ImageResources/homepage/home-footdang1-2.png);
+}
+#AssistLightSubBtn:pressed{
+	border-image: url(:/ImageResources/homepage/home-footdang1-1.png);
+}
+
+#AssistLightAddBtn{
+	border-image: url(:/ImageResources/homepage/home-footdang2-2.png);
+}
+#AssistLightAddBtn:pressed{
+	border-image: url(:/ImageResources/homepage/home-footdang2-1.png);
+}
+
+#CarGearSubBtn{
+	border-image: url(:/ImageResources/homepage/home-footdang1-2.png);
+}
+#CarGearSubBtn:pressed{
+	border-image: url(:/ImageResources/homepage/home-footdang1-1.png);
+}
+
+#CarGearAddBtn{
+	border-image: url(:/ImageResources/homepage/home-footdang2-2.png);
+}
+#CarGearAddBtn:pressed{
+	border-image: url(:/ImageResources/homepage/home-footdang2-1.png);
+}
+
+#PtzGearSubBtn{
+	border-image: url(:/ImageResources/homepage/home-footdang1-2.png);
+}
+#PtzGearSubBtn:pressed{
+	border-image: url(:/ImageResources/homepage/home-footdang1-1.png);
+}
+
+#PtzGearAddBtn{
+	border-image: url(:/ImageResources/homepage/home-footdang2-2.png);
+}
+#PtzGearAddBtn:pressed{
+	border-image: url(:/ImageResources/homepage/home-footdang2-1.png);
+}
+
+#MainLightSlider,
+#AssistLightSlider,
+#BackLightSlider,
+#PitchGearSlider{
+	border-image: url(:/ImageResources/homepage/gear10-1.png); 
+}
+
+#MainLightSlider::groove:Horizontal,
+#AssistLightSlider::groove:Horizontal,
+#BackLightSlider::groove:Horizontal,
+#PitchGearSlider::groove:Horizontal{
+	background-color: rgba(0, 0, 0, 0);
+}
+
+#MainLightSlider::sub-page:Horizontal,
+#AssistLightSlider::sub-page:Horizontal,
+#BackLightSlider::sub-page:Horizontal,
+#PitchGearSlider::sub-page:Horizontal{
+	background-image: url(:/ImageResources/homepage/gear10-2.png); 
+}
+
+#MainLightSlider::handle:Horizontal,
+#AssistLightSlider::handle:Horizontal,
+#BackLightSlider::handle:Horizontal,
+#PitchGearSlider::handle:Horizontal{
+	height: 17px;
+	width: 8px;
+	border-image: url(:/ImageResources/homepage/gear-1.png);
+}
+
+#CarGearSlider{
+	border-image: url(:/ImageResources/homepage/gear9-1.png);
+}
+
+#CarGearSlider::groove:Horizontal{
+     background-color: rgba(0, 0, 0, 0);
+}
+
+#CarGearSlider::sub-page:Horizontal{
+	background-image: url(:/ImageResources/homepage/gear9-2.png); 
+}
+
+#CarGearSlider::handle:Horizontal{
+	height: 17px;
+	width: 8px;
+	border-image: url(:/ImageResources/homepage/gear-1.png);
+}
+
+#PtzGearSlider{
+	border-image: url(:/ImageResources/homepage/gear3-1.png); 
+}
+
+#PtzGearSlider::groove:Horizontal{
+	background-color: rgba(0, 0, 0, 0);
+}
+
+#PtzGearSlider::sub-page:Horizontal{
+	background-image: url(:/ImageResources/homepage/gear3-2.png); 
+}
+
+#PtzGearSlider::handle:Horizontal{
+	height: 17px;
+	width: 24px;
+	border-image: url(:/ImageResources/homepage/ptzgear-1.png);
+}
+
+#PtzUpBtn{
+	border-image: url(:/ImageResources/homepage/home-footleft-yuanicon1-2.png);
+}
+#PtzUpBtn:pressed{
+	border-image: url(:/ImageResources/homepage/home-footleft-yuanicon1-1.png);
+}
+
+#PtzDownBtn{
+	border-image: url(:/ImageResources/homepage/home-footleft-yuanicon2-2.png);
+}
+#PtzDownBtn:pressed{
+	border-image: url(:/ImageResources/homepage/home-footleft-yuanicon2-1.png);
+}
+
+#ZoomPlusBtn{
+	border-image: url(:/ImageResources/homepage/home-footleft-yuanicon6-2.png);
+}
+#ZoomPlusBtn:pressed{
+	border-image: url(:/ImageResources/homepage/home-footleft-yuanicon6-1.png);
+}
+
+#PtzRightBtn{
+	border-image: url(:/ImageResources/homepage/home-footleft-yuanicon3-2.png);
+}
+#PtzRightBtn:pressed{
+	border-image: url(:/ImageResources/homepage/home-footleft-yuanicon3-1.png);
+}
+
+#PtzLeftBtn{
+	border-image: url(:/ImageResources/homepage/home-footleft-yuanicon4-2.png);
+}
+#PtzLeftBtn:pressed{
+	border-image: url(:/ImageResources/homepage/home-footleft-yuanicon4-1.png);
+}
+
+#ZoomSubBtn{
+	border-image: url(:/ImageResources/homepage/home-footleft-yuanicon5-2.png);
+}
+#ZoomSubBtn:pressed{
+	border-image: url(:/ImageResources/homepage/home-footleft-yuanicon5-1.png);
+}
+
+#PtzResetBtn{
+	border-image: url(:/ImageResources/homepage/home-footleft-yuanicon0-1.png);
+}
+#PtzResetBtn:pressed{
+	border-image: url(:/ImageResources/homepage/home-footleft-yuanicon0-2.png);
+}
+
+#AngleLabel{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #FFFFFF;
+line-height: 18px;
+}
+
+#MoveLabel{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #FFFFFF;
+line-height: 18px;
+}
+
+#CarForwardBtn{
+	border-image: url(:/ImageResources/homepage/home-footright-up1.png);
+}
+#CarForwardBtn:pressed{
+	border-image: url(:/ImageResources/homepage/home-footright-up2.png);
+}
+
+#CarLeftBtn{
+	border-image: url(:/ImageResources/homepage/home-footright-left1.png);
+}
+#CarLeftBtn:pressed{
+	border-image: url(:/ImageResources/homepage/home-footright-left2.png);
+}
+
+#CarRightBtn{
+	border-image: url(:/ImageResources/homepage/home-footright-right1.png);
+}
+#CarRightBtn:pressed{	
+	border-image: url(:/ImageResources/homepage/home-footright-right2.png);
+}
+
+#CarBackBtn{
+	border-image: url(:/ImageResources/homepage/home-footright-down1.png);
+}
+#CarBackBtn:pressed{
+	border-image: url(:/ImageResources/homepage/home-footright-down2.png);
+}
+
+#CarStopBtn{
+	border-image: url(:/ImageResources/homepage/home-footright-stop1.png);
+}
+#CarStopBtn:pressed{
+	border-image: url(:/ImageResources/homepage/home-footright-stop2.png);
+}
+
+#RobotHighText,
+#RobotLRAngleText,
+#RobotFRAngleText,
+#PtzRollAngleText,
+#PtzPitchAngleText{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #FFFFFF;
+line-height: 16px;
+opacity: 0.6;
+}
+
+#RobotHighValue,
+#RobotLRAngleValue,
+#RobotFLRAngleValue,
+#PtzRollAngleValue,
+#PtzPitchAngleValue{
+font-size: 30px;
+font-family: Bahnschrift;
+font-weight: bold;
+color: #FFFFFF;
+line-height: 8px;
+}
+
+#LiftTopLabel{
+border-image: url(:/ImageResources/homepage/liftTop.png);
+}
+
+#LiftMidLabel{
+border-image: url(:/ImageResources/homepage/liftMid.png);
+}
+
+#LiftBottomLabel{
+border-image: url(:/ImageResources/homepage/liftBottom.png);
+}
+
+#PtzAngleIcon{
+border-image: url(:/ImageResources/homepage/home-ptzmark.png);
+}
+
+#DistanceWidget,
+#SpeedWidget{
+border-image: url(:/ImageResources/homepage/home-leftmenu-bg1.png);
+}
+
+#DistanceValue,
+#SpeedValue{
+font-size: 18px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #FFFFFF;
+line-height: 42px;
+}
+
+#DistanceUnit,
+#SpeedUnit{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #FFFFFF;
+line-height: 42px;
+}
+
+#DistanceText,
+#SpeedText{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #FFFFFF;
+line-height: 42px;
+opacity: 0.6;
+}
+
+#CarGearWidget,
+#PtzGearWidget{
+border-image: url(:/ImageResources/homepage/gear-bg.png);
+}
+
+#CarSwitch,
+#CarLRSwitch,
+#PitchSwitch,
+#RollSwitch{
+	background-color: rgba(255, 255, 255, 0);
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #FFFFFF;
+line-height: 4px;
+}
+#CarSwitch:checked,
+#CarLRSwitch:checked,
+#PitchSwitch:checked,
+#RollSwitch:checked{
+border-image: url(:/ImageResources/homepage/gear-switch.png);
+}
+
+
+#FocusWidget{
+border-image: url(:/ImageResources/homepage/home-focus-bg.png);
+}
+#FocusAddBtn{
+border-image: url(:/ImageResources/homepage/home-focusadd-1.png);
+}
+#FocusAddBtn::pressed{
+border-image: url(:/ImageResources/homepage/home-focusadd-2.png);
+}
+#FocusAutoBtn{
+border-image: url(:/ImageResources/homepage/home-focusaotu-1.png);
+}
+#FocusAutoBtn::checked{
+border-image: url(:/ImageResources/homepage/home-focusauto-2.png);
+}
+#FocusSubBtn{
+border-image: url(:/ImageResources/homepage/home-focussub-1.png);
+}
+#FocusSubBtn::pressed{
+border-image: url(:/ImageResources/homepage/home-focussub-2.png);
+}
+
+#DefogWidget{
+border-image: url(:/ImageResources/homepage/defog-set.png);
+}
+#DefogCheck::indicator:unchecked {
+image: url(:/ImageResources/homepage/home-footicon-turnoff.png);
+}
+#DefogCheck::indicator:checked {
+image: url(:/ImageResources/homepage/home-footicon-turnon.png);
+}
+#DefogState,
+#DefogTime{
+     font-size: 14px;
+	 font-family: Microsoft YaHei;
+	 font-weight: bold;
+	 color: #FFFFFF;
+	 line-height: 37px;
+	 }
+#TakeupGearAdd,
+#TakeupAutoGearAdd{
+qproperty-icon: url(:/ImageResources/homepage/home-takeuo-gearadd.png);
+}
+
+#TakeupGearSub,
+#TakeupAutoGearSub{
+qproperty-icon: url(:/ImageResources/homepage/home-takeuo-gearsub.png);
+}
+
+#CarSwitch,
+#CarLRSwitch,
+#PitchSwitch,
+#RollSwitch{
+	background-color: rgba(255, 255, 255, 0);
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #FFFFFF;
+line-height: 4px;
+}
+#CarSwitch:checked,
+#CarLRSwitch:checked,
+#PitchSwitch:checked,
+#RollSwitch:checked{
+border-image: url(:/ImageResources/homepage/gear-switch.png);
+}
+#CarGearWidget,
+#PtzGearWidget{
+border-image: url(:/ImageResources/homepage/gear-bg.png);
+}
+#SetDistanceWidget{
+border-image: url(:/ImageResources/homepage/home-leftmenu-bg1.png);
+}
+
+#DistanceLEdit{
+background: #133D7E;
+border: 1px solid #3373C4;
+border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #72CDFF;
+line-height: 46px;
+}
+
+#Turn90Btn{
+qproperty-icon:url(:/ImageResources/homepage/footleft-icon1-1.png);
+}
+#Turn360Btn{
+qproperty-icon:url(:/ImageResources/homepage/footleft-icon5-1.png);
+}
+#FocusBtn{
+qproperty-icon:url(:/ImageResources/homepage/footleft-icon3-1.png)off,url(:/ImageResources/homepage/footleft-icon3-2.png)on;
+}
+
+#DefogBtn{
+qproperty-icon:url(:/ImageResources/homepage/footleft-icon2-1.png)off,url(:/ImageResources/homepage/footleft-icon2-2.png)on;
+}
+
+#GpsBtn{
+qproperty-icon:url(:/ImageResources/homepage/footright-icon1-1.png)off,url(:/ImageResources/homepage/footright-icon1-2.png)on;
+}
+
+#LaserBtn{
+qproperty-icon:url(:/ImageResources/homepage/footright-icon4-1.png)off,url(:/ImageResources/homepage/footleft-icon4-2.png)on;
+}
+
+#PressWarning{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #F59600;
+line-height: 8px;
+opacity: 0.7;
+}
+
+QListView 
+{
+background:transparent;
+border:none;
+      show-decoration-selected: 1; /* make the selection span the entire width of the view */
+}
+ 
+QListView::item:alternate 
+{
+      background: #EEEEEE;
+}
+ 
+QListView::item:selected 
+{
+        background-color: #1C90D5;
+}
+ 
+QListView::item:selected:!active 
+{
+        background-color: rgba(255, 255, 255, 0);
+}
+ 
+QListView::item:selected:active
+{
+        background-color: rgb(85, 0, 255);
+}
+ 
+QListView::item:hover
+{
+        background-color: #1C90D5;
+        border-radius: 6px;
+}
+
+QListWidget#listWidget
+{
+    alternate-background-color:blue;background:yellow
+}

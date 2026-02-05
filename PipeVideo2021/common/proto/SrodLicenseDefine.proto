@@ -1,0 +1,53 @@
+syntax = "proto3";
+
+package Srod.License;
+
+//授权状态
+enum LICENSE_STATUS{
+    LICENSE_ST_UNREGISTERED                           = 0;    //未注册
+    LICENSE_ST_REGISTERED                             = 1;    //已注册
+    LICENSE_ST_EXPIRED                                = 2;    //已过期
+    LICENSE_ST_INVALID                                = 3;    //无效
+}
+
+//键值对
+message KeyValue{
+    string key                                        = 1;    //键
+    string value                                      = 2;    //值
+}
+
+//授权数据
+message LicenseData{
+    int32 licensed_days                               = 1;    //授权天数，-1为永久授权
+}
+
+//授权自定义数据
+message LicenseCustomData{
+    repeated KeyValue datas                           = 1;    //自定义数据
+}
+
+//机器码
+message MachineCode{
+    string cpu                                        = 1;    //cpu
+    string disk                                       = 2;    //disk
+    string mac                                        = 3;    //mac
+    LicenseCustomData custom_data                     = 4;    //自定义数据
+}
+
+//注册码
+message RegisterCode{
+    uint64 created_ts                                 = 1;    //注册码生成时间戳，UTC时间，精确到毫秒
+    LicenseData license_data                          = 2;    //授权数据
+    MachineCode machine_code                          = 3;    //机器码
+    string encrypted_machine_code                     = 4;    //AES+Base64后的机器码
+}
+
+//授权信息
+message LicenseInfo{
+    LICENSE_STATUS license_status                     = 1;    //授权状态
+    int32 expire                                      = 2;    //剩余有效期，单位分钟
+    uint64 updated_ts                                 = 3;    //最后检测时间戳，UTC时间，精确到毫秒
+    RegisterCode register_code                        = 4;    //注册码
+    string encrypted_register_code                    = 5;    //AES+Base64后的注册码
+}
+

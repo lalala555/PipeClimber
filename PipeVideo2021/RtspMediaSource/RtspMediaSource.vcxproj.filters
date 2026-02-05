@@ -1,0 +1,218 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="src">
+      <UniqueIdentifier>{e7df59db-5f50-4a26-9a64-dda7f954ecfe}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="onvifProxy">
+      <UniqueIdentifier>{fa34900d-901d-402f-9121-dcfd7ab646ba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="common">
+      <UniqueIdentifier>{cd399df6-9ad6-4b68-a641-cc20070141f9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="common\proto">
+      <UniqueIdentifier>{4b497582-8276-436b-a951-c9a226325491}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="common\media">
+      <UniqueIdentifier>{82abe608-c974-4c29-ac10-41876f9c6431}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include">
+      <UniqueIdentifier>{979fac9f-a627-46ed-8277-ecbf15a446d2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="moose">
+      <UniqueIdentifier>{3450fcf4-d8c8-4b23-acfa-dac903045bbe}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="onvifProxy\mecevp.h">
+      <Filter>onvifProxy</Filter>
+    </ClInclude>
+    <ClInclude Include="onvifProxy\smdevp.h">
+      <Filter>onvifProxy</Filter>
+    </ClInclude>
+    <ClInclude Include="onvifProxy\soapH.h">
+      <Filter>onvifProxy</Filter>
+    </ClInclude>
+    <ClInclude Include="onvifProxy\soapStub.h">
+      <Filter>onvifProxy</Filter>
+    </ClInclude>
+    <ClInclude Include="onvifProxy\stdsoap2.h">
+      <Filter>onvifProxy</Filter>
+    </ClInclude>
+    <ClInclude Include="onvifProxy\threads.h">
+      <Filter>onvifProxy</Filter>
+    </ClInclude>
+    <ClInclude Include="onvifProxy\wsaapi.h">
+      <Filter>onvifProxy</Filter>
+    </ClInclude>
+    <ClInclude Include="onvifProxy\wsdd_nsmap.h">
+      <Filter>onvifProxy</Filter>
+    </ClInclude>
+    <ClInclude Include="onvifProxy\wsseapi.h">
+      <Filter>onvifProxy</Filter>
+    </ClInclude>
+    <ClInclude Include="src\H264Helper.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\OnvifSdk.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\RtspMediaSource.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\RtspSession.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\SrodRtspClient.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\SrodRtspSink.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\proto\SrodError.pb.h">
+      <Filter>common\proto</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\media\IMediaPlayer.h">
+      <Filter>common\media</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\media\IMediaSource.h">
+      <Filter>common\media</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\media\mediacommon.h">
+      <Filter>common\media</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\media\MediaFactory.h">
+      <Filter>common\media</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\SrodMediaApi.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\utility\logger.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\media\VideoProperty.h">
+      <Filter>common\media</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\media\PropertyFactory.h">
+      <Filter>common\media</Filter>
+    </ClInclude>
+    <ClInclude Include="src\SrodBuffer.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UnsRtmpSender.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="moose\mongoose.h">
+      <Filter>moose</Filter>
+    </ClInclude>
+    <ClInclude Include="src\HttpMediaSource.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\HttpSession.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\QcapMediaSource.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\SrodHwDecoder.h">
+      <Filter>src</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="onvifProxy\dom.c">
+      <Filter>onvifProxy</Filter>
+    </ClCompile>
+    <ClCompile Include="onvifProxy\duration.c">
+      <Filter>onvifProxy</Filter>
+    </ClCompile>
+    <ClCompile Include="onvifProxy\mecevp.c">
+      <Filter>onvifProxy</Filter>
+    </ClCompile>
+    <ClCompile Include="onvifProxy\smdevp.c">
+      <Filter>onvifProxy</Filter>
+    </ClCompile>
+    <ClCompile Include="onvifProxy\soapC.c">
+      <Filter>onvifProxy</Filter>
+    </ClCompile>
+    <ClCompile Include="onvifProxy\soapClient.c">
+      <Filter>onvifProxy</Filter>
+    </ClCompile>
+    <ClCompile Include="onvifProxy\stdsoap2.cpp">
+      <Filter>onvifProxy</Filter>
+    </ClCompile>
+    <ClCompile Include="onvifProxy\threads.c">
+      <Filter>onvifProxy</Filter>
+    </ClCompile>
+    <ClCompile Include="onvifProxy\wsaapi.c">
+      <Filter>onvifProxy</Filter>
+    </ClCompile>
+    <ClCompile Include="onvifProxy\wsseapi.c">
+      <Filter>onvifProxy</Filter>
+    </ClCompile>
+    <ClCompile Include="src\H264Helper.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\OnvifSdk.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\RtspMediaSource.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\RtspSession.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SrodRtspClient.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SrodRtspSink.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="..\common\media\SrodMediaApi.cpp">
+      <Filter>common\media</Filter>
+    </ClCompile>
+    <ClCompile Include="..\common\utility\logger.cpp">
+      <Filter>common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\common\media\PropertyFactory.cpp">
+      <Filter>common\media</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SrodBuffer.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UnsRtmpSender.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="moose\mongoose.c">
+      <Filter>moose</Filter>
+    </ClCompile>
+    <ClCompile Include="src\HttpMediaSource.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\HttpSession.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\QcapMediaSource.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SrodHwDecoder.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\common\proto\SrodError.proto">
+      <Filter>common\proto</Filter>
+    </None>
+  </ItemGroup>
+</Project>

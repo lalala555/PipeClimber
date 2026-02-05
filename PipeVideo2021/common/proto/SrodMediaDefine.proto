@@ -1,0 +1,130 @@
+syntax = "proto3";
+
+package Srod.Media;
+
+
+//视频属性
+message VideoProperty{
+    int32 brightness                                  = 1;    //亮度
+    int32 contrast                                    = 2;    //对比度
+    int32 hue                                         = 3;    //色度
+    int32 saturation                                  = 4;    //饱和度
+    int32 sharpness                                   = 5;    //锐利度
+}
+
+//摄像机控制类型定义
+enum CAMERA_CTRL{
+    CAMERA_CTRL_SET_VIDEO_PROPERTY                    = 0;    //设置视频属性
+    CAMERA_CTRL_HFLIP_ON                              = 1;    //水平翻转开
+    CAMERA_CTRL_HFLIP_OFF                             = 2;    //水平翻转关
+    CAMERA_CTRL_VFLIP_ON                              = 3;    //垂直翻转开
+    CAMERA_CTRL_VFLIP_OFF                             = 4;    //垂直翻转关
+}
+
+//摄像机控制参数
+message CameraCtrlParam{
+    int32 channel                                     = 1;    //摄像机通道号,0:前视，1：后视
+    CAMERA_CTRL type                                  = 2;    //控制类型
+    repeated int32 params                             = 3;    //参数，视type而定
+}
+
+//码流类型
+enum MEDIA_STREAM_TYPE{
+    STREAM_MAIN                                       = 0;    //主码流
+    STREAM_SUB                                        = 1;    //副码流
+}
+
+//媒体源信息
+message MediaSourceInfo{
+    string url                                        = 1;    //摄像机地址
+    string username                                   = 2;    //摄像机用户名
+    string password                                   = 3;    //摄像机密码
+    MEDIA_STREAM_TYPE stream_type                     = 4;    //码流类型
+}
+
+//直线
+message DrawLine{
+    uint32 start_x                                    = 1;    //起点x坐标
+    uint32 start_y                                    = 2;    //起点y坐标
+    uint32 end_x                                      = 3;    //终点x坐标
+    uint32 end_y                                      = 4;    //终点y坐标
+    uint32 pen_color                                  = 5;    //画笔颜色
+    uint32 pen_size                                   = 6;    //画笔大小
+}
+
+//矩形
+message DrawRegtangle{
+    uint32 left_top_x                                 = 1;    //左上角x坐标
+    uint32 left_top_y                                 = 2;    //左上角y坐标
+    uint32 right_bottom_x                             = 3;    //右下角x坐标
+    uint32 right_bottom_y                             = 4;    //右下角y坐标
+    uint32 pen_color                                  = 5;    //画笔颜色
+    uint32 pen_size                                   = 6;    //画笔大小
+}
+
+//椭圆形
+message DrawEllipse{
+    uint32 left_top_x                                 = 1;    //左上角x坐标
+    uint32 left_top_y                                 = 2;    //左上角y坐标
+    uint32 right_bottom_x                             = 3;    //右下角x坐标
+    uint32 right_bottom_y                             = 4;    //右下角y坐标
+    uint32 pen_color                                  = 5;    //画笔颜色
+    uint32 pen_size                                   = 6;    //画笔大小
+}
+
+//文本
+message DrawText{
+    string text                                       = 1;    //字符串
+    uint32 x                                          = 2;    //起点x坐标
+    uint32 y                                          = 3;    //起点y坐标
+    string font_name                                  = 4;    //字体名称
+    uint32 font_color                                 = 5;    //字体颜色
+    uint32 font_size                                  = 6;    //字体大小
+}
+
+//绘制Osd
+message DrawOsd{
+    repeated DrawLine lines                           = 1;    //线
+    repeated DrawRegtangle rects                      = 2;    //矩形
+    repeated DrawEllipse ellipses                     = 3;    //椭圆形
+    repeated DrawText texts                           = 4;    //文本
+}
+
+/***** 摄像机信息 *****/
+message IpcInfo
+{
+    uint32         id          = 1; //通道ID
+    string         type        = 2; //设备类型
+    string         ip          = 3; //设备IP
+    uint32         port        = 4; //设备端口
+    string         user        = 5; //用户账号
+    string         pwd         = 6; //密码
+    string      uri            = 7; //rtsp拉流地址
+    string      snapshot       = 8; //http抓拍地址
+}
+
+/***** 媒体通道信息 *****/
+message RobotMediaInfo
+{
+    string                robot                  = 1; //机器人ID
+    repeated ChannelInfo  channels               = 2; //通道信息列表
+    repeated IpcInfo      ipcs                   = 3; //IPC信息列表
+}
+/***** 媒体通道信息 *****/
+message ChannelInfo
+{
+    uint32            id                = 1; //机器人ID
+    string            name              = 2; //通道名称
+    uint32            ipc               = 3; //通道对应的的IPC的ID
+    AudioSupported    audio             = 4; //是否支持音频 =;见AudioSupported
+    uint32            streamType        = 5; //使用的流类型，0 - MainStream =; 1 - SubStream
+    uint32            mainStreamID      = 6; //主码流ID
+    uint32            subStreamID       = 7; //字码流ID
+}
+	/***** 音频支持类型 *****/
+enum AudioSupported
+{
+    NO_AUDIO                                    = 0; //不支持音频
+    AUDIO                                       = 1; //单向音频
+    TALKBACK                                    = 2; //对讲
+}

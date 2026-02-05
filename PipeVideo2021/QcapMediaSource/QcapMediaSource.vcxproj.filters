@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="common">
+      <UniqueIdentifier>{85a58939-8379-4ced-8873-a3be8f54605e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="common\media">
+      <UniqueIdentifier>{2fd90d55-7804-4743-b497-c290ca01901a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include">
+      <UniqueIdentifier>{9579eb54-b3bc-44da-b98d-93317f085676}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src">
+      <UniqueIdentifier>{bec3b47b-2bd7-448c-8196-74953c9d7283}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="common\proto">
+      <UniqueIdentifier>{83780fd2-ff0a-483e-a848-ab38734b10d3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="common\utility">
+      <UniqueIdentifier>{1aaecbe2-cc3d-40cb-acaf-cf5bcc7209dd}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\common\media\IMediaPlayer.h">
+      <Filter>common\media</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\media\IMediaSource.h">
+      <Filter>common\media</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\media\mediacommon.h">
+      <Filter>common\media</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\media\MediaFactory.h">
+      <Filter>common\media</Filter>
+    </ClInclude>
+    <ClInclude Include="src\QcapMediaSource.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\proto\SrodError.pb.h">
+      <Filter>common\proto</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\utility\logger.h">
+      <Filter>common\utility</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\media\AnalogProperty.h">
+      <Filter>common\media</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\media\PropertyFactory.h">
+      <Filter>common\media</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\media\VideoProperty.h">
+      <Filter>common\media</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\SrodIpcApi.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\SrodMediaApi.h">
+      <Filter>include</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\QcapMediaSource.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="..\common\utility\logger.cpp">
+      <Filter>common\utility</Filter>
+    </ClCompile>
+    <ClCompile Include="..\common\media\PropertyFactory.cpp">
+      <Filter>common\media</Filter>
+    </ClCompile>
+    <ClCompile Include="..\common\media\AnalogProperty.cpp">
+      <Filter>common\media</Filter>
+    </ClCompile>
+    <ClCompile Include="..\common\media\SrodIpcApi.cpp">
+      <Filter>common\media</Filter>
+    </ClCompile>
+    <ClCompile Include="..\common\media\SrodMediaApi.cpp">
+      <Filter>common\media</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\common\proto\SrodError.proto">
+      <Filter>common\proto</Filter>
+    </None>
+  </ItemGroup>
+</Project>

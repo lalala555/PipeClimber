@@ -1,0 +1,61 @@
+#ProbationDialog{
+ background-color:transparent; 
+}
+#stackedWidget{
+  background-color:#0E213D;
+  font-color:#FF0000;
+}
+#normalpage{
+color:#FFFFFF;
+}
+#expirepage{
+color:#FFFFFF;
+}
+QLineEdit
+{
+border-color:#32517C;
+background:transparent;
+color:#FFFFFF;
+}
+#TitleLab{
+background:#133D7C;
+border-top-left-radius: 13px;
+border-top-right-radius: 13px;
+}
+
+#TitleText{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color:#FFFFFF;
+line-height:52px;
+}
+
+#BottomLab{
+background: #133D7C;
+border-bottom-left-radius: 13px;
+border-bottom-right-radius: 13px;
+}
+
+QPushButton{
+background: #175A97;
+border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FFFFFF;
+}
+QPushButton:pressed{
+background: #1BBBE9;
+border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FFFFFF;
+}
+#normalpage{
+color:#FFFFFF;
+}
+#expirepage{
+color:#FFFFFF;
+}

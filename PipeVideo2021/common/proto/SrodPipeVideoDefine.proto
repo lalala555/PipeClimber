@@ -1,0 +1,410 @@
+syntax = "proto3";
+
+package Srod.PipeVideo;
+
+
+//用户
+message User{
+    string id                                         = 1;    //id
+    string username                                   = 2;    //用户名
+    string password                                   = 3;    //密码
+    string user_type                                  = 4;    //用户类型，ADMIN，USER，ANONYMOUS_USER
+    string real_name                                  = 5;    //真实姓名
+    string nick_name                                  = 6;    //昵称
+    string mobile_number                              = 7;    //手机号码
+    string email                                      = 8;    //电子邮箱
+    string district                                   = 9;    //地区
+    string organization_name                          = 10;   //公司名称
+    string construction_team                          = 11;   //施工队
+}
+  
+//用户列表
+message UserList{
+    repeated User users                               = 1;    //用户列表
+}
+
+//系统字典
+message SystemDictionary{
+    int32 id                                          = 1;    //id
+    int32 parent_id                                   = 2;    //父id
+    string key                                        = 3;    //字段
+    string value                                      = 4;    //值
+}
+
+//系统字典列表
+message SystemDictionaryList{
+    repeated SystemDictionary dicts                   = 1;    //字典列表
+}
+
+//缺陷字典
+message BugDictionary{
+    int32 id                                          = 1;    //id
+    int32 type_dict_id                                = 2;    //缺陷类型字典id
+    string name                                       = 3;    //缺陷名称
+    string code                                       = 4;    //缺陷编码
+    int32 level                                       = 5;    //缺陷级别
+    string description                                = 6;    //缺陷描述
+    float score                                       = 7;    //分值
+}
+
+//缺陷字典列表
+message BugDictionaryList{
+    repeated BugDictionary dicts                      = 1;    //字典列表
+}
+
+//视频属性
+message VideoProperty{
+    int32 brightness                                  = 1;    //亮度
+    int32 contrast                                    = 2;    //对比度
+    int32 gray                                        = 3;    //灰度
+    int32 saturation                                  = 4;    //饱和度
+    int32 sharpness                                   = 5;    //锐利度
+	int32 hue                                         = 6;    //色度
+	int32 mirror									  = 7;    //镜像  0:无 1:左右 2:上下 3:中心
+}
+
+//系统主题
+enum SYSTEM_THEME_TYPE{
+    THEME_UNKNOWN									  = 0;
+    THEME_LIGHT										  = 1;	  //浅色
+    THEME_DARK										  = 2;    //暗色
+}
+
+//系统配置
+message PVConfig{
+    string device_type                                = 1;    //设备类型,Digital/Analog
+    string cable_car_ip                               = 2;    //线车ip
+    int32 cable_car_port                              = 3;    //线车端口
+    string car_ip                                     = 4;    //车体ip
+    int32 car_port                                    = 5;    //车体端口
+    string ptz_ip                                     = 6;    //云台ip
+    int32 ptz_port                                    = 7;    //云台端口
+    string front_camera_ip                            = 8;    //前摄像机ip
+    int32 front_camera_port                           = 9;    //前摄像机端口
+    string front_camera_username                      = 10;   //前摄像机用户名
+    string front_camera_password                      = 11;   //前摄像机密码
+    string back_camera_ip                             = 12;   //后摄像机ip
+    int32 back_camera_port                            = 13;   //后摄像机端口
+    string back_camera_username                       = 14;   //后摄像机用户名
+    string back_camera_password                       = 15;   //后摄像机密码
+    string cable_car_com                              = 16;   //线车串口
+    int32 cable_car_baudrate                          = 17;   //线车串口波特率
+    string car_com                                    = 18;   //车体云台串口
+    int32 car_baudrate                                = 19;   //车体云台串口波特率
+    string joystick_com                               = 20;   //遥控盒/摇杆串口
+    int32 joystick_baudrate                           = 21;   //遥控盒/摇杆串口波特率
+    string data_dir                                   = 22;   //数据保存目录
+    string language                                   = 23;   //语言  zh_CN 简体中文 / zh_HK 繁体中文 / en英文
+    string meter_unit                                 = 24;   //记米单位 meter 米 / foot 英尺
+	string speed_unit								  = 25;   //速度单位 second秒 / minute分
+    int32 wheel_diameter                              = 26;   //轮径，毫米
+    string inspect_standard                           = 27;   //检测标准
+    string video_format                               = 28;   //视频文件格式        mp4/avi
+    string current_title_id                           = 29;   //当前片头
+    string cloud_server                               = 30;   //云平台地址
+    bool syn_with_cloud                               = 31;   //是否与云平台同步
+    int32 cloud_sync_interval                         = 32;   //云平台同步时间间隔，秒
+	string device_model								  = 33;   //设备型号(仅限模拟） SD9100A/SD9200A/SD9200C/SD9300A/SD9300E（小车控制指令由收线车发送）S300FHD(小车控制指令由小车发送)
+	bool remember_password							  = 34;   //记住密码
+	bool record_title								  = 35;   //录制片头
+	SYSTEM_THEME_TYPE theme							  = 36;   //系统主题
+	string image_format                               = 37;   //图片文件格式        jpg/png
+	int32 name_rule									  = 38;   //文件命名规则 0x01 0x02 0x04 0x08 0x10 0x20 0x40 0x80
+	int32 joystick_type								  = 39;   //手柄类型 0-无 1-7133C 2-无线游戏手柄 3-遥控盒
+	string wincan_port                                = 40;   //wincan串口
+    int32 wincan_baudrate                             = 41;   //wincan串口波特率
+	int32 osd_index									  = 42;   //当前osd
+	string code                                       = 43;   //验证码
+	string end_time                                   = 44;   //到期时间
+	string system_time                                = 45;   //系统时间
+	string ptz_type                                   = 46;   //机头类型（数字专用）SD1050，SD1090
+	string joyhandle                                  = 47;   //shoubing
+}
+
+//资源操作类型枚举
+enum RESOURCE_OPERATION_TYPE{
+    RESOURCE_OP_CREATE                                = 0;    //添加
+    RESOURCE_OP_QUERY                                 = 1;    //查询
+    RESOURCE_OP_UPDATE                                = 2;    //修改
+    RESOURCE_OP_DELETE                                = 3;    //删除
+}
+
+//片头
+message Title{
+    string id                                         = 1;    //id
+    string username                                   = 2;    //所属用户
+	string videoname								  = 3;    //视频名
+    string task_name                                  = 4;    //任务名称
+    string task_number                                = 5;    //任务编号
+    string inspect_location                           = 6;    //检测地点
+    string inspect_org                                = 7;    //检测单位
+    string inspector                                  = 8;    //检测人员
+    string inspect_date                               = 9;    //检测日期
+    string inspect_direction                          = 10;    //检测方向
+    string start_manhole_code                         = 11;   //起始井号
+    string end_manhole_code                           = 12;   //结束井号
+    float manhole_start_depth                         = 13;   //沙井起点深度
+    float manhole_end_depth                           = 14;   //沙井终点深度
+    string pipe_type                                  = 15;   //管道类型
+    string pipe_matrial                               = 16;   //管道材料
+    int32 pipe_diameter                               = 17;   //管径
+    float pipe_length                                 = 18;   //管道长度
+    string longitude							      = 19;   //经度
+    string latitude									  = 20;   //纬度
+    string altitude									  = 21;   //海拔
+    string pipe_unit_length                           = 22;   //管单元长度
+    string pipe_unit_number                           = 23;   //管单元数量
+    string district_importance                        = 24;   //地区重要性
+    string soil_influence                             = 25;   //土质影响
+    string built_date                                 = 26;   //敷设年代
+    string remark                                     = 27;   //备注
+    uint64 updated_ts                                 = 28;   //最后更新时间戳 
+	string filepath                                   = 29;   //文件路径
+	string createtime                                 = 30;   //创建时间
+	string devicetype                                 = 31;   //设备类型
+}
+
+
+//片头列表
+message TitleList{
+    repeated Title titles                        = 1;    //任务列表
+}
+
+//视频字幕类型
+enum VIDEO_OSD_TYPE{
+    VIDEO_OSD_TYPE_UNKNOWN                            = 0;  //未定义
+    VIDEO_OSD_TYPE_TITLES                             = 1;  //片头
+    VIDEO_OSD_TYPE_VIDEO                              = 2;  //片中
+    VIDEO_OSD_TYPE_TRAILER                            = 3;  //片尾
+}
+
+enum OSD_FIELD_TYPE{
+    OSD_FIELD_TEXT  = 0; //文本
+    OSD_FIELD_TIME  = 1; //时间
+    OSD_FIELD_IMAGE = 2; //图片,预留
+}
+
+message OSDPosition{
+	int32          x      = 1; //x坐标
+    int32          y      = 2; //y坐标
+}
+
+//字幕字段
+message OSDField{
+    OSD_FIELD_TYPE	    type	 = 1;
+    uint32				enable	 = 2;		//0x01 片头启用 0x02 片中启用 0x04 片尾启用 0x07 全启用
+    OSDPosition		    head_pos = 3;		//片头坐标
+	OSDPosition		    body_pos = 4;		//片中坐标
+	OSDPosition		    tail_pos = 5;		//片尾坐标
+    string			    text	 = 6;		//字符串
+}
+
+// 叠加字体
+message OsdFont
+{
+    string    file  = 1; //字体文件
+    string    color = 2; //字体颜色
+    int32     size  = 3; //字体大小
+}
+
+//视频字幕
+message VideoOSD{
+    string               id					= 1; //id
+    string               username			= 2; //所属用户
+    uint64               updated_ts			= 3; //最后更新时间戳
+    OsdFont              head_font			= 4; //字体信息
+	OsdFont              body_font			= 5; //字体信息
+	OsdFont              tail_font			= 6; //字体信息
+    map<string,OSDField> osds				= 7; //osd列表
+    int32                head_effective			= 8; //生效时间，单位：秒，0 - 不限时间，>0 指定生效时间
+	int32                body_effective			= 9;
+	int32                tail_effective			= 10;
+
+    //OSDField task_name                                = 5;    //任务名称
+    //OSDField task_number                              = 6;    //任务编号
+    //OSDField inspect_location                         = 7;    //检测地点
+    //OSDField inspect_org                              = 8;    //检测单位
+    //OSDField inspector                                = 9;    //检测人员
+    //OSDField inspect_date                             = 10;    //检测日期
+    //OSDField inspect_direction                        = 11;    //检测方向
+    //OSDField start_manhole_code                       = 12;   //起始井号
+    //OSDField end_manhole_code                         = 13;   //结束井号
+    //OSDField manhole_start_depth                      = 14;   //沙井起点深度
+    //OSDField manhole_end_depth                        = 15;   //沙井终点深度
+    //OSDField pipe_type                                = 16;   //管道类型
+    //OSDField pipe_matrial                             = 17;   //管道材料
+    //OSDField pipe_diameter                            = 18;   //管径
+    //OSDField pipe_length                              = 19;   //管道长度
+    //OSDField longitude								= 20;   //经度
+    //OSDField latitude				                    = 21;   //纬度
+    //OSDField altitude                                 = 22;   //海拔
+    //OSDField pipe_unit_length                         = 23;   //管单元长度
+    //OSDField pipe_unit_number                         = 24;   //管单元数量
+    //OSDField district_importance                      = 25;   //地区重要性
+    //OSDField soil_influence                           = 26;   //土质影响
+    //OSDField built_date                               = 27;   //敷设年代
+    //OSDField remark                                   = 28;   //备注
+    //OSDField device_type                              = 29;   //设备类型
+    //OSDField time                                     = 30;   //时间
+    //OSDField distance                                 = 31;   //记米距离
+    //OSDField speed                                    = 32;   //速度
+    //OSDField slope                                    = 33;   //坡度
+    //OSDField zoom                                     = 34;   //变倍倍数
+    //OSDField hangle                                   = 35;   //轴向角度，水平角度
+    //OSDField vangle                                   = 36;   //半球角度，垂直角度
+    //OSDField title                                    = 37;   //标题：开始检测、停止检测
+}
+
+//视频字幕列表
+message VideoOSDList{
+    repeated VideoOSD osds                            = 1;    //osd列表
+}
+
+//录像记录信息
+message VideoRecord{
+    string id                                         = 1;    //id
+    string username                                   = 2;    //所属用户
+    string file_name                                  = 3;    //文件全路径+文件名
+    Title title                                       = 5;    //所属片头数据
+    uint64 updated_ts                                 = 6;    //最后更新时间戳，UTC时间戳，精确到毫秒
+}
+
+//录像记录列表
+message VideoRecordList{
+    repeated VideoRecord records                      = 1;    //录像列表
+}
+
+//图片
+message Image{
+    string id                                         = 1;    //id
+    string username                                   = 2;    //所属用户
+    string file_name                                  = 3;    //文件全路径+文件名
+    string video_id                                   = 5;    //所属录像
+    uint32 time_in_video                              = 6;    //在录像中时间偏移，毫秒
+    uint64 updated_ts                                 = 7;    //最后更新时间戳，UTC时间戳，精确到毫秒
+}
+
+//图片列表
+message ImageList{
+    repeated Image images                             = 1;    //图片列表
+}
+
+//缺陷
+message Bug{
+    string id                                         = 1;    //id
+    string username                                   = 2;    //所属用户
+    string video_id                                   = 3;    //录像名
+    string image_id                                   = 4;    //图片名
+    float distance                                    = 5;    //缺陷距离
+    int32  clock_description                          = 6;    //时钟表示
+    uint32 time_in_video                              = 7;    //在录像中时间偏移，毫秒
+    string type                                       = 8;    //缺陷类型
+    string name                                       = 9;    //缺陷名称
+    uint32 level                                      = 10;   //缺陷级别
+    string pipenumber                                 = 11;   //管段号
+    float length                                      = 12;   //缺陷长度
+    string remark                                     = 13;   //备注
+	uint64 updated_ts                                 = 14;   //最后更新时间戳，UTC时间戳，精确到毫秒
+	string image_path								  = 15;	  //图片路径       仅限En版
+	string bug_standard							      = 16;   //检测标准	   仅限En版
+	string bug_groups								  = 17;   //缺陷分组	   仅限En版
+	string bug_code									  = 18;   //缺陷代码	   仅限En版
+	string bug_codesimple							  = 19;   //缺陷代码简写	 仅限En版
+	string sub_code									  = 20;   //缺陷描述	   仅限En版
+	string sub_code_simple							  = 21;   //缺陷描述简写	 仅限En版
+	float distance_en								  = 22;   //缺陷距离	   仅限En版
+	string videoref									  = 23;   //videoref	  仅限En版
+	string modifier									  = 24;   //modifier	  仅限En版
+	string continuous								  = 25;	  //continuous	  仅限En版
+	string bug_size									  = 26;   //缺陷大小	   仅限En版
+	string bug_first								  = 27;   //第一段			仅限En版
+	string bug_second								  = 28;   //第二段			仅限En版
+	int32 bug_precent								  = 29;   //百分比			仅限En版
+	string joint									  = 30;   //joint		  仅限En版
+	string location_start							  = 31;   //起始位置	   仅限En版
+	string loaction_stop							  = 32;   //结束位置	   仅限En版
+	string remarks_en								  = 33;   //备注			 仅限En版
+	string clock                                      = 34;   //时间（时分秒）
+	int32  clock1                                     = 35;   //起始时钟位置
+	int32  clock2                                     = 36;   //结束时钟位置
+	string video_uid                                  = 37;   //录像id
+}
+
+//缺陷列表
+message BugList{
+    repeated Bug bugs                                 = 1;    //缺陷列表
+}
+//坡度表信息
+message Slope{
+    string id                                         = 1;    //id
+    float meter                                   = 2;    //记米
+    float height                                   = 3;    //高度
+    int32 postime                                  = 4;    //时间
+
+}
+//坡度表信息列表
+message SlopeList{
+    repeated Slope slopes                                 = 1;    //缺陷列表
+}
+
+//直线
+message DrawLine{
+    uint32 start_x                                    = 1;    //起点x坐标
+    uint32 start_y                                    = 2;    //起点y坐标
+    uint32 end_x                                      = 3;    //终点x坐标
+    uint32 end_y                                      = 4;    //终点y坐标
+    uint32 pen_color                                  = 5;    //画笔颜色
+    uint32 pen_size                                   = 6;    //画笔大小
+}
+
+//矩形
+message DrawRegtangle{
+    uint32 left_top_x                                 = 1;    //左上角x坐标
+    uint32 left_top_y                                 = 2;    //左上角y坐标
+    uint32 right_bottom_x                             = 3;    //右下角x坐标
+    uint32 right_bottom_y                             = 4;    //右下角y坐标
+    uint32 pen_color                                  = 5;    //画笔颜色
+    uint32 pen_size                                   = 6;    //画笔大小
+}
+
+//椭圆形
+message DrawEllipse{
+    uint32 left_top_x                                 = 1;    //左上角x坐标
+    uint32 left_top_y                                 = 2;    //左上角y坐标
+    uint32 right_bottom_x                             = 3;    //右下角x坐标
+    uint32 right_bottom_y                             = 4;    //右下角y坐标
+    uint32 pen_color                                  = 5;    //画笔颜色
+    uint32 pen_size                                   = 6;    //画笔大小
+}
+
+//文本
+message DrawText{
+    string text                                       = 1;    //字符串
+    uint32 x                                          = 2;    //起点x坐标
+    uint32 y                                          = 3;    //起点y坐标
+    string font_name                                  = 4;    //字体名称
+    uint32 font_color                                 = 5;    //字体颜色
+    uint32 font_size                                  = 6;    //字体大小
+}
+
+//绘制Osd
+message DrawOsd{
+    repeated DrawLine lines                           = 1;    //线
+    repeated DrawRegtangle rects                      = 2;    //矩形
+    repeated DrawEllipse ellipses                     = 3;    //椭圆形
+    repeated DrawText texts                           = 4;    //文本
+}
+
+//录像状态
+enum RECORD_STATE{
+    RECORD_IDLE  = 0; //空闲
+    RECORD_ING   = 1; //录像中
+    RECORD_PAUSE = 2; //暂停
+    RECORD_STOP  = 3; //停止中
+}
+
+message PowerStatus{
+	uint32 charge									= 1;  //0 未充电 1 充电
+	uint32 power_value								= 2;  //电量值
+	uint32 power_flag								= 3;  //电源状态 1大于66% 2小于33% 4低于5% 8充电中 128没有电池 255未知
+}

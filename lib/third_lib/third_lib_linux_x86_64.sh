@@ -1,0 +1,32 @@
+
+LIB_DIR=third_lib
+
+rm -rf $LIB_DIR
+mkdir $LIB_DIR
+
+FFMPEG_SRC=ffmpeg_linux_x86_64
+FFMPEG_DST=$LIB_DIR/$FFMPEG_SRC
+mkdir $FFMPEG_DST
+cp -r $FFMPEG_SRC/include $FFMPEG_DST
+cp -r $FFMPEG_SRC/linux_x86_64 $FFMPEG_DST
+
+GOAHEAD_SRC=goahead
+GOAHEAD_DST=$LIB_DIR/$GOAHEAD_SRC
+mkdir $GOAHEAD_DST
+cp -r $GOAHEAD_SRC/include_x86_64 $GOAHEAD_DST
+cp -r $GOAHEAD_SRC/linux_x86_64 $GOAHEAD_DST
+
+ICONV_SRC=iconv
+ICONV_DST=$LIB_DIR/$ICONV_SRC
+mkdir $ICONV_DST
+cp -r $ICONV_SRC/include $ICONV_DST
+cp -r $ICONV_SRC/linux_x86_64 $ICONV_DST
+
+OPENSSL_SRC=openssl
+OPENSSL_DST=$LIB_DIR/$OPENSSL_SRC
+mkdir $OPENSSL_DST
+cp -r $OPENSSL_SRC/include $OPENSSL_DST
+cp -r $OPENSSL_SRC/linux_x86_64 $OPENSSL_DST
+
+tar -zcf third_lib.tar.gz third_lib
+rm -rf $LIB_DIR

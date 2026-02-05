@@ -1,0 +1,49 @@
+QWidget{
+	background: #0F2952;
+	border-radius: 3px;
+}
+
+QLabel{
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FFFFFF;
+line-height: 72px;
+}
+#AccountLabel{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #FFFFFF;
+line-height: 72px;
+}
+
+QLineEdit{
+font-size: 20px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #1DB9E5;
+line-height: 72px;
+}
+
+QPushButton{
+background: #1C90D5;
+border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FFFFFF;
+line-height: 72px;
+}
+QPushButton::pressed{
+	background: #1DB9E5;
+}
+
+QToolButton{
+background-color: rgba(255, 255, 255, 0);
+border-image: url(:/ImageResources/media/qiset-leftline-icon3.png);
+border-radius: 6px;
+}
+QToolButton::pressed{
+border-image: url(:/ImageResources/media/qiset-leftline-icon3.png);
+}

@@ -1,0 +1,265 @@
+﻿QLineEdit{
+background: rgba(0, 94, 255, 0.2);
+border-radius: 6px;
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FEFEFE;
+line-height: 46px;
+}
+
+QPushButton{
+        border-radius: 3px;
+        background-color: rgba(255, 255, 255, 0);
+}
+
+QSlider{
+        background: rgba(137, 137, 137, 0.62);
+        border-radius: 3px;
+}
+
+QSlider::groove:Horizontal{
+        background-color: rgba(0, 0, 0, 0);
+}
+
+QSlider::sub-page:Horizontal{
+        background: #1DB9E5;
+        border-radius: 3px;
+}
+
+QSlider::handle:Horizontal{
+        width: 15px;
+        background-color: #1DB9E5;
+        border-radius: 3px;
+}
+
+#BodyWidget{
+        background: #E6E6E6;
+        border-radius: 13px;
+}
+
+#RightWidget{
+        background-color: rgb(255, 255, 255);
+        border-radius: 6px;
+}
+
+#DialogNameLab {
+    font-size: 20px;
+    font-family: Microsoft YaHei;
+    font-weight: bold;
+    color: #FEFEFE;
+    line-height: 72px;
+}
+
+#VideoCtrlWidget{
+        background-color: rgb(255, 255, 255);
+        border-radius: 6px;
+}
+
+#CloseBtn {
+        border-image: url(:/ImageResources/media/set-lefticon-del1.png);
+}
+#CloseBtn:pressed {
+    border-image: url(:/ImageResources/media/set-lefticon-del2.png);
+}
+
+#TitleLabel{
+background: #1C90D5;
+border-top-left-radius: 13px;
+border-top-right-radius: 13px;
+}
+
+#BottomLabel{
+background: #1C90D5;
+border-bottom-left-radius: 13px;
+border-bottom-right-radius: 13px;
+}
+
+#ListBtn{
+        border-image: url(:/ImageResources/media/shipin-right1.png);
+}
+#ListBtn::pressed{
+        border-image: url(:/ImageResources/media/shipin-right2.png);
+}
+
+#VideoListLab{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #333333;
+line-height: 72px;
+}
+
+#PackupBtn{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #666666;
+line-height: 30px;
+background: transparent;
+}
+
+#CurrVideoLab{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FEFEFE;
+line-height: 72px;
+opacity: 0.5;
+}
+#CurrVideoValue{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FFFFFF;
+line-height: 46px;
+}
+
+#ReportBtn,#SlopeBtn,#StopBtn{
+background: #1DB9E5;
+border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FFFFFF;
+line-height: 72px;
+}
+#ReportBtn::pressed,#SlopeBtn::pressed,#StopBtn::pressed{
+background: #FFFFFF;
+color: #1DB9E5;
+}
+
+#SoundBtn{
+        border-image: url(:/ImageResources/media/shipin-footicon1-1.png);
+}
+#SoundBtn::pressed{
+        border-image: url(:/ImageResources/media/shipin-footicon1-2.png);
+}
+
+#SpeedBtn{
+        border-image: url(:/ImageResources/media/shipin-footicon2-1.png);
+}
+#SpeedBtn::pressed{
+        border-image: url(:/ImageResources/media/shipin-footicon2-2.png);
+}
+
+#CropBtn{
+        border-image: url(:/ImageResources/media/shipin-footicon3-1.png);
+}
+#CropBtn::pressed{
+        border-image: url(:/ImageResources/media/shipin-footicon3-2.png);
+}
+
+#FullBtn{
+        border-image: url(:/ImageResources/media/shipin-footicon4-1.png);
+}
+#FullBtn::pressed{
+        border-image: url(:/ImageResources/media/shipin-footicon4-2.png);
+}
+
+
+QListView::item:hover{
+        background: #1C9BD9;
+}
+
+QScrollBar:vertical
+{
+    width:6px;
+    background:rgba(0,0,0,0%);
+    margin:0px,0px,0px,0px;
+}
+QScrollBar::handle:vertical
+{
+    width:6px;
+    background:rgba(0,0,0,25%);
+    border-radius:3px;
+    min-height:15;
+}
+QScrollBar::handle:vertical:hover
+{
+        width:6px;
+    background:rgba(0,0,0,50%);
+        border-radius:3px;
+    min-height:15;
+}
+QScrollBar::add-line:vertical
+{
+        background-color: rgba(255, 255, 255, 0);
+    height:6px;width:6px;
+    subcontrol-position:bottom;
+}
+QScrollBar::sub-line:vertical
+{
+        background-color: rgba(255, 255, 255, 0);
+    height:6px;width:6px;
+    subcontrol-position:top;
+}
+/*当滚动条滚动的时候，上面的部分和下面的部分*/
+QScrollBar::add-page:vertical,
+QScrollBar::sub-page:vertical
+{
+    background:rgba(0,0,0,10%);
+    border-radius:3px;
+}
+
+QScrollBar:horizontal
+{
+    height:6px;
+    background:rgba(0,0,0,0%);
+    margin:0px,0px,0px,0px;
+}
+QScrollBar::handle:horizontal
+{
+    height:6px;
+    background:rgba(0,0,0,25%);
+    border-radius:3px;
+    min-width:20px;
+}
+QScrollBar::handle:horizontal:hover
+{
+        height:6px;
+    background:rgba(0,0,0,50%);
+        border-radius:3px;
+    min-width:20px;
+}
+QScrollBar::add-line:horizontal
+{
+        background-color: rgba(255, 255, 255, 0);
+    height:6px;width:6px;
+    subcontrol-position:right;
+}
+QScrollBar::sub-line:horizontal
+{
+        background-color: rgba(255, 255, 255, 0);
+    height:6px;width:6px;
+    subcontrol-position:left;
+}
+QScrollBar::add-page:horizontal,
+QScrollBar::sub-page:horizontal
+{
+    background:rgba(0,0,0,10%);
+    border-radius:3px;
+}
+
+#PackupIcon{
+border-image: url(:/ImageResources/media/shipin-footicon5-2.png);
+}
+
+#VideoListWidget{
+background: #FFFFFF;
+border-radius: 6px;
+}
+
+#VideoLab{
+border-image: url(:/ImageResources/homepage/home-video-bg.png);
+}
+
+#CurrTime{
+background: rgba(0, 94, 255, 0.2);
+border-radius: 6px;
+font-size: 28px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FEFEFE;
+line-height: 46px;
+}

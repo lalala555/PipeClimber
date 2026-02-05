@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="common">
+      <UniqueIdentifier>{25a1cc2b-9ecd-4129-abfc-b4b053a87488}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="common\media">
+      <UniqueIdentifier>{6d6f1a19-3ccc-4af9-b74d-1c77b074e587}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="common\proto">
+      <UniqueIdentifier>{84185a29-88b5-464a-bc48-c2c1a374a574}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="common\utility">
+      <UniqueIdentifier>{b69465f6-c6ff-449c-b154-56da664dd451}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include">
+      <UniqueIdentifier>{fb28a986-9f0c-4074-a666-9588706b2017}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src">
+      <UniqueIdentifier>{91659f0d-0114-4e04-99f5-f6864fcd353f}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\common\media\PropertyFactory.cpp">
+      <Filter>common\media</Filter>
+    </ClCompile>
+    <ClCompile Include="..\common\media\SrodIpcApi.cpp">
+      <Filter>common\media</Filter>
+    </ClCompile>
+    <ClCompile Include="..\common\utility\logger.cpp">
+      <Filter>common\utility</Filter>
+    </ClCompile>
+    <ClCompile Include="..\QcapMediaSource\src\QcapProperty.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\common\media\PropertyFactory.h">
+      <Filter>common\media</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\media\VideoProperty.h">
+      <Filter>common\media</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\utility\logger.h">
+      <Filter>common\utility</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\proto\SrodError.pb.h">
+      <Filter>common\proto</Filter>
+    </ClInclude>
+    <ClInclude Include="..\QcapMediaSource\src\QcapProperty.h">
+      <Filter>src</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\common\proto\SrodError.proto">
+      <Filter>common\proto</Filter>
+    </None>
+  </ItemGroup>
+</Project>

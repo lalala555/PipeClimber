@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>15.0</VCProjectVersion>
+    <ProjectGuid>{A881D615-54E9-4097-92C2-739C8BB8D4E5}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>RtspMediaSource</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0.17763.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v141</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v141</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v141</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v141</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>.\..\bin\$(PlatformTarget)\$(Configuration)\</OutDir>
+    <TargetName>SrodMedia</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>.\..\bin\$(PlatformTarget)\$(Configuration)\</OutDir>
+    <TargetName>SrodMedia</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>.\..\bin\$(PlatformTarget)\$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+    <TargetName>SrodMedia</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>.\..\bin\$(PlatformTarget)\$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+    <TargetName>SrodMedia</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;RTSPMEDIASOURCE_EXPORTS;_WINDOWS;_USRDLL;_CRT_SECURE_NO_WARNINGS;WITH_OPENSSL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <AdditionalIncludeDirectories>../../../third_lib/qcap/INC;./moose;../include;../common/media;../common/proto;../../../third_lib/librtmp/include;../../../third_lib/protobuf/3.20.0/include;../../lib/live555/BasicUsageEnvironment/include;../../lib/live555/groupsock/include;../../lib/live555/liveMedia/include;../../lib/live555/UsageEnvironment/include;../common/utility;../../../third_lib\openssl\include_x86_64;..\..\..\third_lib\HCNetSDKV6.1.9.4\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+      <AdditionalLibraryDirectories>../../win32_lib;../../../third_lib\openssl\lib_x86_64;..\..\..\third_lib\HCNetSDKV6.1.9.4\lib\;../../../third_lib\librtmp\win32;../../../third_lib/qcap/LIB/X86/VC;../../../third_lib/z\zlib-1.2.11\win32;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>live555.lib;ws2_32.lib;libeay32.lib;ssleay32.lib;HCNetSDK.lib;librtmp.lib;zlibstatic.lib;QCAP.LIB;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;RTSPMEDIASOURCE_EXPORTS;_WINDOWS;_USRDLL;_CRT_SECURE_NO_WARNINGS;WITH_OPENSSL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <AdditionalIncludeDirectories>../../../third_lib/qcap/INC;./moose;../include;../common/media;../common/proto;../../../third_lib/librtmp/include;../../../third_lib/protobuf/3.20.0/include;../../lib/live555/BasicUsageEnvironment/include;../../lib/live555/groupsock/include;../../lib/live555/liveMedia/include;../../lib/live555/UsageEnvironment/include;../common/utility;../../../third_lib\openssl\include_x86_64;..\..\..\third_lib\HCNetSDKV6.1.9.4\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+      <AdditionalLibraryDirectories>../../win32_lib;../../../third_lib\openssl\lib_x86_64;..\..\..\third_lib\HCNetSDKV6.1.9.4\lib\;../../../third_lib\librtmp\win32;../../../third_lib/qcap/LIB/X86/VC;../../../third_lib/z\zlib-1.2.11\win32;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>live555.lib;ws2_32.lib;libeay32.lib;ssleay32.lib;HCNetSDK.lib;librtmp.lib;zlibstatic.lib;QCAP.LIB;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;RTSPMEDIASOURCE_EXPORTS;_WINDOWS;_USRDLL;_CRT_SECURE_NO_WARNINGS;WITH_OPENSSL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <AdditionalIncludeDirectories>../../../third_lib/HCNetSDKV6.1.9.4/include;../../../third_lib\openssl\include_x86_64;../common/utility;../../lib/live555/UsageEnvironment/include;../../lib/live555/liveMedia/include;../../lib/live555/groupsock/include;../../lib/live555/BasicUsageEnvironment/include;../../../third_lib/protobuf/3.20.0/include;../../../third_lib/librtmp/include;../common/proto;../common/media;../include;./moose;../../../third_lib/qcap/INC;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+      <AdditionalLibraryDirectories>D:\OpenSSL-Win64\lib;../../../third_lib/z/zlib-1.2.11/x64;../../../third_lib/qcap/LIB/X64/VC;../../../third_lib/librtmp/win64;../../win64_lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>live555.lib;ws2_32.lib;libeay32.lib;ssleay32.lib;librtmp.lib;zlibstatic.lib;QCAP.LIB;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;RTSPMEDIASOURCE_EXPORTS;_WINDOWS;_USRDLL;_CRT_SECURE_NO_WARNINGS;WITH_OPENSSL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <AdditionalIncludeDirectories>../../../third_lib/HCNetSDKV6.1.9.4/include;../../../third_lib\openssl\include_x86_64;../common/utility;../../lib/live555/UsageEnvironment/include;../../lib/live555/liveMedia/include;../../lib/live555/groupsock/include;../../lib/live555/BasicUsageEnvironment/include;../../../third_lib/protobuf/3.20.0/include;../../../third_lib/librtmp/include;../common/proto;../common/media;../include;./moose;../../../third_lib/qcap/INC;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+      <AdditionalLibraryDirectories>D:\OpenSSL-Win64\lib;../../../third_lib/z/zlib-1.2.11/x64;../../../third_lib/qcap/LIB/X64/VC;../../../third_lib/librtmp/win64;../../win64_lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>live555.lib;ws2_32.lib;libeay32.lib;ssleay32.lib;librtmp.lib;zlibstatic.lib;QCAP.LIB;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="..\common\media\IMediaPlayer.h" />
+    <ClInclude Include="..\common\media\IMediaSource.h" />
+    <ClInclude Include="..\common\media\mediacommon.h" />
+    <ClInclude Include="..\common\media\MediaFactory.h" />
+    <ClInclude Include="..\common\media\PropertyFactory.h" />
+    <ClInclude Include="..\common\media\VideoProperty.h" />
+    <ClInclude Include="..\common\proto\SrodError.pb.h" />
+    <ClInclude Include="..\common\utility\logger.h" />
+    <ClInclude Include="..\include\SrodMediaApi.h" />
+    <ClInclude Include="moose\mongoose.h" />
+    <ClInclude Include="onvifProxy\mecevp.h" />
+    <ClInclude Include="onvifProxy\smdevp.h" />
+    <ClInclude Include="onvifProxy\soapH.h" />
+    <ClInclude Include="onvifProxy\soapStub.h" />
+    <ClInclude Include="onvifProxy\stdsoap2.h" />
+    <ClInclude Include="onvifProxy\threads.h" />
+    <ClInclude Include="onvifProxy\wsaapi.h" />
+    <ClInclude Include="onvifProxy\wsdd_nsmap.h" />
+    <ClInclude Include="onvifProxy\wsseapi.h" />
+    <ClInclude Include="src\H264Helper.h" />
+    <ClInclude Include="src\HttpMediaSource.h" />
+    <ClInclude Include="src\HttpSession.h" />
+    <ClInclude Include="src\OnvifSdk.h" />
+    <ClInclude Include="src\QcapMediaSource.h" />
+    <ClInclude Include="src\RtspMediaSource.h" />
+    <ClInclude Include="src\RtspSession.h" />
+    <ClInclude Include="src\SrodBuffer.h" />
+    <ClInclude Include="src\SrodHwDecoder.h" />
+    <ClInclude Include="src\SrodRtspClient.h" />
+    <ClInclude Include="src\SrodRtspSink.h" />
+    <ClInclude Include="src\UnsRtmpSender.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\common\media\PropertyFactory.cpp" />
+    <ClCompile Include="..\common\media\SrodMediaApi.cpp" />
+    <ClCompile Include="..\common\utility\logger.cpp" />
+    <ClCompile Include="moose\mongoose.c" />
+    <ClCompile Include="onvifProxy\dom.c" />
+    <ClCompile Include="onvifProxy\duration.c" />
+    <ClCompile Include="onvifProxy\mecevp.c" />
+    <ClCompile Include="onvifProxy\smdevp.c" />
+    <ClCompile Include="onvifProxy\soapC.c" />
+    <ClCompile Include="onvifProxy\soapClient.c" />
+    <ClCompile Include="onvifProxy\stdsoap2.cpp" />
+    <ClCompile Include="onvifProxy\threads.c" />
+    <ClCompile Include="onvifProxy\wsaapi.c" />
+    <ClCompile Include="onvifProxy\wsseapi.c" />
+    <ClCompile Include="src\H264Helper.cpp" />
+    <ClCompile Include="src\HttpMediaSource.cpp" />
+    <ClCompile Include="src\HttpSession.cpp" />
+    <ClCompile Include="src\OnvifSdk.cpp" />
+    <ClCompile Include="src\QcapMediaSource.cpp" />
+    <ClCompile Include="src\RtspMediaSource.cpp" />
+    <ClCompile Include="src\RtspSession.cpp" />
+    <ClCompile Include="src\SrodBuffer.cpp" />
+    <ClCompile Include="src\SrodHwDecoder.cpp" />
+    <ClCompile Include="src\SrodRtspClient.cpp" />
+    <ClCompile Include="src\SrodRtspSink.cpp" />
+    <ClCompile Include="src\UnsRtmpSender.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\common\proto\SrodError.proto" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

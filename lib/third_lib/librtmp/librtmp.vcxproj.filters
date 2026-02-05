@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source files">
+      <UniqueIdentifier>{36a1f5a3-ca27-438d-9520-b0196583d290}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header files">
+      <UniqueIdentifier>{63835df2-0abc-44f3-8c22-651bb6811f2c}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource files">
+      <UniqueIdentifier>{7454987d-0628-461e-8437-669c6547326e}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav</Extensions>
+    </Filter>
+    <Filter Include="Make files">
+      <UniqueIdentifier>{b5245775-d03c-404f-aaae-9237bce2a85d}</UniqueIdentifier>
+      <Extensions>*.mak</Extensions>
+    </Filter>
+    <Filter Include="VisualGDB settings">
+      <UniqueIdentifier>{cccf79e1-70ce-47ef-ac55-411438a750c0}</UniqueIdentifier>
+      <Extensions>*.vgdbsettings</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Makefile" />
+    <None Include="debug.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="librtmp-Debug.vgdbsettings">
+      <Filter>VisualGDB settings</Filter>
+    </None>
+    <None Include="release.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="librtmp-Release.vgdbsettings">
+      <Filter>VisualGDB settings</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="include\amf.c">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="include\hashswf.c">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="include\log.c">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="include\parseurl.c">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="include\rtmp.c">
+      <Filter>Source files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="include\amf.h">
+      <Filter>Header files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\bytes.h">
+      <Filter>Header files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\dh.h">
+      <Filter>Header files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\dhgroups.h">
+      <Filter>Header files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\handshake.h">
+      <Filter>Header files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\http.h">
+      <Filter>Header files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\log.h">
+      <Filter>Header files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\rtmp.h">
+      <Filter>Header files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\rtmp_sys.h">
+      <Filter>Header files</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

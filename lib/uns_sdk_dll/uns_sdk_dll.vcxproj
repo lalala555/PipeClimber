@@ -1,0 +1,139 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{BC7B9F5A-F0BE-4D44-A87E-A9B12A57B9BC}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>uns_sdk_dll</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0.17763.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>..\..\win32_bin\</OutDir>
+    <TargetName>usr_sdk</TargetName>
+    <IncludePath>D:\OpenSSL-Win32\include;$(IncludePath)</IncludePath>
+    <LibraryPath>D:\OpenSSL-Win32\lib;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+    <OutDir>..\..\win32_bin_r\</OutDir>
+    <TargetName>uns_sdk</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;_USRDLL;UNS_SDK_DLL_EXPORTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>../uns_common/json;../third_lib/log4cplus/include_win32;../uns_common/include;../uns_common/socket;../uns_common/thread;../uns_common/common;../uns_common/command;../uns_common/time;../uns_common/xml;../uns_common/logger;../uns_common/clientSdk;../uns_media_server/src;../usr_player;../third_lib/sdl2-2.0.10/include;../third_lib/ffmpeg/include;../live555/UsageEnvironment/include;../live555/liveMedia/include;../live555/groupsock/include;../live555/BasicUsageEnvironment/include</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>../../win32_lib;../third_lib/ffmpeg/lib;../third_lib/iconv/win32;../third_lib/ffmpeg/lib_win32;../third_lib/log4cplus/lib_win32;../third_lib/SDL2-2.0.10/lib/x86/2.0.8</AdditionalLibraryDirectories>
+      <AdditionalDependencies>ssleay32.lib;libeay32.lib;ws2_32.lib;avcodec.lib;avutil.lib;swscale.lib;avformat.lib;avfilter.lib;UnsCommon.lib;UnsMediaServer.lib;usr_player.lib;log4cplusSD.lib;live555.lib;SDL2.lib;libiconv.lib;winmm.lib;swresample.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <IgnoreSpecificDefaultLibraries>LIBCMTD.lib</IgnoreSpecificDefaultLibraries>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;_USRDLL;UNS_SDK_DLL_EXPORTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>../uns_common/include;../uns_common/socket;../uns_common/thread;../uns_common/common;../uns_common/command;../uns_common/time;../log4cplus-1.2.1/include;../uns_media_server/src;../uns_media_server/src/logger;../usr_player;../sdl2-2.0.7/include;../ffmpeg-3.4.1-win32-dev/include;../live555/UsageEnvironment/include;../live555/liveMedia/include;../live555/groupsock/include;../live555/BasicUsageEnvironment/include</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <AdditionalLibraryDirectories>../../win32_lib_r;../sdl2-2.0.7/lib/x86;../ffmpeg-3.4.1-win32-dev/lib</AdditionalLibraryDirectories>
+      <AdditionalDependencies>ws2_32.lib;UnsCommon.lib;UnsMediaServer.lib;usr_player.lib;SDL2.lib;avcodec.lib;avutil.lib;swscale.lib;avformat.lib;log4cplus.lib;live555.lib;ssleay32.lib;libeay32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="src\ClientChannelStorageRetrieval.cpp" />
+    <ClCompile Include="src\ClientChannelRetrievalSource.cpp" />
+    <ClCompile Include="src\ClientConsumer.cpp" />
+    <ClCompile Include="src\ClientConsumerMgr.cpp" />
+    <ClCompile Include="src\ClientMediaSourceMgr.cpp" />
+    <ClCompile Include="src\ClientRobotStorageRetrieval.cpp" />
+    <ClCompile Include="src\ClientRobotRetrievalSource.cpp" />
+    <ClCompile Include="src\ClientStorageRetrievalMgr.cpp" />
+    <ClCompile Include="src\SpiderMedia.cpp" />
+    <ClCompile Include="src\TcClientSdkImplV2.cpp" />
+    <ClCompile Include="src\TcLivePreviewImpl.cpp" />
+    <ClCompile Include="src\TcMediaSdk.cpp" />
+    <ClCompile Include="src\TcMediaSdkImpl.cpp" />
+    <ClCompile Include="src\TcRecordRetrievalImpl.cpp" />
+    <ClCompile Include="src\TcClientSdk.cpp" />
+    <ClCompile Include="src\TcUpgradeSdk.cpp" />
+    <ClCompile Include="src\TcUpgradeSdkImpl.cpp" />
+    <ClCompile Include="src\UsrMediaSdk.cpp" />
+    <ClCompile Include="src\UsrSystemSdk.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\ClientChannelStorageRetrieval.h" />
+    <ClInclude Include="src\ClientChannelRetrievalSource.h" />
+    <ClInclude Include="src\ClientConsumer.h" />
+    <ClInclude Include="src\ClientConsumerMgr.h" />
+    <ClInclude Include="src\ClientMediaSourceMgr.h" />
+    <ClInclude Include="src\ClientRobotStorageRetrieval.h" />
+    <ClInclude Include="src\ClientRobotRetrievalSource.h" />
+    <ClInclude Include="src\ClientStorageRetrievalMgr.h" />
+    <ClInclude Include="src\SpiderMedia.h" />
+    <ClInclude Include="src\TcClientSdkImplV2.h" />
+    <ClInclude Include="src\TcLivePreviewImpl.h" />
+    <ClInclude Include="src\TcMediaSdk.h" />
+    <ClInclude Include="src\TcMediaSdkImpl.h" />
+    <ClInclude Include="src\TcRecordRetrievalImpl.h" />
+    <ClInclude Include="src\TcClientSdk.h" />
+    <ClInclude Include="src\TcUpgradeSdk.h" />
+    <ClInclude Include="src\TcUpgradeSdkImpl.h" />
+    <ClInclude Include="src\UnsVersion.h" />
+    <ClInclude Include="src\UsrMediaSdk.h" />
+    <ClInclude Include="src\UsrSystemSdk.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

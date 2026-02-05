@@ -1,0 +1,255 @@
+QWidget{
+background:#0F2952;
+border-radius: 3px;
+}
+
+QLabel{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #1C90D5;
+line-height: 55px;
+}
+
+QLineEdit{
+background: #133D7E;
+border: 1px solid #3373C4;
+border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #72CDFF;
+line-height: 46px;
+padding-left: 10px;
+}
+QComboBox{
+background:#133D7E;
+border:1px solid #3373C4;
+border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #72CDFF;
+line-height: 46px;
+padding-left: 10px;
+}
+QComboBox::drop-down{
+	width:20px;
+	border-top-right-radius:8px;
+	border-bottom-right-radius:8px;
+margin-right:5px;
+margin-top:6px;
+}
+QComboBox::down-arrow {
+    border-image: url(:/ImageResources/media/edit-lefticon-down-1.png);
+	width: 20px;
+	height: 20px;
+}
+QComboBox QAbstractItemView
+{
+	selection-background-color: #1C90D5;
+	background: #133D7E;	
+    border: 1px solid #3373C4;
+	padding-left: 5px;
+	color:#1DB9E5;
+}
+QPushButton{
+    background:#0B2A5A;
+    border:1px solid #3373C4;
+    border-radius:3px;
+	font-size:14px;
+	font-family:Microsoft YaHei;
+	font-weight 400;
+	color:#72CDFF;
+	line-height:72px;
+}
+QPushButton::pressed{ 
+   background: #1DB9E5;
+   color:#FFFFFF;
+}
+#OSDPositionWidget{
+	border-image: url(:/ImageResources/setting/osd-bg.png);
+}
+#OSDHeadBtn,
+#OSDBodyBtn,
+#GPSBtn,
+#OSDTailBtn{
+  background:#214E8B;
+  color:#FFFFFF;
+}
+QListWidget{
+border: none;
+}
+
+#OSDLabel{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #FFFFFF;
+line-height: 72px;
+}
+
+#OSDSetLabel,
+#FontSizeLabel,
+#FontsLabel,
+#ColorLabel{
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FFFFFF;
+line-height: 72px;
+}
+
+#FontSizeCBox,
+#FontsCBox{
+	background: #133D7E;
+	border: 1px solid #3373C4;
+	border-radius: 6px;
+	font-size: 14px;
+	font-family: Microsoft YaHei;
+	font-weight: 400;
+	color: #FFFFFF;
+	line-height: 46px;
+}
+#FontSizeCBox::drop-down,
+#PipeTypeValue::drop-down,
+#TestingDirectionValue::drop-down,
+#PipeMaterialValue::drop-down,
+#FontColorCBox::drop-down,
+#FontsCBox::drop-down{
+    border-image: url(:/ImageResources/media/edit-lefticon-down-1.png);
+	border-top-right-radius:8px;
+	border-bottom-right-radius:8px;
+	width: 20px;
+	height: 20px;
+}
+#FontSizeCBox::down-arrow,
+#FontsCBox::down-arrow{	
+	width: 20px;
+	height: 20px;
+}
+
+#OSDPosition1,
+#OSDPosition2,
+#OSDPosition3{
+	border-image: url(:/ImageResources/setting/osd-bg.png);
+	border-radius: 0px;
+}
+QHeaderView::section{
+	font-size: 14px;
+	font-family: Microsoft YaHei;
+	font-weight: 400;
+	color: #FFFFFF;
+	line-height: 72px;
+	border:none;
+	background: #133D7E;
+}
+
+#OSDTableWidget{
+   outline: none;
+   border-radius: 6px;
+}
+#OSDTableWidget::item{
+	color: #FFFFFF;
+    background: #1D4C8B;
+	border:none;
+}
+
+#OSDTableWidget::item:selected{
+	color: #FFFFFF;
+	background: #3068A5;
+	border:none;
+}
+
+#OSDColorBtn{
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+text-decoration: underline;
+color: #72CDFF;;
+border:none;
+line-height: 72px;
+background-color: transparent;
+}
+#OSDColorBtn::pressed{
+color: #FFFFFF;
+}
+
+QScrollArea{
+
+background: transparent;
+}
+QScrollBar::handle:horizontal{
+background-color: qlineargradient(spread:pad, x1:1, y1:1, x2:1, y2:0, stop:0 rgba(0, 0, 0, 50), stop:1 rgba(87, 98, 116, 255));
+        border: 1px solid #000000;
+        border-radius: 4px;
+}
+QScrollBar::sub-page:horizontal{
+        background-color: transparent;
+}
+QScrollBar::add-page:horizontal{
+        background-color: transparent;
+}
+
+QScrollBar:vertical{
+        margin: 0px 0px 0px 0px;
+        width: 12px;
+}
+
+QScrollBar::handle:vertical{
+background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 rgba(0, 0, 0, 50), stop:1 rgba(87, 98, 116, 255));
+        border: 1px solid #000000;
+        border-radius: 4px;
+}
+QScrollBar::sub-page:vertical{
+        background-color: transparent;
+}
+QScrollBar::add-page:vertical{
+        background-color: transparent;
+}
+#Point1,
+#Point2,
+#Point3,
+#Point4,
+#Point5,
+#Point6,
+#Point7,
+#Point8,
+#Point9,
+#Point10,
+#Point11,
+#Point12,
+#Point13{
+color: rgb(255, 0, 0);
+font-size: 30px;
+}
+
+#TestingLocationOSD,
+#TaskNameOSD,
+#TaskNumOSD,         
+#TestCompanyOSD,
+#StartNoOSD,      
+#StopNoOSD,
+#WellDeepOSD,
+#TestingStaffOSD,
+#TestingDirectionOSD,
+#TestDateOSD,
+#PipeTypeOSD,
+#PipeMaterialOSD,
+#PipeLengthOSD,
+#PipeDiameterOSD,
+#LongitudeOSD,
+#LatitudeValueOSD,
+#AltitudeOSD,
+#TimeOSD,
+#RemarkOSD,
+#DistanceOSD,
+#SpeedOSD,
+#ZoomOSD,     
+#SlopeOSD,
+#TitleOSD{
+font-weight: 400;
+color: rgb(255, 255, 255);
+line-height: 55px;
+background-color: rgba(255, 255, 255, 0);
+}

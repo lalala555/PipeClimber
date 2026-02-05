@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="src">
+      <UniqueIdentifier>{8755ba4f-8105-46ae-a335-54aa4af3be52}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="common">
+      <UniqueIdentifier>{b7020c66-773f-4fe0-bfc7-68d17a68955b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="common\media">
+      <UniqueIdentifier>{c0f4e16d-2142-4165-b637-a030593b67cf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="moose">
+      <UniqueIdentifier>{565e913d-5329-43cb-a6f6-56d1e8b52329}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="common\proto">
+      <UniqueIdentifier>{4ad9dacd-9f29-429e-bcdc-f76b8a727f56}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\HttpMediaSource.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="..\common\media\PropertyFactory.cpp">
+      <Filter>common\media</Filter>
+    </ClCompile>
+    <ClCompile Include="..\common\media\SrodMediaApi.cpp">
+      <Filter>common\media</Filter>
+    </ClCompile>
+    <ClCompile Include="src\HttpSession.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="moose\mongoose.c">
+      <Filter>moose</Filter>
+    </ClCompile>
+    <ClCompile Include="..\common\utility\logger.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\HttpMediaSource.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\media\IMediaPlayer.h">
+      <Filter>common\media</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\media\IMediaSource.h">
+      <Filter>common\media</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\media\mediacommon.h">
+      <Filter>common\media</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\media\MediaFactory.h">
+      <Filter>common\media</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\media\PropertyFactory.h">
+      <Filter>common\media</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\media\VideoProperty.h">
+      <Filter>common\media</Filter>
+    </ClInclude>
+    <ClInclude Include="src\HttpSession.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="moose\mongoose.h">
+      <Filter>moose</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\proto\SrodError.pb.h">
+      <Filter>common\proto</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\utility\logger.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\common\proto\SrodError.proto">
+      <Filter>common\proto</Filter>
+    </None>
+  </ItemGroup>
+</Project>

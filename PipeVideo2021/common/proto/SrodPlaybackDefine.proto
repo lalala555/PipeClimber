@@ -1,0 +1,44 @@
+syntax = "proto3";
+
+package Srod.Playback;
+
+
+
+//回放控制类型
+enum PLAYBACK_CTRL_TYPE{
+    PAUSE                                             = 0;    //暂停
+    RESUME                                            = 1;    //恢复
+    FRAME_FORWARD                                     = 2;    //帧进
+    FRAME_BACKWARD                                    = 3;    //帧退
+    SET_RATE                                          = 4;    //设置播放速率，使用整数表示倍数，1000:1x；2000:2x；500:1/2x；250:1/4x，以此类推
+    SET_POSITION                                      = 5;    //播放定位
+	SET_TIME                                          = 6;    //时间定位
+}
+
+//回放控制参数
+message PlaybackCtrlParam{
+    PLAYBACK_CTRL_TYPE type                           = 1;    //控制类型
+    int32 param                                       = 2;    //参数，视type而定
+}
+
+//播放状态
+enum PLAYBACK_STATE{
+    STOPPED                                           = 0;    //停止
+    PLAYING                                           = 1;    //播放
+    PAUSED                                            = 2;    //暂停
+}
+
+//回放状态
+message PlaybackStatus{
+    PLAYBACK_STATE state                              = 1;    //播放状态
+    int32 length                                      = 2;    //文件总时长，单位：毫秒
+    int32 rate                                        = 3;    //播放速率,使用整数表示倍数，1000:1x；2000:2x；500:1/2x；250:1/4x，以此类推
+    float position                                    = 4;    //播放位置，0.0-1.0
+    int32 play_time                                   = 5;    //播放时间,相对于文件总时长的时间，单位：毫秒
+}
+
+//抓拍信息
+message SnapshotInfo{
+    int32 play_time                                    = 1;    //播放时间,相对于文件总时长的时间，单位：毫秒
+}
+

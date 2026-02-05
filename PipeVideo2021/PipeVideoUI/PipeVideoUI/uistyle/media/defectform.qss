@@ -1,0 +1,197 @@
+#DefectForm{
+	background-color: rgba(255, 255, 255, 0);
+}
+
+#DefectWidget_en{
+background: #FFFFFF;
+border-radius: 6px;
+}
+
+#FilepathLab,
+#DefecttypeLab,
+#DescriptionLab{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 600;
+color: #333333;
+line-height: 72px;
+background: #FFFFFF;
+}
+#IncidentLab{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #333333;
+line-height: 72px;
+}
+
+#StandardLab{
+width: 156px;
+height: 13px;
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #1C90D5;
+line-height: 72px;
+}
+
+#FilepathLab1,
+#FilenameLab1,
+#PipesegmentLab1,
+#DistanceLab_en,
+#TimeLab_en,
+#GroupsLab,
+#DefectcodeLab_en,
+#SubcodeLab,
+#ClockLab_en,
+#ToLab_en,
+#DefectlengthLab_en,
+#DefectremarkLab{
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #999999;
+line-height: 30px;
+background: #FFFFFF;
+}
+
+#FilepathVal_en,
+#FilenameVal_en,
+#PipesegmentVal,
+#DistanceVal_en,
+#TimeVal_en{
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #333333;
+line-height: 46px;
+border: none;
+background: #FFFFFF;
+}
+
+#DefectcodeVal,
+#SubcodeVal{
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FFFFFF;
+line-height: 46px;
+background: #1C90D5;
+border: 1px solid #3373C4;
+border-radius: 6px;
+}
+
+#DefectlengthVal_en{
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FFFFFF;
+line-height: 46px;
+background: #FFFFFF;
+border: 1px solid #3373C4;
+border-radius: 6px;
+}
+
+#ClockVal1,
+#ClockVal2{
+border: 1px solid #333333;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #999999;
+line-height: 30px;
+background: #FFFFFF;
+border-radius: 0px;
+}
+
+#DefectremarkVal{
+border: 1px solid #BABABA;
+border-radius: 8px;
+font-size: 12px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #999999;
+line-height: 30px;
+}
+
+#NodefectBtn::indicator:unchecked {
+        image: url(:/ImageResources/login/login-icon-check1.png);
+}
+#NodefectBtn::indicator:checked {
+        image: url(:/ImageResources/login/login-icon-check2.png);
+}
+#NodefectBtn{
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #333333;
+line-height: 30px;
+background: #FFFFFF;
+}
+
+#DefectgroupsCBox,
+#DefectcodeCBox,
+#comboBox,
+#SubcodeCBox{
+
+        background: #1C90D5;
+        border: 1px solid #3373C4;
+        border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FFFFFF;
+line-height: 46px;
+padding-left: 20px;
+}
+#DefectgroupsCBox::drop-down,
+#DefectcodeCBox::drop-down,
+#comboBox::drop-down,
+#SubcodeCBox::drop-down{
+        border-image: url(:/ImageResources/setting/Thedrop-down.png);
+        width: 22px;
+        height: 22px;
+    margin-right: 4px;
+    margin-top: 4px;
+}
+#DefectgroupsCBox::disabled,
+#DefectcodeCBox::disabled,
+#comboBox::disabled,
+#SubcodeCBox::disabled{
+background: #666666;
+opacity: 0.6;
+border-radius: 6px;
+}
+
+
+QRadioButton::indicator:unchecked {
+        image: url(:/ImageResources/setting/editicon-check1.png);
+}
+QRadioButton::indicator:checked {
+        image: url(:/ImageResources/setting/editicon-check2.png);
+}
+QRadioButton{
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #666666;
+line-height: 46px;
+border-radius: 6px;
+}
+QRadioButton::checked {
+        background: #1C90D5;
+        color: #FFFFFF;
+}
+
+#groupBox{
+border: none;
+}
+
+#ClockBgLab_en{
+	background-color: rgb(255, 255, 255);
+    border-image: url(:/ImageResources/media/position.png);
+}
+
+#ClockSwitchLab{
+	border-image: url(:/ImageResources/media/clock.png);
+}

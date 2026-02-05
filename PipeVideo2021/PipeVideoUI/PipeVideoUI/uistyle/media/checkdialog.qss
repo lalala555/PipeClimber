@@ -1,0 +1,70 @@
+﻿QDialog
+{
+   background-color:#FFFFFF;
+}
+#TilteLab{
+background:#1C9BD9;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FFFFFF;
+font-size: 18px;
+}
+#TilteLab_2{
+font-family: Microsoft YaHei;
+font-weight: 300;
+color: #FF0000;
+font-size: 16px;
+}
+
+#CloseBtn {
+        border-image: url(:/ImageResources/media/set-lefticon-del1.png);
+}
+#CloseBtn:pressed {
+    border-image: url(:/ImageResources/media/set-lefticon-del2.png);
+}
+
+
+QScrollBar:vertical
+{
+    width:6px;
+    background:rgba(0,0,0,0%);
+    margin:0px,0px,0px,0px;
+}
+QScrollBar::handle:vertical
+{
+    width:6px;
+    background:rgba(0,0,0,25%);
+    border-radius:3px;
+    min-height:15;
+}
+QScrollBar::handle:vertical:hover
+{
+        width:6px;
+    background:rgba(0,0,0,50%);
+        border-radius:3px;
+    min-height:15;
+}
+QScrollBar::add-line:vertical
+{
+        background-color: rgba(255, 255, 255, 0);
+    height:6px;width:6px;
+    subcontrol-position:bottom;
+}
+QScrollBar::sub-line:vertical
+{
+        background-color: rgba(255, 255, 255, 0);
+    height:6px;width:6px;
+    subcontrol-position:top;
+}
+/*当滚动条滚动的时候，上面的部分和下面的部分*/
+QScrollBar::add-page:vertical,
+QScrollBar::sub-page:vertical
+{
+    background:rgba(0,0,0,10%);
+    border-radius:3px;
+}
+
+QListWidget{
+ border:1px soild black;
+ background:#FFFFFF;
+}

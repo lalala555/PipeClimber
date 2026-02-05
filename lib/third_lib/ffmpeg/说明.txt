@@ -1,0 +1,5 @@
+直接解压从官网上下载的开发包
+https://ffmpeg.zeranoe.com/builds/
+
+另外，include/inttypes.h文件是C99标准定义的，用于统一的跨平台数据定义，vs部分版本不支持，这里单独存放一个
+更新ffmpeg时，这个文件需要保留

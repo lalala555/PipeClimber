@@ -1,0 +1,6214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>SettingDialog</class>
+ <widget class="QDialog" name="SettingDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1630</width>
+    <height>941</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string notr="true"/>
+  </property>
+  <property name="styleSheet">
+   <string notr="true"/>
+  </property>
+  <widget class="QLabel" name="TitleLabel">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1630</width>
+     <height>64</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="BottomLabel">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>886</y>
+     <width>1630</width>
+     <height>55</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QWidget" name="BodyWidget" native="true">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>64</y>
+     <width>1630</width>
+     <height>822</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <widget class="QWidget" name="HeadWidget" native="true">
+    <property name="geometry">
+     <rect>
+      <x>25</x>
+      <y>19</y>
+      <width>1580</width>
+      <height>64</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <widget class="QLabel" name="HeadBackground">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>0</y>
+       <width>1580</width>
+       <height>64</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="OSDSetBtn">
+     <property name="geometry">
+      <rect>
+       <x>15</x>
+       <y>11</y>
+       <width>140</width>
+       <height>42</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>字幕设置</string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="SystemSetBtn">
+     <property name="geometry">
+      <rect>
+       <x>168</x>
+       <y>11</y>
+       <width>140</width>
+       <height>42</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>系统设置</string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="UserSetBtn">
+     <property name="geometry">
+      <rect>
+       <x>320</x>
+       <y>11</y>
+       <width>140</width>
+       <height>42</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>用户账号设置</string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="OtherSetBtn">
+     <property name="geometry">
+      <rect>
+       <x>473</x>
+       <y>11</y>
+       <width>140</width>
+       <height>42</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>其他设置</string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="AdvancedSetBtn">
+     <property name="geometry">
+      <rect>
+       <x>625</x>
+       <y>11</y>
+       <width>140</width>
+       <height>42</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>高级设置</string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QStackedWidget" name="PageWidget">
+    <property name="geometry">
+     <rect>
+      <x>27</x>
+      <y>102</y>
+      <width>1576</width>
+      <height>690</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QScrollBar::handle:horizontal{
+background-color: qlineargradient(spread:pad, x1:1, y1:1, x2:1, y2:0, stop:0 rgba(0, 0, 0, 50), stop:1 rgba(87, 98, 116, 255));
+	border: 1px solid #000000;
+	border-radius: 4px;
+}
+QScrollBar::sub-page:horizontal{
+	background-color: rgba(255,255,255,255);
+}
+QScrollBar::add-page:horizontal{
+	background-color: rgba(255,255,255,255);
+}
+
+QScrollBar:vertical{
+	margin: 0px 0px 0px 0px;
+	width: 12px;
+}
+
+QScrollBar::handle:vertical{
+background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 rgba(0, 0, 0, 50), stop:1 rgba(87, 98, 116, 255));
+	border: 1px solid #000000;
+	border-radius: 4px;
+}
+QScrollBar::sub-page:vertical{
+	background-color: rgba(255,255,255,255);
+}
+QScrollBar::add-page:vertical{
+	background-color: rgba(255,255,255,255);
+}</string>
+    </property>
+    <property name="currentIndex">
+     <number>3</number>
+    </property>
+    <widget class="QWidget" name="page1">
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <widget class="QTabWidget" name="OSDTabWidget">
+      <property name="geometry">
+       <rect>
+        <x>3</x>
+        <y>3</y>
+        <width>1576</width>
+        <height>690</height>
+       </rect>
+      </property>
+      <property name="contextMenuPolicy">
+       <enum>Qt::CustomContextMenu</enum>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="tabPosition">
+       <enum>QTabWidget::North</enum>
+      </property>
+      <property name="tabShape">
+       <enum>QTabWidget::Rounded</enum>
+      </property>
+      <property name="currentIndex">
+       <number>0</number>
+      </property>
+      <property name="elideMode">
+       <enum>Qt::ElideLeft</enum>
+      </property>
+      <property name="usesScrollButtons">
+       <bool>true</bool>
+      </property>
+      <widget class="QWidget" name="ContextTab">
+       <attribute name="title">
+        <string>字幕内容设置</string>
+       </attribute>
+       <widget class="QWidget" name="OSDValueWidget" native="true">
+        <property name="geometry">
+         <rect>
+          <x>0</x>
+          <y>290</y>
+          <width>1574</width>
+          <height>355</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+        <widget class="QLineEdit" name="TestingStaffValue">
+         <property name="geometry">
+          <rect>
+           <x>206</x>
+           <y>190</y>
+           <width>280</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="inputMask">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string notr="true"/>
+         </property>
+         <property name="maxLength">
+          <number>20</number>
+         </property>
+        </widget>
+        <widget class="QLabel" name="TestingDirectionText">
+         <property name="geometry">
+          <rect>
+           <x>504</x>
+           <y>188</y>
+           <width>191</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string>检测方向</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+         </property>
+        </widget>
+        <widget class="QLineEdit" name="StopNoValue">
+         <property name="geometry">
+          <rect>
+           <x>480</x>
+           <y>248</y>
+           <width>80</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="inputMask">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string notr="true"/>
+         </property>
+         <property name="maxLength">
+          <number>20</number>
+         </property>
+        </widget>
+        <widget class="QLabel" name="TaskNameText">
+         <property name="geometry">
+          <rect>
+           <x>60</x>
+           <y>16</y>
+           <width>131</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string>任务名称</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+         </property>
+        </widget>
+        <widget class="QLineEdit" name="LongitudeValue">
+         <property name="geometry">
+          <rect>
+           <x>710</x>
+           <y>72</y>
+           <width>280</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="inputMask">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string notr="true"/>
+         </property>
+         <property name="maxLength">
+          <number>20</number>
+         </property>
+        </widget>
+        <widget class="QLineEdit" name="RemarkValue">
+         <property name="geometry">
+          <rect>
+           <x>710</x>
+           <y>304</y>
+           <width>745</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="inputMask">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string notr="true"/>
+         </property>
+         <property name="maxLength">
+          <number>300</number>
+         </property>
+        </widget>
+        <widget class="QLabel" name="StartNoText">
+         <property name="geometry">
+          <rect>
+           <x>60</x>
+           <y>248</y>
+           <width>131</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string>起始井号</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+         </property>
+        </widget>
+        <widget class="QLabel" name="LongitudeText">
+         <property name="geometry">
+          <rect>
+           <x>564</x>
+           <y>72</y>
+           <width>131</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string>经度</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+         </property>
+        </widget>
+        <widget class="QLabel" name="TaskNumText">
+         <property name="geometry">
+          <rect>
+           <x>560</x>
+           <y>14</y>
+           <width>131</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string>任务编号</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+         </property>
+        </widget>
+        <widget class="QLineEdit" name="PipeDiameterValue">
+         <property name="geometry">
+          <rect>
+           <x>480</x>
+           <y>306</y>
+           <width>80</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="inputMask">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string notr="true"/>
+         </property>
+         <property name="maxLength">
+          <number>20</number>
+         </property>
+        </widget>
+        <widget class="QLabel" name="PipeDiameterText">
+         <property name="geometry">
+          <rect>
+           <x>340</x>
+           <y>306</y>
+           <width>131</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string>管径</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+         </property>
+        </widget>
+        <widget class="QLabel" name="PipeTypeText">
+         <property name="geometry">
+          <rect>
+           <x>564</x>
+           <y>130</y>
+           <width>131</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string>管道类型</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+         </property>
+        </widget>
+        <widget class="QLineEdit" name="TaskNumValue">
+         <property name="geometry">
+          <rect>
+           <x>710</x>
+           <y>14</y>
+           <width>280</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="inputMask">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string notr="true"/>
+         </property>
+         <property name="maxLength">
+          <number>50</number>
+         </property>
+        </widget>
+        <widget class="QLineEdit" name="StartNoValue">
+         <property name="geometry">
+          <rect>
+           <x>206</x>
+           <y>248</y>
+           <width>80</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="inputMask">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string notr="true"/>
+         </property>
+         <property name="maxLength">
+          <number>20</number>
+         </property>
+        </widget>
+        <widget class="QLabel" name="TestCompanyText">
+         <property name="geometry">
+          <rect>
+           <x>60</x>
+           <y>132</y>
+           <width>131</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string>检测单位</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+         </property>
+        </widget>
+        <widget class="QLabel" name="TestingLocationText">
+         <property name="geometry">
+          <rect>
+           <x>60</x>
+           <y>74</y>
+           <width>131</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string>检测地点</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+         </property>
+        </widget>
+        <widget class="QLineEdit" name="TestCompanyValue">
+         <property name="geometry">
+          <rect>
+           <x>206</x>
+           <y>132</y>
+           <width>280</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="inputMask">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string notr="true"/>
+         </property>
+         <property name="maxLength">
+          <number>50</number>
+         </property>
+        </widget>
+        <widget class="QLineEdit" name="PipeLengthValue">
+         <property name="geometry">
+          <rect>
+           <x>710</x>
+           <y>246</y>
+           <width>280</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="inputMask">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string notr="true"/>
+         </property>
+         <property name="maxLength">
+          <number>20</number>
+         </property>
+        </widget>
+        <widget class="QLabel" name="WellDeepText">
+         <property name="geometry">
+          <rect>
+           <x>60</x>
+           <y>306</y>
+           <width>131</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string>沙井深度</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+         </property>
+        </widget>
+        <widget class="QComboBox" name="TestingDirectionValue">
+         <property name="geometry">
+          <rect>
+           <x>710</x>
+           <y>188</y>
+           <width>281</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="editable">
+          <bool>true</bool>
+         </property>
+         <item>
+          <property name="text">
+           <string>顺流</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>逆流</string>
+          </property>
+         </item>
+        </widget>
+        <widget class="QLabel" name="TestingStaffText">
+         <property name="geometry">
+          <rect>
+           <x>60</x>
+           <y>190</y>
+           <width>131</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string>检测人员</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+         </property>
+        </widget>
+        <widget class="QLineEdit" name="WellDeepValue">
+         <property name="geometry">
+          <rect>
+           <x>206</x>
+           <y>306</y>
+           <width>80</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="inputMask">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string notr="true"/>
+         </property>
+         <property name="maxLength">
+          <number>20</number>
+         </property>
+        </widget>
+        <widget class="QLineEdit" name="TestingLocationValue">
+         <property name="geometry">
+          <rect>
+           <x>206</x>
+           <y>74</y>
+           <width>280</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="inputMask">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string notr="true"/>
+         </property>
+         <property name="maxLength">
+          <number>50</number>
+         </property>
+        </widget>
+        <widget class="QLabel" name="PipeLengthText">
+         <property name="geometry">
+          <rect>
+           <x>584</x>
+           <y>246</y>
+           <width>111</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string>管道长度</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+         </property>
+        </widget>
+        <widget class="QLabel" name="RemarkText">
+         <property name="geometry">
+          <rect>
+           <x>604</x>
+           <y>304</y>
+           <width>91</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string>备注</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+         </property>
+        </widget>
+        <widget class="QLineEdit" name="TaskNameValue">
+         <property name="geometry">
+          <rect>
+           <x>206</x>
+           <y>16</y>
+           <width>280</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="inputMask">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string notr="true"/>
+         </property>
+         <property name="maxLength">
+          <number>50</number>
+         </property>
+        </widget>
+        <widget class="QLabel" name="StopNoText">
+         <property name="geometry">
+          <rect>
+           <x>360</x>
+           <y>248</y>
+           <width>111</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string>  结束井号</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+         </property>
+        </widget>
+        <widget class="QLineEdit" name="AltitudeValue">
+         <property name="geometry">
+          <rect>
+           <x>1176</x>
+           <y>246</y>
+           <width>280</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="inputMask">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string notr="true"/>
+         </property>
+         <property name="maxLength">
+          <number>20</number>
+         </property>
+        </widget>
+        <widget class="QLabel" name="AltitudeText">
+         <property name="geometry">
+          <rect>
+           <x>1030</x>
+           <y>246</y>
+           <width>131</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string>海拔</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+         </property>
+        </widget>
+        <widget class="QComboBox" name="PipeMaterialValue">
+         <property name="geometry">
+          <rect>
+           <x>1176</x>
+           <y>130</y>
+           <width>280</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="editable">
+          <bool>true</bool>
+         </property>
+         <item>
+          <property name="text">
+           <string>混凝土管</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>钢筋混凝土管</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>塑料管</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string notr="true">PVC</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>铸铁管</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>钢管</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>聚乙烯塑钢缠绕排水管</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Ⅲ级钢筋混凝土衬胶顶管</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>HDPE塑钢缠绕管</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>HDPE增强缠绕管</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>HDPE双平壁钢塑复合管</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>HDPE双壁缠绕管</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>HDPE增强中空壁缠绕管</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>HDPE双壁波纹管</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>HDPE单壁波纹管</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>钢带增强PE螺旋波纹管</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>PVC-双壁波纹管</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>铠装PE排水管</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>其他</string>
+          </property>
+         </item>
+        </widget>
+        <widget class="QLabel" name="LatitudeText">
+         <property name="geometry">
+          <rect>
+           <x>1030</x>
+           <y>72</y>
+           <width>131</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string>纬度</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+         </property>
+        </widget>
+        <widget class="QLineEdit" name="TestDateValue">
+         <property name="geometry">
+          <rect>
+           <x>1176</x>
+           <y>188</y>
+           <width>280</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="inputMask">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string notr="true"/>
+         </property>
+         <property name="maxLength">
+          <number>20</number>
+         </property>
+        </widget>
+        <widget class="QLineEdit" name="LatitudeValue">
+         <property name="geometry">
+          <rect>
+           <x>1176</x>
+           <y>72</y>
+           <width>280</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="inputMask">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string notr="true"/>
+         </property>
+         <property name="maxLength">
+          <number>20</number>
+         </property>
+        </widget>
+        <widget class="QLabel" name="TestDataText">
+         <property name="geometry">
+          <rect>
+           <x>1030</x>
+           <y>188</y>
+           <width>131</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string>检测日期</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+         </property>
+        </widget>
+        <widget class="QLabel" name="PipeMaterialText">
+         <property name="geometry">
+          <rect>
+           <x>1030</x>
+           <y>130</y>
+           <width>131</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string>管道材料</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+         </property>
+        </widget>
+        <widget class="QPushButton" name="GPSBtn">
+         <property name="geometry">
+          <rect>
+           <x>1176</x>
+           <y>14</y>
+           <width>280</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>启动GPS</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="Point2">
+         <property name="geometry">
+          <rect>
+           <x>490</x>
+           <y>30</y>
+           <width>20</width>
+           <height>20</height>
+          </rect>
+         </property>
+         <property name="font">
+          <font>
+           <family>Microsoft YaHei</family>
+           <weight>50</weight>
+           <bold>false</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string notr="true">*</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+        <widget class="QLabel" name="Point1">
+         <property name="geometry">
+          <rect>
+           <x>490</x>
+           <y>90</y>
+           <width>20</width>
+           <height>20</height>
+          </rect>
+         </property>
+         <property name="font">
+          <font>
+           <family>Microsoft YaHei</family>
+           <weight>50</weight>
+           <bold>false</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string notr="true">*</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+        <widget class="QLabel" name="Point4">
+         <property name="geometry">
+          <rect>
+           <x>490</x>
+           <y>140</y>
+           <width>20</width>
+           <height>20</height>
+          </rect>
+         </property>
+         <property name="font">
+          <font>
+           <family>Microsoft YaHei</family>
+           <weight>50</weight>
+           <bold>false</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string notr="true">*</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+        <widget class="QLabel" name="Point8">
+         <property name="geometry">
+          <rect>
+           <x>490</x>
+           <y>200</y>
+           <width>20</width>
+           <height>20</height>
+          </rect>
+         </property>
+         <property name="font">
+          <font>
+           <family>Microsoft YaHei</family>
+           <weight>50</weight>
+           <bold>false</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string notr="true">*</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+        <widget class="QLabel" name="Point5">
+         <property name="geometry">
+          <rect>
+           <x>290</x>
+           <y>260</y>
+           <width>20</width>
+           <height>20</height>
+          </rect>
+         </property>
+         <property name="font">
+          <font>
+           <family>Microsoft YaHei</family>
+           <weight>50</weight>
+           <bold>false</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string notr="true">*</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+        <widget class="QLabel" name="Point6">
+         <property name="geometry">
+          <rect>
+           <x>560</x>
+           <y>260</y>
+           <width>20</width>
+           <height>20</height>
+          </rect>
+         </property>
+         <property name="font">
+          <font>
+           <family>Microsoft YaHei</family>
+           <weight>50</weight>
+           <bold>false</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string notr="true">*</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+        <widget class="QLabel" name="Point11">
+         <property name="geometry">
+          <rect>
+           <x>995</x>
+           <y>140</y>
+           <width>20</width>
+           <height>20</height>
+          </rect>
+         </property>
+         <property name="font">
+          <font>
+           <family>Microsoft YaHei</family>
+           <weight>50</weight>
+           <bold>false</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string notr="true">*</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+        <widget class="QLabel" name="Point10">
+         <property name="geometry">
+          <rect>
+           <x>1460</x>
+           <y>200</y>
+           <width>20</width>
+           <height>20</height>
+          </rect>
+         </property>
+         <property name="font">
+          <font>
+           <family>Microsoft YaHei</family>
+           <weight>50</weight>
+           <bold>false</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string notr="true">*</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+        <widget class="QLabel" name="Point13">
+         <property name="geometry">
+          <rect>
+           <x>1020</x>
+           <y>260</y>
+           <width>20</width>
+           <height>20</height>
+          </rect>
+         </property>
+         <property name="font">
+          <font>
+           <family>Microsoft YaHei</family>
+           <weight>50</weight>
+           <bold>false</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string notr="true">*</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+        <widget class="QLabel" name="Point7">
+         <property name="geometry">
+          <rect>
+           <x>320</x>
+           <y>315</y>
+           <width>20</width>
+           <height>20</height>
+          </rect>
+         </property>
+         <property name="font">
+          <font>
+           <family>Microsoft YaHei</family>
+           <weight>50</weight>
+           <bold>false</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string notr="true">*</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+        <widget class="QLabel" name="PointLab">
+         <property name="geometry">
+          <rect>
+           <x>1020</x>
+           <y>14</y>
+           <width>141</width>
+           <height>36</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>*字段不能为空!</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+         </property>
+        </widget>
+        <widget class="QLabel" name="Point3">
+         <property name="geometry">
+          <rect>
+           <x>990</x>
+           <y>30</y>
+           <width>20</width>
+           <height>20</height>
+          </rect>
+         </property>
+         <property name="font">
+          <font>
+           <family>Microsoft YaHei</family>
+           <weight>50</weight>
+           <bold>false</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string notr="true">*</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+        <widget class="QLabel" name="Point9">
+         <property name="geometry">
+          <rect>
+           <x>995</x>
+           <y>200</y>
+           <width>20</width>
+           <height>20</height>
+          </rect>
+         </property>
+         <property name="font">
+          <font>
+           <family>Microsoft YaHei</family>
+           <weight>50</weight>
+           <bold>false</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string notr="true">*</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+        <widget class="QLabel" name="Point12">
+         <property name="geometry">
+          <rect>
+           <x>1460</x>
+           <y>140</y>
+           <width>20</width>
+           <height>20</height>
+          </rect>
+         </property>
+         <property name="font">
+          <font>
+           <family>Microsoft YaHei</family>
+           <weight>50</weight>
+           <bold>false</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string notr="true">*</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+        <widget class="QComboBox" name="PipeTypeValue">
+         <property name="geometry">
+          <rect>
+           <x>710</x>
+           <y>130</y>
+           <width>280</width>
+           <height>37</height>
+          </rect>
+         </property>
+         <property name="editable">
+          <bool>true</bool>
+         </property>
+         <item>
+          <property name="text">
+           <string>雨水</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>污水</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>雨污</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>供水</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>油管</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>其他</string>
+          </property>
+         </item>
+        </widget>
+        <widget class="QLabel" name="unit1">
+         <property name="geometry">
+          <rect>
+           <x>288</x>
+           <y>315</y>
+           <width>31</width>
+           <height>20</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string/>
+         </property>
+        </widget>
+        <widget class="QLabel" name="unit1_2">
+         <property name="geometry">
+          <rect>
+           <x>560</x>
+           <y>315</y>
+           <width>31</width>
+           <height>20</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string/>
+         </property>
+        </widget>
+        <widget class="QLabel" name="unit1_3">
+         <property name="geometry">
+          <rect>
+           <x>990</x>
+           <y>255</y>
+           <width>31</width>
+           <height>20</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string/>
+         </property>
+        </widget>
+       </widget>
+       <widget class="Line" name="line_8">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>8</y>
+          <width>1540</width>
+          <height>2</height>
+         </rect>
+        </property>
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+       </widget>
+       <widget class="QTableWidget" name="OSDTableWidget">
+        <property name="geometry">
+         <rect>
+          <x>16</x>
+          <y>70</y>
+          <width>1544</width>
+          <height>210</height>
+         </rect>
+        </property>
+        <property name="editTriggers">
+         <set>QAbstractItemView::NoEditTriggers</set>
+        </property>
+        <property name="selectionBehavior">
+         <enum>QAbstractItemView::SelectRows</enum>
+        </property>
+        <property name="textElideMode">
+         <enum>Qt::ElideLeft</enum>
+        </property>
+        <property name="showGrid">
+         <bool>false</bool>
+        </property>
+        <attribute name="verticalHeaderVisible">
+         <bool>false</bool>
+        </attribute>
+        <column>
+         <property name="text">
+          <string>序号</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>检测地点</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>任务名称</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>任务编号</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>检测单位</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>起始井号</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>结束井号</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>沙井深度</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>检测人员</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>检测方向</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>检测日期</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>管道类型</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>管道材料</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>管道长度</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>管径</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>经度</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>纬度</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>海拔</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>备注</string>
+         </property>
+        </column>
+       </widget>
+       <widget class="QWidget" name="TableBtnWidget" native="true">
+        <property name="geometry">
+         <rect>
+          <x>30</x>
+          <y>20</y>
+          <width>1500</width>
+          <height>34</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+        <widget class="QPushButton" name="OSDExportBtn">
+         <property name="geometry">
+          <rect>
+           <x>1350</x>
+           <y>0</y>
+           <width>150</width>
+           <height>32</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string>导出表格</string>
+         </property>
+        </widget>
+        <widget class="QPushButton" name="OSDFirstBtn">
+         <property name="geometry">
+          <rect>
+           <x>0</x>
+           <y>0</y>
+           <width>100</width>
+           <height>32</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string>首行</string>
+         </property>
+        </widget>
+        <widget class="QPushButton" name="OSDPreBtn">
+         <property name="geometry">
+          <rect>
+           <x>120</x>
+           <y>0</y>
+           <width>100</width>
+           <height>32</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string>上一行</string>
+         </property>
+        </widget>
+        <widget class="QPushButton" name="OSDAddBtn">
+         <property name="geometry">
+          <rect>
+           <x>1110</x>
+           <y>0</y>
+           <width>100</width>
+           <height>32</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string>添加</string>
+         </property>
+        </widget>
+        <widget class="QPushButton" name="OSDDeleteBtn">
+         <property name="geometry">
+          <rect>
+           <x>1230</x>
+           <y>0</y>
+           <width>100</width>
+           <height>32</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string>删除</string>
+         </property>
+        </widget>
+        <widget class="QPushButton" name="OSDNextBtn">
+         <property name="geometry">
+          <rect>
+           <x>240</x>
+           <y>0</y>
+           <width>100</width>
+           <height>32</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string>下一行</string>
+         </property>
+        </widget>
+        <widget class="QPushButton" name="OSDLastBtn">
+         <property name="geometry">
+          <rect>
+           <x>360</x>
+           <y>0</y>
+           <width>100</width>
+           <height>32</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true"/>
+         </property>
+         <property name="text">
+          <string>尾行</string>
+         </property>
+        </widget>
+       </widget>
+       <widget class="QLabel" name="SelectedLab1">
+        <property name="geometry">
+         <rect>
+          <x>30</x>
+          <y>0</y>
+          <width>140</width>
+          <height>8</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">border-image: url(:/ImageResources/setting/set-leftinpu-listbgt2.png);</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QWidget" name="PositionTab">
+       <attribute name="title">
+        <string>字幕位置设置</string>
+       </attribute>
+       <widget class="QLabel" name="OSDLabel">
+        <property name="geometry">
+         <rect>
+          <x>60</x>
+          <y>20</y>
+          <width>181</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string>字幕标签</string>
+        </property>
+       </widget>
+       <widget class="Line" name="line">
+        <property name="geometry">
+         <rect>
+          <x>30</x>
+          <y>45</y>
+          <width>321</width>
+          <height>2</height>
+         </rect>
+        </property>
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+       </widget>
+       <widget class="QListWidget" name="OSDListWidget">
+        <property name="geometry">
+         <rect>
+          <x>30</x>
+          <y>50</y>
+          <width>321</width>
+          <height>571</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+        <property name="horizontalScrollBarPolicy">
+         <enum>Qt::ScrollBarAlwaysOff</enum>
+        </property>
+       </widget>
+       <widget class="Line" name="line_9">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>8</y>
+          <width>1540</width>
+          <height>2</height>
+         </rect>
+        </property>
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="OSDTailBtn">
+        <property name="geometry">
+         <rect>
+          <x>1380</x>
+          <y>300</y>
+          <width>154</width>
+          <height>56</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>片尾字幕</string>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="OSDBodyBtn">
+        <property name="geometry">
+         <rect>
+          <x>1380</x>
+          <y>210</y>
+          <width>154</width>
+          <height>56</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>片中字幕</string>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="OSDHeadBtn">
+        <property name="geometry">
+         <rect>
+          <x>1380</x>
+          <y>120</y>
+          <width>154</width>
+          <height>56</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>片头字幕</string>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QLabel" name="SelectedLab2">
+        <property name="geometry">
+         <rect>
+          <x>232</x>
+          <y>0</y>
+          <width>140</width>
+          <height>8</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">border-image: url(:/ImageResources/setting/set-leftinpu-listbgt2.png);</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+       <widget class="QLabel" name="OSDSetLabel">
+        <property name="geometry">
+         <rect>
+          <x>420</x>
+          <y>27</y>
+          <width>101</width>
+          <height>21</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>  样式设置:</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="OSDColorBtn">
+        <property name="geometry">
+         <rect>
+          <x>1240</x>
+          <y>26</y>
+          <width>101</width>
+          <height>22</height>
+         </rect>
+        </property>
+        <property name="focusPolicy">
+         <enum>Qt::NoFocus</enum>
+        </property>
+        <property name="layoutDirection">
+         <enum>Qt::LeftToRight</enum>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string>自定义颜色</string>
+        </property>
+        <property name="flat">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QLabel" name="ColorLabel">
+        <property name="geometry">
+         <rect>
+          <x>1000</x>
+          <y>27</y>
+          <width>81</width>
+          <height>21</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>颜色</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+       <widget class="QComboBox" name="FontSizeCBox">
+        <property name="geometry">
+         <rect>
+          <x>640</x>
+          <y>20</y>
+          <width>100</width>
+          <height>36</height>
+         </rect>
+        </property>
+        <property name="currentIndex">
+         <number>0</number>
+        </property>
+        <item>
+         <property name="text">
+          <string notr="true">14</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string notr="true">16</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string notr="true">18</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string notr="true">20</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string notr="true">22</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string notr="true">24</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string notr="true">26</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string notr="true">28</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string notr="true">30</string>
+         </property>
+        </item>
+       </widget>
+       <widget class="QLabel" name="FontsLabel">
+        <property name="geometry">
+         <rect>
+          <x>750</x>
+          <y>27</y>
+          <width>81</width>
+          <height>21</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>字体</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="FontSizeLabel">
+        <property name="geometry">
+         <rect>
+          <x>550</x>
+          <y>27</y>
+          <width>81</width>
+          <height>21</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>字体大小</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+       <widget class="QWidget" name="OSDPositionWidget" native="true">
+        <property name="geometry">
+         <rect>
+          <x>390</x>
+          <y>65</y>
+          <width>960</width>
+          <height>540</height>
+         </rect>
+        </property>
+        <widget class="QLabel" name="TaskNameOSD">
+         <property name="geometry">
+          <rect>
+           <x>50</x>
+           <y>30</y>
+           <width>271</width>
+           <height>40</height>
+          </rect>
+         </property>
+         <property name="font">
+          <font>
+           <family>Microsoft YaHei</family>
+           <weight>50</weight>
+           <bold>false</bold>
+          </font>
+         </property>
+         <property name="text">
+          <string>任务名称:</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="TestingLocationOSD">
+         <property name="geometry">
+          <rect>
+           <x>50</x>
+           <y>440</y>
+           <width>291</width>
+           <height>40</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>检测地点:</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="TaskNumOSD">
+         <property name="geometry">
+          <rect>
+           <x>50</x>
+           <y>390</y>
+           <width>171</width>
+           <height>40</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>任务编号:</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="TestCompanyOSD">
+         <property name="geometry">
+          <rect>
+           <x>50</x>
+           <y>80</y>
+           <width>261</width>
+           <height>40</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>检测单位:</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="StartNoOSD">
+         <property name="geometry">
+          <rect>
+           <x>360</x>
+           <y>40</y>
+           <width>151</width>
+           <height>40</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>起始井号:</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="StopNoOSD">
+         <property name="geometry">
+          <rect>
+           <x>360</x>
+           <y>90</y>
+           <width>151</width>
+           <height>40</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>结束井号:</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="TestingStaffOSD">
+         <property name="geometry">
+          <rect>
+           <x>50</x>
+           <y>340</y>
+           <width>161</width>
+           <height>40</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>检测人员:</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="WellDeepOSD">
+         <property name="geometry">
+          <rect>
+           <x>360</x>
+           <y>340</y>
+           <width>231</width>
+           <height>40</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>沙井深度:</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="TestingDirectionOSD">
+         <property name="geometry">
+          <rect>
+           <x>360</x>
+           <y>390</y>
+           <width>221</width>
+           <height>40</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>检测方向:</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="TestDateOSD">
+         <property name="geometry">
+          <rect>
+           <x>360</x>
+           <y>440</y>
+           <width>221</width>
+           <height>40</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>检测日期:</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="PipeTypeOSD">
+         <property name="geometry">
+          <rect>
+           <x>610</x>
+           <y>40</y>
+           <width>171</width>
+           <height>40</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>管道类型:</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="PipeMaterialOSD">
+         <property name="geometry">
+          <rect>
+           <x>610</x>
+           <y>90</y>
+           <width>191</width>
+           <height>40</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>管道材料:</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="PipeLengthOSD">
+         <property name="geometry">
+          <rect>
+           <x>610</x>
+           <y>350</y>
+           <width>131</width>
+           <height>40</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>管道长度:</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="PipeDiameterOSD">
+         <property name="geometry">
+          <rect>
+           <x>610</x>
+           <y>430</y>
+           <width>101</width>
+           <height>40</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>管径:</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="LongitudeOSD">
+         <property name="geometry">
+          <rect>
+           <x>820</x>
+           <y>160</y>
+           <width>101</width>
+           <height>40</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>经度:</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="LatitudeValueOSD">
+         <property name="geometry">
+          <rect>
+           <x>820</x>
+           <y>210</y>
+           <width>101</width>
+           <height>40</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>纬度:</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="AltitudeOSD">
+         <property name="geometry">
+          <rect>
+           <x>820</x>
+           <y>260</y>
+           <width>101</width>
+           <height>40</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>海拔:</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="DistanceOSD">
+         <property name="geometry">
+          <rect>
+           <x>820</x>
+           <y>320</y>
+           <width>101</width>
+           <height>40</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>距离:</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="SpeedOSD">
+         <property name="geometry">
+          <rect>
+           <x>820</x>
+           <y>370</y>
+           <width>101</width>
+           <height>40</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>速度:</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="SlopeOSD">
+         <property name="geometry">
+          <rect>
+           <x>820</x>
+           <y>470</y>
+           <width>101</width>
+           <height>40</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>坡度:</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="ZoomOSD">
+         <property name="geometry">
+          <rect>
+           <x>820</x>
+           <y>420</y>
+           <width>101</width>
+           <height>40</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>倍数:</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="TimeOSD">
+         <property name="geometry">
+          <rect>
+           <x>820</x>
+           <y>40</y>
+           <width>101</width>
+           <height>40</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>时间:</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="RemarkOSD">
+         <property name="geometry">
+          <rect>
+           <x>50</x>
+           <y>490</y>
+           <width>701</width>
+           <height>40</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>备注:</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="TitleOSD">
+         <property name="geometry">
+          <rect>
+           <x>50</x>
+           <y>130</y>
+           <width>121</width>
+           <height>40</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>标题</string>
+         </property>
+        </widget>
+        <zorder>TestingStaffOSD</zorder>
+        <zorder>PipeLengthOSD</zorder>
+        <zorder>SlopeOSD</zorder>
+        <zorder>WellDeepOSD</zorder>
+        <zorder>LongitudeOSD</zorder>
+        <zorder>DistanceOSD</zorder>
+        <zorder>PipeDiameterOSD</zorder>
+        <zorder>TestDateOSD</zorder>
+        <zorder>AltitudeOSD</zorder>
+        <zorder>RemarkOSD</zorder>
+        <zorder>TestingLocationOSD</zorder>
+        <zorder>LatitudeValueOSD</zorder>
+        <zorder>StopNoOSD</zorder>
+        <zorder>ZoomOSD</zorder>
+        <zorder>TestingDirectionOSD</zorder>
+        <zorder>TaskNumOSD</zorder>
+        <zorder>StartNoOSD</zorder>
+        <zorder>TaskNameOSD</zorder>
+        <zorder>TimeOSD</zorder>
+        <zorder>SpeedOSD</zorder>
+        <zorder>TestCompanyOSD</zorder>
+        <zorder>PipeTypeOSD</zorder>
+        <zorder>PipeMaterialOSD</zorder>
+        <zorder>TitleOSD</zorder>
+       </widget>
+       <widget class="QComboBox" name="FontColorCBox">
+        <property name="geometry">
+         <rect>
+          <x>1090</x>
+          <y>20</y>
+          <width>100</width>
+          <height>36</height>
+         </rect>
+        </property>
+        <item>
+         <property name="text">
+          <string>其他</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>白色</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>黑色</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>红色</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>绿色</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>蓝色</string>
+         </property>
+        </item>
+       </widget>
+       <widget class="QLabel" name="ColorShow">
+        <property name="geometry">
+         <rect>
+          <x>1210</x>
+          <y>25</y>
+          <width>26</width>
+          <height>26</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+       <widget class="QComboBox" name="FontsCBox">
+        <property name="geometry">
+         <rect>
+          <x>840</x>
+          <y>20</y>
+          <width>150</width>
+          <height>36</height>
+         </rect>
+        </property>
+        <item>
+         <property name="text">
+          <string>微软雅黑</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>宋体</string>
+         </property>
+        </item>
+       </widget>
+      </widget>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="page2">
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <widget class="QTabWidget" name="SystemTabWidget">
+      <property name="geometry">
+       <rect>
+        <x>3</x>
+        <y>3</y>
+        <width>1576</width>
+        <height>690</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="currentIndex">
+       <number>0</number>
+      </property>
+      <widget class="QWidget" name="SysyemTab">
+       <attribute name="title">
+        <string>系统设置</string>
+       </attribute>
+       <widget class="QLabel" name="ControllerLabel">
+        <property name="geometry">
+         <rect>
+          <x>30</x>
+          <y>49</y>
+          <width>120</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>控制器型号</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="CableCarLebel">
+        <property name="geometry">
+         <rect>
+          <x>30</x>
+          <y>109</y>
+          <width>120</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>收线车型号</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="CarLabel">
+        <property name="geometry">
+         <rect>
+          <x>30</x>
+          <y>169</y>
+          <width>120</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>机器人型号</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="SoftwareLabel">
+        <property name="geometry">
+         <rect>
+          <x>1009</x>
+          <y>289</y>
+          <width>171</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>收线车版本号</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="SpeedLabel">
+        <property name="geometry">
+         <rect>
+          <x>389</x>
+          <y>169</y>
+          <width>251</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>速度单位</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="LanguageLabel">
+        <property name="geometry">
+         <rect>
+          <x>459</x>
+          <y>49</y>
+          <width>181</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>语言选择</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="PtzSetLabel">
+        <property name="geometry">
+         <rect>
+          <x>520</x>
+          <y>349</y>
+          <width>120</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>云台设置</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="DistanceLabel">
+        <property name="geometry">
+         <rect>
+          <x>459</x>
+          <y>109</y>
+          <width>181</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>计米单位</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="TestStandardLabel">
+        <property name="geometry">
+         <rect>
+          <x>469</x>
+          <y>229</y>
+          <width>171</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>检测标准</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="TimeSetLabel">
+        <property name="geometry">
+         <rect>
+          <x>520</x>
+          <y>289</y>
+          <width>120</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>时间设置</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+       <widget class="QComboBox" name="ControllerCBox">
+        <property name="enabled">
+         <bool>true</bool>
+        </property>
+        <property name="geometry">
+         <rect>
+          <x>177</x>
+          <y>40</y>
+          <width>174</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="currentText">
+         <string notr="true"/>
+        </property>
+       </widget>
+       <widget class="QComboBox" name="CableCarCBox">
+        <property name="enabled">
+         <bool>true</bool>
+        </property>
+        <property name="geometry">
+         <rect>
+          <x>177</x>
+          <y>100</y>
+          <width>174</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="currentText">
+         <string notr="true"/>
+        </property>
+       </widget>
+       <widget class="QComboBox" name="CarCBox">
+        <property name="enabled">
+         <bool>true</bool>
+        </property>
+        <property name="geometry">
+         <rect>
+          <x>177</x>
+          <y>160</y>
+          <width>174</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="currentText">
+         <string notr="true"/>
+        </property>
+       </widget>
+       <widget class="QComboBox" name="LanguageCBox">
+        <property name="enabled">
+         <bool>true</bool>
+        </property>
+        <property name="geometry">
+         <rect>
+          <x>670</x>
+          <y>40</y>
+          <width>174</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="currentText">
+         <string notr="true">简体中文</string>
+        </property>
+        <item>
+         <property name="text">
+          <string notr="true">简体中文</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>1</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>English</string>
+         </property>
+        </item>
+       </widget>
+       <widget class="QComboBox" name="DistanceCBox">
+        <property name="enabled">
+         <bool>true</bool>
+        </property>
+        <property name="geometry">
+         <rect>
+          <x>670</x>
+          <y>100</y>
+          <width>174</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="currentText">
+         <string>米</string>
+        </property>
+        <item>
+         <property name="text">
+          <string>米</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>英尺</string>
+         </property>
+        </item>
+       </widget>
+       <widget class="QComboBox" name="SpeedCBox">
+        <property name="enabled">
+         <bool>true</bool>
+        </property>
+        <property name="geometry">
+         <rect>
+          <x>670</x>
+          <y>160</y>
+          <width>174</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="currentText">
+         <string>秒</string>
+        </property>
+        <item>
+         <property name="text">
+          <string>秒</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>分</string>
+         </property>
+        </item>
+       </widget>
+       <widget class="QComboBox" name="TestStandardCBox">
+        <property name="enabled">
+         <bool>true</bool>
+        </property>
+        <property name="geometry">
+         <rect>
+          <x>670</x>
+          <y>220</y>
+          <width>174</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <item>
+         <property name="text">
+          <string>STANDARD CODE</string>
+         </property>
+        </item>
+       </widget>
+       <widget class="QCheckBox" name="TimeCBox">
+        <property name="geometry">
+         <rect>
+          <x>670</x>
+          <y>285</y>
+          <width>174</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>互联网自动校准</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="GetDeviceBtn">
+        <property name="geometry">
+         <rect>
+          <x>40</x>
+          <y>230</y>
+          <width>313</width>
+          <height>56</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>自动获取型号</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="CheckUpdateBtn">
+        <property name="enabled">
+         <bool>true</bool>
+        </property>
+        <property name="geometry">
+         <rect>
+          <x>1130</x>
+          <y>400</y>
+          <width>313</width>
+          <height>56</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>检查升级</string>
+        </property>
+        <property name="autoDefault">
+         <bool>true</bool>
+        </property>
+        <property name="default">
+         <bool>false</bool>
+        </property>
+        <property name="flat">
+         <bool>false</bool>
+        </property>
+       </widget>
+       <widget class="Line" name="line_10">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>8</y>
+          <width>1540</width>
+          <height>2</height>
+         </rect>
+        </property>
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+       </widget>
+       <widget class="QCheckBox" name="PtzSpeedCBox">
+        <property name="geometry">
+         <rect>
+          <x>660</x>
+          <y>340</y>
+          <width>300</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>开启镜头变倍自适应旋转速度</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="SelectedLab3">
+        <property name="geometry">
+         <rect>
+          <x>30</x>
+          <y>0</y>
+          <width>140</width>
+          <height>8</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">border-image: url(:/ImageResources/setting/set-leftinpu-listbgt2.png);</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+       <widget class="QLabel" name="JoystickSetLabel">
+        <property name="geometry">
+         <rect>
+          <x>449</x>
+          <y>420</y>
+          <width>191</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string> 遥控器设置</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+       <widget class="QComboBox" name="JoystickCBox">
+        <property name="enabled">
+         <bool>true</bool>
+        </property>
+        <property name="geometry">
+         <rect>
+          <x>670</x>
+          <y>410</y>
+          <width>241</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <item>
+         <property name="text">
+          <string>无</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>7133C控制器手柄</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>无线游戏手柄</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>遥控盒</string>
+         </property>
+        </item>
+       </widget>
+       <widget class="QPushButton" name="JoystickBtn">
+        <property name="geometry">
+         <rect>
+          <x>920</x>
+          <y>410</y>
+          <width>150</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>手柄配置</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="CablecarVerLab">
+        <property name="geometry">
+         <rect>
+          <x>1040</x>
+          <y>49</y>
+          <width>141</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>   软件版本号</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="CartopVerLab">
+        <property name="geometry">
+         <rect>
+          <x>1040</x>
+          <y>109</y>
+          <width>141</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>上舱版本号</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="CarlowVerLab">
+        <property name="geometry">
+         <rect>
+          <x>1040</x>
+          <y>169</y>
+          <width>141</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string> 下舱版本号</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="PtzVerLab">
+        <property name="geometry">
+         <rect>
+          <x>1040</x>
+          <y>229</y>
+          <width>141</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>   云台版本号</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="SoftwareLEdit">
+        <property name="enabled">
+         <bool>false</bool>
+        </property>
+        <property name="geometry">
+         <rect>
+          <x>1210</x>
+          <y>40</y>
+          <width>240</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="inputMask">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string notr="true"/>
+        </property>
+        <property name="readOnly">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="CablecarVer">
+        <property name="enabled">
+         <bool>false</bool>
+        </property>
+        <property name="geometry">
+         <rect>
+          <x>1210</x>
+          <y>280</y>
+          <width>240</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="inputMask">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string notr="true"/>
+        </property>
+        <property name="readOnly">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="CarTopVer">
+        <property name="enabled">
+         <bool>false</bool>
+        </property>
+        <property name="geometry">
+         <rect>
+          <x>1210</x>
+          <y>100</y>
+          <width>240</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="inputMask">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string notr="true"/>
+        </property>
+        <property name="readOnly">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="CarLowVer">
+        <property name="enabled">
+         <bool>false</bool>
+        </property>
+        <property name="geometry">
+         <rect>
+          <x>1210</x>
+          <y>160</y>
+          <width>240</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="inputMask">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string notr="true"/>
+        </property>
+        <property name="readOnly">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="PtzVer">
+        <property name="enabled">
+         <bool>false</bool>
+        </property>
+        <property name="geometry">
+         <rect>
+          <x>1210</x>
+          <y>220</y>
+          <width>240</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="inputMask">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string notr="true"/>
+        </property>
+        <property name="readOnly">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QComboBox" name="ThemeCBox">
+        <property name="enabled">
+         <bool>true</bool>
+        </property>
+        <property name="geometry">
+         <rect>
+          <x>180</x>
+          <y>410</y>
+          <width>174</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="currentText">
+         <string>浅色版</string>
+        </property>
+        <item>
+         <property name="text">
+          <string>浅色版</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>深色版</string>
+         </property>
+        </item>
+       </widget>
+       <widget class="QLabel" name="ThemeLab">
+        <property name="geometry">
+         <rect>
+          <x>30</x>
+          <y>419</y>
+          <width>120</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>主题</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QWidget" name="FileTab">
+       <attribute name="title">
+        <string>文件设置</string>
+       </attribute>
+       <widget class="QLabel" name="ImageFmtLabel">
+        <property name="geometry">
+         <rect>
+          <x>50</x>
+          <y>109</y>
+          <width>120</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>图片格式</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="FilePathLabel">
+        <property name="geometry">
+         <rect>
+          <x>49</x>
+          <y>40</y>
+          <width>120</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>存储路径</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="VideoFmtLabel">
+        <property name="geometry">
+         <rect>
+          <x>50</x>
+          <y>178</y>
+          <width>120</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>视频格式</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="NamingLabel">
+        <property name="geometry">
+         <rect>
+          <x>50</x>
+          <y>248</y>
+          <width>120</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>命名规则</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+       <widget class="Line" name="line_11">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>8</y>
+          <width>1540</width>
+          <height>2</height>
+         </rect>
+        </property>
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="FilePathBtn">
+        <property name="geometry">
+         <rect>
+          <x>940</x>
+          <y>30</y>
+          <width>100</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>更改</string>
+        </property>
+       </widget>
+       <widget class="QCheckBox" name="TestdirectionCBox">
+        <property name="geometry">
+         <rect>
+          <x>450</x>
+          <y>350</y>
+          <width>190</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>检测方向</string>
+        </property>
+       </widget>
+       <widget class="QCheckBox" name="PipematerialCBox">
+        <property name="geometry">
+         <rect>
+          <x>870</x>
+          <y>350</y>
+          <width>190</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>管材</string>
+        </property>
+       </widget>
+       <widget class="QCheckBox" name="StartNoBox">
+        <property name="geometry">
+         <rect>
+          <x>660</x>
+          <y>280</y>
+          <width>190</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>起始井号</string>
+        </property>
+       </widget>
+       <widget class="QCheckBox" name="PipediameterCBox">
+        <property name="geometry">
+         <rect>
+          <x>870</x>
+          <y>280</y>
+          <width>190</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>管径</string>
+        </property>
+       </widget>
+       <widget class="QCheckBox" name="AviCBox">
+        <property name="geometry">
+         <rect>
+          <x>400</x>
+          <y>170</y>
+          <width>100</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string notr="true">AVI</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="FilePathLEdit">
+        <property name="geometry">
+         <rect>
+          <x>210</x>
+          <y>30</y>
+          <width>701</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="focusPolicy">
+         <enum>Qt::NoFocus</enum>
+        </property>
+        <property name="inputMask">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string notr="true"/>
+        </property>
+        <property name="readOnly">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QCheckBox" name="PipeTypeCBox">
+        <property name="geometry">
+         <rect>
+          <x>660</x>
+          <y>350</y>
+          <width>190</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>管道类型</string>
+        </property>
+       </widget>
+       <widget class="QCheckBox" name="TestPositionBox">
+        <property name="geometry">
+         <rect>
+          <x>240</x>
+          <y>350</y>
+          <width>190</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>检测地点</string>
+        </property>
+       </widget>
+       <widget class="QCheckBox" name="JpgCBox">
+        <property name="geometry">
+         <rect>
+          <x>240</x>
+          <y>100</y>
+          <width>100</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string notr="true">JPG</string>
+        </property>
+       </widget>
+       <widget class="QCheckBox" name="TasknameCBox">
+        <property name="enabled">
+         <bool>true</bool>
+        </property>
+        <property name="geometry">
+         <rect>
+          <x>240</x>
+          <y>280</y>
+          <width>190</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>任务名称</string>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+        <property name="checked">
+         <bool>false</bool>
+        </property>
+       </widget>
+       <widget class="QCheckBox" name="Mp4CBox">
+        <property name="geometry">
+         <rect>
+          <x>240</x>
+          <y>170</y>
+          <width>100</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string notr="true">MP4</string>
+        </property>
+       </widget>
+       <widget class="QCheckBox" name="PngCBox">
+        <property name="geometry">
+         <rect>
+          <x>400</x>
+          <y>100</y>
+          <width>100</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string notr="true">PNG</string>
+        </property>
+       </widget>
+       <widget class="QCheckBox" name="TaskNumCBox">
+        <property name="geometry">
+         <rect>
+          <x>450</x>
+          <y>280</y>
+          <width>190</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>任务编号</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="NamingTip">
+        <property name="geometry">
+         <rect>
+          <x>230</x>
+          <y>240</y>
+          <width>571</width>
+          <height>31</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>示例:</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="SelectedLab4">
+        <property name="geometry">
+         <rect>
+          <x>230</x>
+          <y>0</y>
+          <width>140</width>
+          <height>8</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">border-image: url(:/ImageResources/setting/set-leftinpu-listbgt2.png);</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+      </widget>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="page3">
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <widget class="QLabel" name="AccountLabel">
+      <property name="geometry">
+       <rect>
+        <x>75</x>
+        <y>10</y>
+        <width>141</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string>账号设置</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="UserIcon">
+      <property name="geometry">
+       <rect>
+        <x>200</x>
+        <y>120</y>
+        <width>50</width>
+        <height>50</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">border-image: url(:/ImageResources/setting/Avatar.png);</string>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+     <widget class="QLabel" name="PhoneIcon">
+      <property name="geometry">
+       <rect>
+        <x>200</x>
+        <y>200</y>
+        <width>50</width>
+        <height>50</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">border-image: url(:/ImageResources/setting/set-usericon1.png);</string>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+     <widget class="QLabel" name="PwdIcon">
+      <property name="geometry">
+       <rect>
+        <x>200</x>
+        <y>360</y>
+        <width>50</width>
+        <height>50</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">border-image: url(:/ImageResources/setting/set-usericon3.png);</string>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+     <widget class="QLabel" name="EmailIcon">
+      <property name="geometry">
+       <rect>
+        <x>200</x>
+        <y>280</y>
+        <width>50</width>
+        <height>50</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">border-image: url(:/ImageResources/setting/set-usericon2.png);</string>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+     <widget class="QLabel" name="AddressIcon">
+      <property name="geometry">
+       <rect>
+        <x>200</x>
+        <y>520</y>
+        <width>50</width>
+        <height>50</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">border-image: url(:/ImageResources/setting/set-usericon5.png);</string>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+     <widget class="QLabel" name="CompanyIcon">
+      <property name="geometry">
+       <rect>
+        <x>200</x>
+        <y>440</y>
+        <width>50</width>
+        <height>50</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">border-image: url(:/ImageResources/setting/set-usericon4.png);</string>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+     <widget class="QLabel" name="UserLabel">
+      <property name="geometry">
+       <rect>
+        <x>280</x>
+        <y>120</y>
+        <width>200</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>用户名</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="PhoneLabel">
+      <property name="geometry">
+       <rect>
+        <x>280</x>
+        <y>200</y>
+        <width>200</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>手机号</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="EmailLabel">
+      <property name="geometry">
+       <rect>
+        <x>280</x>
+        <y>280</y>
+        <width>200</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>电子邮箱</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="PwdLabel">
+      <property name="geometry">
+       <rect>
+        <x>280</x>
+        <y>360</y>
+        <width>200</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>修改密码</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="CompanyLabel">
+      <property name="geometry">
+       <rect>
+        <x>280</x>
+        <y>440</y>
+        <width>200</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>所属企业</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="AddressLabel">
+      <property name="geometry">
+       <rect>
+        <x>280</x>
+        <y>520</y>
+        <width>200</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>所属地区</string>
+      </property>
+     </widget>
+     <widget class="Line" name="line_2">
+      <property name="geometry">
+       <rect>
+        <x>200</x>
+        <y>180</y>
+        <width>500</width>
+        <height>3</height>
+       </rect>
+      </property>
+      <property name="orientation">
+       <enum>Qt::Horizontal</enum>
+      </property>
+     </widget>
+     <widget class="Line" name="line_3">
+      <property name="geometry">
+       <rect>
+        <x>200</x>
+        <y>260</y>
+        <width>500</width>
+        <height>3</height>
+       </rect>
+      </property>
+      <property name="orientation">
+       <enum>Qt::Horizontal</enum>
+      </property>
+     </widget>
+     <widget class="Line" name="line_4">
+      <property name="geometry">
+       <rect>
+        <x>200</x>
+        <y>340</y>
+        <width>500</width>
+        <height>3</height>
+       </rect>
+      </property>
+      <property name="orientation">
+       <enum>Qt::Horizontal</enum>
+      </property>
+     </widget>
+     <widget class="Line" name="line_5">
+      <property name="geometry">
+       <rect>
+        <x>200</x>
+        <y>420</y>
+        <width>500</width>
+        <height>3</height>
+       </rect>
+      </property>
+      <property name="orientation">
+       <enum>Qt::Horizontal</enum>
+      </property>
+     </widget>
+     <widget class="Line" name="line_6">
+      <property name="geometry">
+       <rect>
+        <x>200</x>
+        <y>500</y>
+        <width>500</width>
+        <height>3</height>
+       </rect>
+      </property>
+      <property name="orientation">
+       <enum>Qt::Horizontal</enum>
+      </property>
+     </widget>
+     <widget class="Line" name="line_7">
+      <property name="geometry">
+       <rect>
+        <x>200</x>
+        <y>580</y>
+        <width>500</width>
+        <height>3</height>
+       </rect>
+      </property>
+      <property name="orientation">
+       <enum>Qt::Horizontal</enum>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="UserLEdit">
+      <property name="geometry">
+       <rect>
+        <x>280</x>
+        <y>145</y>
+        <width>300</width>
+        <height>25</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">border: none;
+background-color: rgba(255, 255, 255, 0);</string>
+      </property>
+      <property name="inputMask">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string notr="true"/>
+      </property>
+      <property name="readOnly">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="PhoneLEdit">
+      <property name="geometry">
+       <rect>
+        <x>280</x>
+        <y>225</y>
+        <width>300</width>
+        <height>25</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">border: none;
+background-color: rgba(255, 255, 255, 0);</string>
+      </property>
+      <property name="inputMask">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string notr="true"/>
+      </property>
+      <property name="readOnly">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="EmailLEdit">
+      <property name="geometry">
+       <rect>
+        <x>280</x>
+        <y>305</y>
+        <width>300</width>
+        <height>25</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">border: none;
+background-color: rgba(255, 255, 255, 0);</string>
+      </property>
+      <property name="inputMask">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string notr="true"/>
+      </property>
+      <property name="readOnly">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="PwdLEdit">
+      <property name="geometry">
+       <rect>
+        <x>280</x>
+        <y>385</y>
+        <width>300</width>
+        <height>25</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">border: none;
+background-color: rgba(255, 255, 255, 0);</string>
+      </property>
+      <property name="inputMask">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string notr="true"/>
+      </property>
+      <property name="readOnly">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="CompanyLEdit">
+      <property name="geometry">
+       <rect>
+        <x>280</x>
+        <y>465</y>
+        <width>300</width>
+        <height>25</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">border: none;
+background-color: rgba(255, 255, 255, 0);</string>
+      </property>
+      <property name="inputMask">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string notr="true"/>
+      </property>
+      <property name="readOnly">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="AddressLEdit">
+      <property name="geometry">
+       <rect>
+        <x>280</x>
+        <y>545</y>
+        <width>300</width>
+        <height>25</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">border: none;
+background-color: rgba(255, 255, 255, 0);</string>
+      </property>
+      <property name="inputMask">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string notr="true"/>
+      </property>
+      <property name="readOnly">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="PhoneBtn">
+      <property name="geometry">
+       <rect>
+        <x>569</x>
+        <y>205</y>
+        <width>131</width>
+        <height>32</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>更换手机</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="PwdBtn">
+      <property name="geometry">
+       <rect>
+        <x>569</x>
+        <y>365</y>
+        <width>131</width>
+        <height>32</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>修改密码</string>
+      </property>
+     </widget>
+     <widget class="QToolButton" name="CompanyBtn">
+      <property name="geometry">
+       <rect>
+        <x>650</x>
+        <y>445</y>
+        <width>30</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+      <property name="icon">
+       <iconset>
+        <normaloff>:/ImageResources/setting/qiset-leftline-icon3.png</normaloff>:/ImageResources/setting/qiset-leftline-icon3.png</iconset>
+      </property>
+     </widget>
+     <widget class="QToolButton" name="AddressBtn">
+      <property name="geometry">
+       <rect>
+        <x>650</x>
+        <y>525</y>
+        <width>30</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+      <property name="icon">
+       <iconset>
+        <normaloff>:/ImageResources/setting/qiset-leftline-icon3.png</normaloff>:/ImageResources/setting/qiset-leftline-icon3.png</iconset>
+      </property>
+     </widget>
+     <widget class="QToolButton" name="EmailBtn">
+      <property name="geometry">
+       <rect>
+        <x>650</x>
+        <y>285</y>
+        <width>30</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+      <property name="icon">
+       <iconset>
+        <normaloff>:/ImageResources/setting/qiset-leftline-icon3.png</normaloff>:/ImageResources/setting/qiset-leftline-icon3.png</iconset>
+      </property>
+     </widget>
+     <widget class="Line" name="line_12">
+      <property name="geometry">
+       <rect>
+        <x>23</x>
+        <y>50</y>
+        <width>1540</width>
+        <height>2</height>
+       </rect>
+      </property>
+      <property name="orientation">
+       <enum>Qt::Horizontal</enum>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="page4">
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <widget class="QLabel" name="VideoSetTitle">
+      <property name="geometry">
+       <rect>
+        <x>75</x>
+        <y>10</y>
+        <width>240</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>画面参数设置</string>
+      </property>
+     </widget>
+     <widget class="Line" name="line_13">
+      <property name="geometry">
+       <rect>
+        <x>23</x>
+        <y>50</y>
+        <width>1540</width>
+        <height>2</height>
+       </rect>
+      </property>
+      <property name="orientation">
+       <enum>Qt::Horizontal</enum>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="BrightnessValue">
+      <property name="geometry">
+       <rect>
+        <x>430</x>
+        <y>100</y>
+        <width>75</width>
+        <height>34</height>
+       </rect>
+      </property>
+      <property name="cursor">
+       <cursorShape>IBeamCursor</cursorShape>
+      </property>
+      <property name="focusPolicy">
+       <enum>Qt::StrongFocus</enum>
+      </property>
+      <property name="inputMask">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string notr="true"/>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+      <property name="readOnly">
+       <bool>false</bool>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="ContrastValue">
+      <property name="geometry">
+       <rect>
+        <x>430</x>
+        <y>170</y>
+        <width>75</width>
+        <height>34</height>
+       </rect>
+      </property>
+      <property name="focusPolicy">
+       <enum>Qt::StrongFocus</enum>
+      </property>
+      <property name="inputMask">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string notr="true"/>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+      <property name="readOnly">
+       <bool>false</bool>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="HueValue">
+      <property name="geometry">
+       <rect>
+        <x>430</x>
+        <y>240</y>
+        <width>75</width>
+        <height>34</height>
+       </rect>
+      </property>
+      <property name="inputMask">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string notr="true"/>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+      <property name="readOnly">
+       <bool>false</bool>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="SaturationValue">
+      <property name="geometry">
+       <rect>
+        <x>430</x>
+        <y>310</y>
+        <width>75</width>
+        <height>34</height>
+       </rect>
+      </property>
+      <property name="inputMask">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string notr="true"/>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+      <property name="readOnly">
+       <bool>false</bool>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="SharpnessValue">
+      <property name="geometry">
+       <rect>
+        <x>430</x>
+        <y>380</y>
+        <width>75</width>
+        <height>34</height>
+       </rect>
+      </property>
+      <property name="inputMask">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string notr="true"/>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+      <property name="readOnly">
+       <bool>false</bool>
+      </property>
+     </widget>
+     <widget class="QLabel" name="BrightnessLabel">
+      <property name="geometry">
+       <rect>
+        <x>140</x>
+        <y>100</y>
+        <width>120</width>
+        <height>40</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>亮度</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="ContrastLabel">
+      <property name="geometry">
+       <rect>
+        <x>140</x>
+        <y>170</y>
+        <width>120</width>
+        <height>40</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>对比度</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="HueLabel">
+      <property name="geometry">
+       <rect>
+        <x>140</x>
+        <y>240</y>
+        <width>120</width>
+        <height>40</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>色度</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="saturationLabel">
+      <property name="geometry">
+       <rect>
+        <x>140</x>
+        <y>300</y>
+        <width>120</width>
+        <height>40</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>饱和度</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="sharpnessLabel">
+      <property name="geometry">
+       <rect>
+        <x>140</x>
+        <y>370</y>
+        <width>120</width>
+        <height>40</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>锐度</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+      </property>
+     </widget>
+     <widget class="QSlider" name="BrightnessSlider">
+      <property name="geometry">
+       <rect>
+        <x>140</x>
+        <y>140</y>
+        <width>360</width>
+        <height>10</height>
+       </rect>
+      </property>
+      <property name="maximum">
+       <number>100</number>
+      </property>
+      <property name="pageStep">
+       <number>10</number>
+      </property>
+      <property name="tracking">
+       <bool>false</bool>
+      </property>
+      <property name="orientation">
+       <enum>Qt::Horizontal</enum>
+      </property>
+     </widget>
+     <widget class="QLabel" name="ImageFlipLabel">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>505</y>
+        <width>120</width>
+        <height>40</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>图像翻转</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="ResetBtn">
+      <property name="geometry">
+       <rect>
+        <x>460</x>
+        <y>510</y>
+        <width>120</width>
+        <height>34</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>复位</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="VFlipBtn">
+      <property name="geometry">
+       <rect>
+        <x>310</x>
+        <y>510</y>
+        <width>120</width>
+        <height>34</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>垂直翻转</string>
+      </property>
+      <property name="checkable">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="HFlipBtn">
+      <property name="geometry">
+       <rect>
+        <x>160</x>
+        <y>510</y>
+        <width>120</width>
+        <height>34</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>水平翻转</string>
+      </property>
+      <property name="checkable">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QLabel" name="SoftwareTitle">
+      <property name="geometry">
+       <rect>
+        <x>70</x>
+        <y>580</y>
+        <width>250</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>软件版本信息</string>
+      </property>
+     </widget>
+     <widget class="Line" name="line_14">
+      <property name="geometry">
+       <rect>
+        <x>24</x>
+        <y>620</y>
+        <width>1540</width>
+        <height>2</height>
+       </rect>
+      </property>
+      <property name="orientation">
+       <enum>Qt::Horizontal</enum>
+      </property>
+     </widget>
+     <widget class="QLabel" name="SoftwareText">
+      <property name="geometry">
+       <rect>
+        <x>85</x>
+        <y>635</y>
+        <width>140</width>
+        <height>40</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string> 软件版本</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="SoftwareValue">
+      <property name="geometry">
+       <rect>
+        <x>240</x>
+        <y>638</y>
+        <width>180</width>
+        <height>34</height>
+       </rect>
+      </property>
+      <property name="inputMask">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string notr="true"/>
+      </property>
+      <property name="readOnly">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="UpdateBtn">
+      <property name="geometry">
+       <rect>
+        <x>430</x>
+        <y>638</y>
+        <width>130</width>
+        <height>34</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>检查更新</string>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="ProbationValue">
+      <property name="geometry">
+       <rect>
+        <x>825</x>
+        <y>638</y>
+        <width>180</width>
+        <height>34</height>
+       </rect>
+      </property>
+      <property name="inputMask">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string notr="true"/>
+      </property>
+      <property name="readOnly">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="ProbationBtn">
+      <property name="geometry">
+       <rect>
+        <x>1040</x>
+        <y>638</y>
+        <width>170</width>
+        <height>34</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>更改激活码</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="ProbationLabel">
+      <property name="geometry">
+       <rect>
+        <x>599</x>
+        <y>635</y>
+        <width>211</width>
+        <height>40</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>软件有效期</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="PreviewLabel">
+      <property name="geometry">
+       <rect>
+        <x>950</x>
+        <y>560</y>
+        <width>120</width>
+        <height>40</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>预览画面</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="VideoLabel">
+      <property name="geometry">
+       <rect>
+        <x>610</x>
+        <y>100</y>
+        <width>800</width>
+        <height>450</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+     <widget class="QSlider" name="ContrastSlider">
+      <property name="geometry">
+       <rect>
+        <x>140</x>
+        <y>210</y>
+        <width>360</width>
+        <height>10</height>
+       </rect>
+      </property>
+      <property name="maximum">
+       <number>100</number>
+      </property>
+      <property name="pageStep">
+       <number>10</number>
+      </property>
+      <property name="tracking">
+       <bool>false</bool>
+      </property>
+      <property name="orientation">
+       <enum>Qt::Horizontal</enum>
+      </property>
+     </widget>
+     <widget class="QSlider" name="HueSlider">
+      <property name="geometry">
+       <rect>
+        <x>140</x>
+        <y>280</y>
+        <width>360</width>
+        <height>10</height>
+       </rect>
+      </property>
+      <property name="maximum">
+       <number>100</number>
+      </property>
+      <property name="pageStep">
+       <number>10</number>
+      </property>
+      <property name="tracking">
+       <bool>false</bool>
+      </property>
+      <property name="orientation">
+       <enum>Qt::Horizontal</enum>
+      </property>
+     </widget>
+     <widget class="QSlider" name="SaturationSlider">
+      <property name="geometry">
+       <rect>
+        <x>140</x>
+        <y>350</y>
+        <width>360</width>
+        <height>10</height>
+       </rect>
+      </property>
+      <property name="maximum">
+       <number>100</number>
+      </property>
+      <property name="pageStep">
+       <number>10</number>
+      </property>
+      <property name="tracking">
+       <bool>false</bool>
+      </property>
+      <property name="orientation">
+       <enum>Qt::Horizontal</enum>
+      </property>
+     </widget>
+     <widget class="QSlider" name="SharpnessSlider">
+      <property name="geometry">
+       <rect>
+        <x>140</x>
+        <y>420</y>
+        <width>360</width>
+        <height>10</height>
+       </rect>
+      </property>
+      <property name="maximum">
+       <number>100</number>
+      </property>
+      <property name="pageStep">
+       <number>10</number>
+      </property>
+      <property name="tracking">
+       <bool>false</bool>
+      </property>
+      <property name="orientation">
+       <enum>Qt::Horizontal</enum>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="SetDefaultBtn">
+      <property name="geometry">
+       <rect>
+        <x>385</x>
+        <y>435</y>
+        <width>130</width>
+        <height>34</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>设置默认值</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="CrashBtn">
+      <property name="geometry">
+       <rect>
+        <x>1240</x>
+        <y>638</y>
+        <width>170</width>
+        <height>34</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string> 问题提交</string>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="page5">
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <widget class="QTabWidget" name="AdvancedTabWidget">
+      <property name="geometry">
+       <rect>
+        <x>3</x>
+        <y>3</y>
+        <width>1576</width>
+        <height>690</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="tabPosition">
+       <enum>QTabWidget::North</enum>
+      </property>
+      <property name="tabShape">
+       <enum>QTabWidget::Rounded</enum>
+      </property>
+      <property name="currentIndex">
+       <number>0</number>
+      </property>
+      <property name="elideMode">
+       <enum>Qt::ElideLeft</enum>
+      </property>
+      <widget class="QWidget" name="DeviceTab">
+       <attribute name="title">
+        <string>设备设置</string>
+       </attribute>
+       <widget class="Line" name="line_29">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>8</y>
+          <width>1540</width>
+          <height>2</height>
+         </rect>
+        </property>
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+       </widget>
+       <widget class="QLabel" name="HighText">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>580</y>
+          <width>131</width>
+          <height>30</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string>高值</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="CalibrationText">
+        <property name="geometry">
+         <rect>
+          <x>360</x>
+          <y>490</y>
+          <width>165</width>
+          <height>30</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string>标定值</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="StopText">
+        <property name="geometry">
+         <rect>
+          <x>580</x>
+          <y>490</y>
+          <width>165</width>
+          <height>30</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string>停止值</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="WanningText">
+        <property name="geometry">
+         <rect>
+          <x>790</x>
+          <y>490</y>
+          <width>165</width>
+          <height>30</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string>报警值</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="CalibrationHValue">
+        <property name="geometry">
+         <rect>
+          <x>370</x>
+          <y>580</y>
+          <width>165</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+        <property name="inputMask">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string notr="true"/>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="MeasureLValue">
+        <property name="geometry">
+         <rect>
+          <x>160</x>
+          <y>530</y>
+          <width>165</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+        <property name="inputMask">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string notr="true"/>
+        </property>
+        <property name="readOnly">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="StopLValue">
+        <property name="geometry">
+         <rect>
+          <x>580</x>
+          <y>530</y>
+          <width>165</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+        <property name="inputMask">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string notr="true"/>
+        </property>
+       </widget>
+       <widget class="QLabel" name="MeasureText">
+        <property name="geometry">
+         <rect>
+          <x>160</x>
+          <y>490</y>
+          <width>165</width>
+          <height>30</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string>测量值</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="StopHValue">
+        <property name="geometry">
+         <rect>
+          <x>580</x>
+          <y>580</y>
+          <width>165</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+        <property name="inputMask">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string notr="true"/>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="MeasureHValue">
+        <property name="geometry">
+         <rect>
+          <x>160</x>
+          <y>580</y>
+          <width>165</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+        <property name="inputMask">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string notr="true"/>
+        </property>
+        <property name="readOnly">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="CalibrationLValue">
+        <property name="geometry">
+         <rect>
+          <x>370</x>
+          <y>530</y>
+          <width>165</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+        <property name="inputMask">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string notr="true"/>
+        </property>
+       </widget>
+       <widget class="QLabel" name="LowText">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>530</y>
+          <width>131</width>
+          <height>30</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string>低值</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="WanningLValue">
+        <property name="geometry">
+         <rect>
+          <x>790</x>
+          <y>530</y>
+          <width>165</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+        <property name="inputMask">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string notr="true"/>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="WanningHValue">
+        <property name="geometry">
+         <rect>
+          <x>790</x>
+          <y>580</y>
+          <width>165</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+        <property name="inputMask">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string notr="true"/>
+        </property>
+       </widget>
+       <widget class="QLabel" name="ABText">
+        <property name="geometry">
+         <rect>
+          <x>1000</x>
+          <y>490</y>
+          <width>165</width>
+          <height>30</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string>参数A/B</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="AValue">
+        <property name="geometry">
+         <rect>
+          <x>1000</x>
+          <y>530</y>
+          <width>165</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+        <property name="inputMask">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string notr="true"/>
+        </property>
+        <property name="readOnly">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="BValue">
+        <property name="geometry">
+         <rect>
+          <x>1000</x>
+          <y>580</y>
+          <width>165</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+        <property name="inputMask">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string notr="true"/>
+        </property>
+        <property name="readOnly">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="MeasureLBtn">
+        <property name="geometry">
+         <rect>
+          <x>286</x>
+          <y>530</y>
+          <width>38</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string notr="true"/>
+        </property>
+        <property name="icon">
+         <iconset>
+          <normaloff>:/ImageResources/setting/set-footinput-iconres2.png</normaloff>
+          <normalon>:/ImageResources/setting/set-footinput-iconres1.png</normalon>:/ImageResources/setting/set-footinput-iconres2.png</iconset>
+        </property>
+        <property name="iconSize">
+         <size>
+          <width>18</width>
+          <height>18</height>
+         </size>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+        <property name="flat">
+         <bool>false</bool>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="MeasureHBtn">
+        <property name="geometry">
+         <rect>
+          <x>286</x>
+          <y>580</y>
+          <width>38</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string notr="true"/>
+        </property>
+        <property name="icon">
+         <iconset>
+          <normaloff>:/ImageResources/setting/set-footinput-iconres2.png</normaloff>
+          <normalon>:/ImageResources/setting/set-footinput-iconres1.png</normalon>:/ImageResources/setting/set-footinput-iconres2.png</iconset>
+        </property>
+        <property name="iconSize">
+         <size>
+          <width>18</width>
+          <height>18</height>
+         </size>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QLabel" name="CalibrationLabel">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>10</y>
+          <width>150</width>
+          <height>16</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>参数标定</string>
+        </property>
+       </widget>
+       <widget class="label_scroll" name="CalibrationTip">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>470</y>
+          <width>1091</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>说明:操作相关设备，将参数调至低值，点击采集按钮开始采集，确认采集成功后，再次点击按钮停止采集。高值进行同样操作</string>
+        </property>
+       </widget>
+       <widget class="QTableWidget" name="CalibrationTableWidget">
+        <property name="geometry">
+         <rect>
+          <x>16</x>
+          <y>30</y>
+          <width>1090</width>
+          <height>430</height>
+         </rect>
+        </property>
+        <property name="verticalScrollBarPolicy">
+         <enum>Qt::ScrollBarAlwaysOff</enum>
+        </property>
+        <property name="horizontalScrollBarPolicy">
+         <enum>Qt::ScrollBarAlwaysOff</enum>
+        </property>
+        <property name="autoScroll">
+         <bool>false</bool>
+        </property>
+        <property name="editTriggers">
+         <set>QAbstractItemView::NoEditTriggers</set>
+        </property>
+        <property name="selectionBehavior">
+         <enum>QAbstractItemView::SelectRows</enum>
+        </property>
+        <property name="showGrid">
+         <bool>false</bool>
+        </property>
+        <attribute name="verticalHeaderVisible">
+         <bool>false</bool>
+        </attribute>
+        <row>
+         <property name="text">
+          <string/>
+         </property>
+        </row>
+        <row>
+         <property name="text">
+          <string/>
+         </property>
+        </row>
+        <row>
+         <property name="text">
+          <string/>
+         </property>
+        </row>
+        <row>
+         <property name="text">
+          <string/>
+         </property>
+        </row>
+        <row>
+         <property name="text">
+          <string/>
+         </property>
+        </row>
+        <row>
+         <property name="text">
+          <string/>
+         </property>
+        </row>
+        <row>
+         <property name="text">
+          <string/>
+         </property>
+        </row>
+        <row>
+         <property name="text">
+          <string/>
+         </property>
+        </row>
+        <row>
+         <property name="text">
+          <string/>
+         </property>
+        </row>
+        <row>
+         <property name="text">
+          <string/>
+         </property>
+        </row>
+        <row>
+         <property name="text">
+          <string/>
+         </property>
+        </row>
+        <column>
+         <property name="text">
+          <string>序号</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>参数名称</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>测量低值</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>标定低值</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>测量高值</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>标定高值</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>参数A</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>参数B</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>停止下限</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>停止上限</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>报警下限</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>报警上限</string>
+         </property>
+        </column>
+        <item row="0" column="0">
+         <property name="text">
+          <string notr="true">1</string>
+         </property>
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+         <property name="whatsThis">
+          <string/>
+         </property>
+         <property name="textAlignment">
+          <set>AlignCenter</set>
+         </property>
+        </item>
+        <item row="0" column="1">
+         <property name="text">
+          <string>小车计米</string>
+         </property>
+         <property name="textAlignment">
+          <set>AlignCenter</set>
+         </property>
+        </item>
+        <item row="0" column="2">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="0" column="3">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="0" column="4">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="0" column="5">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="0" column="6">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="0" column="7">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="0" column="8">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="0" column="9">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="0" column="10">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="0" column="11">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="1" column="0">
+         <property name="text">
+          <string notr="true">2</string>
+         </property>
+         <property name="textAlignment">
+          <set>AlignCenter</set>
+         </property>
+        </item>
+        <item row="1" column="1">
+         <property name="text">
+          <string>上舱气压</string>
+         </property>
+         <property name="textAlignment">
+          <set>AlignCenter</set>
+         </property>
+        </item>
+        <item row="1" column="2">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="1" column="3">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="1" column="4">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="1" column="5">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="1" column="6">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="1" column="7">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="1" column="8">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="1" column="9">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="1" column="10">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="1" column="11">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="2" column="0">
+         <property name="text">
+          <string notr="true">3</string>
+         </property>
+         <property name="textAlignment">
+          <set>AlignCenter</set>
+         </property>
+        </item>
+        <item row="2" column="1">
+         <property name="text">
+          <string>下舱气压</string>
+         </property>
+         <property name="textAlignment">
+          <set>AlignCenter</set>
+         </property>
+        </item>
+        <item row="2" column="2">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="2" column="3">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="2" column="4">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="2" column="5">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="2" column="6">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="2" column="7">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="2" column="8">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="2" column="9">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="2" column="10">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="2" column="11">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="3" column="0">
+         <property name="text">
+          <string notr="true">4</string>
+         </property>
+         <property name="textAlignment">
+          <set>AlignCenter</set>
+         </property>
+        </item>
+        <item row="3" column="1">
+         <property name="text">
+          <string>平台气压</string>
+         </property>
+         <property name="textAlignment">
+          <set>AlignCenter</set>
+         </property>
+        </item>
+        <item row="3" column="2">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="3" column="3">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="3" column="4">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="3" column="5">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="3" column="6">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="3" column="7">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="3" column="8">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="3" column="9">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="3" column="10">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="3" column="11">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="4" column="0">
+         <property name="text">
+          <string notr="true">5</string>
+         </property>
+         <property name="textAlignment">
+          <set>AlignCenter</set>
+         </property>
+        </item>
+        <item row="4" column="1">
+         <property name="text">
+          <string>前后倾角</string>
+         </property>
+         <property name="textAlignment">
+          <set>AlignCenter</set>
+         </property>
+        </item>
+        <item row="4" column="2">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="4" column="3">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="4" column="4">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="4" column="5">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="4" column="6">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="4" column="7">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="4" column="8">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="4" column="9">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="4" column="10">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="4" column="11">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="5" column="0">
+         <property name="text">
+          <string notr="true">6</string>
+         </property>
+         <property name="textAlignment">
+          <set>AlignCenter</set>
+         </property>
+        </item>
+        <item row="5" column="1">
+         <property name="text">
+          <string>左右倾角</string>
+         </property>
+         <property name="textAlignment">
+          <set>AlignCenter</set>
+         </property>
+        </item>
+        <item row="5" column="2">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="5" column="3">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="5" column="4">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="5" column="5">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="5" column="6">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="5" column="7">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="5" column="8">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="5" column="9">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="5" column="10">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="5" column="11">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="6" column="0">
+         <property name="text">
+          <string notr="true">7</string>
+         </property>
+         <property name="textAlignment">
+          <set>AlignCenter</set>
+         </property>
+        </item>
+        <item row="6" column="1">
+         <property name="text">
+          <string>平台高度</string>
+         </property>
+         <property name="textAlignment">
+          <set>AlignCenter</set>
+         </property>
+        </item>
+        <item row="6" column="2">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="6" column="3">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="6" column="4">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="6" column="5">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="6" column="6">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="6" column="7">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="6" column="8">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="6" column="9">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="6" column="10">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="6" column="11">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="7" column="0">
+         <property name="text">
+          <string notr="true">8</string>
+         </property>
+         <property name="textAlignment">
+          <set>AlignCenter</set>
+         </property>
+        </item>
+        <item row="7" column="1">
+         <property name="text">
+          <string>机头气压</string>
+         </property>
+         <property name="textAlignment">
+          <set>AlignCenter</set>
+         </property>
+        </item>
+        <item row="7" column="2">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="7" column="3">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="7" column="4">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="7" column="5">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="7" column="6">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="7" column="7">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="7" column="8">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="7" column="9">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="7" column="10">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="7" column="11">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="8" column="0">
+         <property name="text">
+          <string notr="true">9</string>
+         </property>
+         <property name="textAlignment">
+          <set>AlignCenter</set>
+         </property>
+        </item>
+        <item row="8" column="1">
+         <property name="text">
+          <string>云台中点</string>
+         </property>
+         <property name="textAlignment">
+          <set>AlignCenter</set>
+         </property>
+        </item>
+        <item row="8" column="2">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="8" column="3">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="8" column="4">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="8" column="5">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="8" column="6">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="8" column="7">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="8" column="8">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="8" column="10">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="8" column="11">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="9" column="0">
+         <property name="text">
+          <string notr="true">10</string>
+         </property>
+         <property name="textAlignment">
+          <set>AlignCenter</set>
+         </property>
+        </item>
+        <item row="9" column="1">
+         <property name="text">
+          <string>电池电压</string>
+         </property>
+         <property name="textAlignment">
+          <set>AlignCenter</set>
+         </property>
+        </item>
+        <item row="9" column="2">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="9" column="3">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="9" column="4">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="9" column="5">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="9" column="6">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="9" column="7">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="9" column="8">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="9" column="9">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="9" column="10">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="9" column="11">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="10" column="0">
+         <property name="text">
+          <string notr="true">11</string>
+         </property>
+         <property name="textAlignment">
+          <set>AlignCenter</set>
+         </property>
+        </item>
+        <item row="10" column="1">
+         <property name="text">
+          <string>小车温度</string>
+         </property>
+         <property name="textAlignment">
+          <set>AlignCenter</set>
+         </property>
+        </item>
+        <item row="10" column="2">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="10" column="3">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="10" column="4">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="10" column="5">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="10" column="6">
+         <property name="text">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="10" column="8">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="10" column="9">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="10" column="10">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+        <item row="10" column="11">
+         <property name="toolTip">
+          <string notr="true"/>
+         </property>
+        </item>
+       </widget>
+       <widget class="QLabel" name="SelectedLab5">
+        <property name="geometry">
+         <rect>
+          <x>30</x>
+          <y>0</y>
+          <width>140</width>
+          <height>8</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="LiftZeroBtn">
+        <property name="geometry">
+         <rect>
+          <x>1210</x>
+          <y>530</y>
+          <width>150</width>
+          <height>40</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>设置零点</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="PtzCenterBtn">
+        <property name="geometry">
+         <rect>
+          <x>1320</x>
+          <y>590</y>
+          <width>150</width>
+          <height>40</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>设置中点</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="LiftUpBtn">
+        <property name="geometry">
+         <rect>
+          <x>1370</x>
+          <y>530</y>
+          <width>80</width>
+          <height>40</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>升</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="LiftDownBtn">
+        <property name="geometry">
+         <rect>
+          <x>1460</x>
+          <y>530</y>
+          <width>80</width>
+          <height>40</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>降</string>
+        </property>
+       </widget>
+       <widget class="QWidget" name="PullWidget" native="true">
+        <property name="geometry">
+         <rect>
+          <x>1130</x>
+          <y>30</y>
+          <width>421</width>
+          <height>491</height>
+         </rect>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QWidget" name="UserTab">
+       <attribute name="title">
+        <string>用户管理</string>
+       </attribute>
+       <widget class="Line" name="line_31">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>8</y>
+          <width>1540</width>
+          <height>2</height>
+         </rect>
+        </property>
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+       </widget>
+       <widget class="QTableWidget" name="UserTableWidget">
+        <property name="geometry">
+         <rect>
+          <x>16</x>
+          <y>30</y>
+          <width>1450</width>
+          <height>580</height>
+         </rect>
+        </property>
+        <property name="verticalScrollBarPolicy">
+         <enum>Qt::ScrollBarAsNeeded</enum>
+        </property>
+        <property name="horizontalScrollBarPolicy">
+         <enum>Qt::ScrollBarAlwaysOff</enum>
+        </property>
+        <property name="autoScroll">
+         <bool>false</bool>
+        </property>
+        <property name="editTriggers">
+         <set>QAbstractItemView::NoEditTriggers</set>
+        </property>
+        <property name="selectionBehavior">
+         <enum>QAbstractItemView::SelectRows</enum>
+        </property>
+        <attribute name="verticalHeaderVisible">
+         <bool>false</bool>
+        </attribute>
+        <column>
+         <property name="text">
+          <string>序号</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>用户名</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>账号</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>操作</string>
+         </property>
+        </column>
+       </widget>
+       <widget class="QLabel" name="SelectedLab1_2">
+        <property name="geometry">
+         <rect>
+          <x>230</x>
+          <y>0</y>
+          <width>140</width>
+          <height>8</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">border-image: url(:/ImageResources/setting/set-leftinpu-listbgt2.png);</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+      </widget>
+     </widget>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QLabel" name="TitleText">
+   <property name="geometry">
+    <rect>
+     <x>33</x>
+     <y>22</y>
+     <width>251</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string>字幕设置</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="CloseBtn">
+   <property name="geometry">
+    <rect>
+     <x>1568</x>
+     <y>17</y>
+     <width>30</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string notr="true"/>
+   </property>
+   <property name="flat">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="CancelBtn">
+   <property name="geometry">
+    <rect>
+     <x>700</x>
+     <y>898</y>
+     <width>110</width>
+     <height>32</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string>取消</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="SaveBtn">
+   <property name="geometry">
+    <rect>
+     <x>900</x>
+     <y>898</y>
+     <width>110</width>
+     <height>32</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string>保存</string>
+   </property>
+  </widget>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>label_scroll</class>
+   <extends>QLabel</extends>
+   <header>label_scroll.h</header>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>

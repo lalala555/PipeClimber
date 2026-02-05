@@ -1,0 +1,51 @@
+#WarningDialog{
+	border-radius: 6px;
+}
+
+#TitleWidget{
+background: #133D7E;
+border-top-left-radius: 13px;
+border-top-right-radius: 13px;
+}
+
+#TitleLab{
+font-size: 18px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FEFEFE;
+line-height: 52px;
+}
+
+#BodyWidget{
+background: #0D213F;
+}
+
+#BodyLab{
+font-size: 18px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FFFFFF;
+}
+
+#TailWidget{
+background: #133D7E;
+border-bottom-left-radius: 13px;
+border-bottom-right-radius: 13px;
+}
+
+QPushButton{
+background: #175A98;
+border-radius: 6px;
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FEFEFE;
+}
+QPushButton:pressed{
+background:#1DB9E5;
+color: #FEFEFE;
+border-radius: 6px;
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+}

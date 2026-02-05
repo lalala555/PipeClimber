@@ -1,0 +1,117 @@
+QWidget{
+background: #FFFFFF;
+}
+
+QLabel{
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #333333;
+line-height: 72px;
+}
+
+QComboBox{
+        background: #EDF1F5;
+        border: 1px solid #1C90D5;
+        border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #1C90D5;
+line-height: 46px;
+padding-left: 10px;
+}
+QComboBox::drop-down{
+        background: #EDF1F5;
+        width:30px;
+        border-top-right-radius:8px;
+        border-bottom-right-radius:8px;
+}
+QComboBox::down-arrow {
+        border-image: url(:/ImageResources/setting/edit-lefticon-down-1.png);
+        width: 18px;
+        height: 18px;
+}
+
+QLineEdit{
+background: #EDF1F5;
+border: 1px solid #1C90D5;
+border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #1C90D5;
+line-height: 46px;
+}
+
+QPushButton{
+background: #1C90D5;
+border: 1px solid #3373C4;
+border-radius: 6px;
+font-size: 18px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FFFFFF;
+line-height: 42px;
+}
+QPushButton::pressed{
+        background: #1DB9E5;
+}
+
+#FilePathBtn{
+        font-size: 20px;
+}
+QCheckBox::indicator:unchecked {
+        image: url(:/ImageResources/setting/editicon-check1.png);
+        border: 2px;
+
+}
+QCheckBox::indicator:checked {
+        image: url(:/ImageResources/setting/editicon-check2.png);
+        border: 2px;
+
+}
+QCheckBox{
+        font-size: 14px;
+        font-family: Microsoft YaHei;
+        font-weight: 400;
+        line-height: 46px;
+        color: #333333;
+        border-radius: 6px;
+        padding-left: 10px;
+}
+QCheckBox::checked {
+        background: #1C90D5;
+        color: #FFFFFF;
+}
+
+#NamingTip{
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #666666;
+line-height: 72px;
+opacity: 0.6;
+}
+
+#TimeCBox::indicator:unchecked {
+        image: url(:/ImageResources/login/login-icon-check1.png);
+        border: 2px;
+
+}
+#TimeCBox::indicator:checked {
+        image: url(:/ImageResources/media/meiti-listicon-check2.png);
+        border: 2px;
+}
+#TimeCBox{
+        font-size: 14px;
+        font-family: Microsoft YaHei;
+        font-weight: 400;
+        color: #333333;
+        line-height: 72px;
+        background-color: rgb(255, 255, 255);
+}
+
+#JoystickBtn{
+        font-size: 14px;
+}

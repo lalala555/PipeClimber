@@ -1,0 +1,565 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1920</width>
+    <height>1080</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">#centralwidget[Theme='light']{
+	border-image: url(:/resource/login/loginbg.png);
+}
+#centralwidget[Theme='dark']{
+	border-image: url(:/resource/login_dark/loginbg.png);
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QWidget" name="MainLogin" native="true">
+    <property name="geometry">
+     <rect>
+      <x>391</x>
+      <y>352</y>
+      <width>461</width>
+      <height>485</height>
+     </rect>
+    </property>
+    <widget class="QLabel" name="LogLabel">
+     <property name="geometry">
+      <rect>
+       <x>3</x>
+       <y>0</y>
+       <width>458</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">#LogLael[Theme='light']{
+	border-image: url(:/resource/login/login-title.png);
+}
+#LogLael[Theme='dark']{
+	border-image: url(:/resource/login_dark/login-title.png);
+}</string>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QWidget" name="LoginWidget" native="true">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>48</y>
+       <width>461</width>
+       <height>437</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">#LoginWidget[Theme='light']{
+	border-image: url(:/resource/login/login-boxbg.png);
+}
+#LoginWidget[Theme='dark']{	
+	border-image: url(:/resource/login_dark/login-boxbg.png);
+}</string>
+     </property>
+     <widget class="QLabel" name="CodeLabel">
+      <property name="geometry">
+       <rect>
+        <x>275</x>
+        <y>55</y>
+        <width>113</width>
+        <height>16</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <family>Microsoft YaHei</family>
+        <pointsize>-1</pointsize>
+        <weight>50</weight>
+        <bold>false</bold>
+        <underline>true</underline>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">width: 113px;
+height: 14px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+text-decoration: underline;
+color: #343434;</string>
+      </property>
+      <property name="text">
+       <string>切换硬件串码登录</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="UserNameLabel">
+      <property name="geometry">
+       <rect>
+        <x>82</x>
+        <y>86</y>
+        <width>41</width>
+        <height>13</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">width: 41px;
+height: 13px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #343434;</string>
+      </property>
+      <property name="text">
+       <string>用户名</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="UserLabel">
+      <property name="geometry">
+       <rect>
+        <x>75</x>
+        <y>109</y>
+        <width>48</width>
+        <height>40</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">#UserLabel{
+border-image: url(:/resource/login/lightlogin-user.png);
+background: #1DB9E5;
+}</string>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="UserLE">
+      <property name="geometry">
+       <rect>
+        <x>123</x>
+        <y>109</y>
+        <width>270</width>
+        <height>40</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <family>微软雅黑</family>
+        <pointsize>14</pointsize>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">border-image: url(:/resource/login/login-inputbg-user3.png);
+
+</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="UserLabel1">
+      <property name="geometry">
+       <rect>
+        <x>91</x>
+        <y>119</y>
+        <width>16</width>
+        <height>19</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">border-image: url(:/resource/login/login-inputicon-user.png);</string>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+     <widget class="QLabel" name="PwdNameLabel">
+      <property name="geometry">
+       <rect>
+        <x>83</x>
+        <y>163</y>
+        <width>35</width>
+        <height>14</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <family>Microsoft YaHei</family>
+        <pointsize>-1</pointsize>
+        <weight>50</weight>
+        <bold>false</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">width: 35px;
+height: 12px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #343434;</string>
+      </property>
+      <property name="text">
+       <string>密 码</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="PwdLabel">
+      <property name="geometry">
+       <rect>
+        <x>75</x>
+        <y>185</y>
+        <width>48</width>
+        <height>40</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">#PwdLabel{
+border-image: url(:/resource/login/lightlogin-user.png);
+background: #1DB9E5;
+}</string>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+     <widget class="QLabel" name="PwdLabel1">
+      <property name="geometry">
+       <rect>
+        <x>91</x>
+        <y>196</y>
+        <width>16</width>
+        <height>19</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">border-image: url(:/resource/login/login-inputicon-mima.png);</string>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+     <widget class="MyLineEdit" name="PwdLE">
+      <property name="geometry">
+       <rect>
+        <x>123</x>
+        <y>185</y>
+        <width>270</width>
+        <height>40</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <family>微软雅黑</family>
+        <pointsize>14</pointsize>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">border-image: url(:/resource/login/login-inputbg-user3.png);
+
+</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="FpwdLabel">
+      <property name="geometry">
+       <rect>
+        <x>316</x>
+        <y>245</y>
+        <width>64</width>
+        <height>14</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #343434;</string>
+      </property>
+      <property name="text">
+       <string>忘记密码？</string>
+      </property>
+     </widget>
+     <widget class="QCheckBox" name="TitleCheck">
+      <property name="geometry">
+       <rect>
+        <x>87</x>
+        <y>282</y>
+        <width>18</width>
+        <height>18</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QCheckBox::indicator:unchecked {
+image: url(:/resource/login/login-icon-check1.png);
+border: 1px;
+background: #FFFFFF;
+}
+QCheckBox::indicator:checked {
+image: url(:/resource/login/login-icon-check2.png);
+border: 1px;
+background: #FFFFFF;
+}
+</string>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+     <widget class="QLabel" name="TitleLabel">
+      <property name="geometry">
+       <rect>
+        <x>118</x>
+        <y>282</y>
+        <width>60</width>
+        <height>15</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #343434;</string>
+      </property>
+      <property name="text">
+       <string>录制片头</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="RPwdLabel">
+      <property name="geometry">
+       <rect>
+        <x>315</x>
+        <y>282</y>
+        <width>60</width>
+        <height>15</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #343434;</string>
+      </property>
+      <property name="text">
+       <string>录制片头</string>
+      </property>
+     </widget>
+     <widget class="QCheckBox" name="RPwdCheck">
+      <property name="geometry">
+       <rect>
+        <x>284</x>
+        <y>282</y>
+        <width>18</width>
+        <height>18</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QCheckBox::indicator:unchecked {
+	image: url(:/resource/login/login-icon-check1.png);
+border: 1px;
+background: #FFFFFF;
+}
+QCheckBox::indicator:checked {
+	image: url(:/resource/login/login-icon-check2.png);
+border: 1px;
+background: #FFFFFF;
+}
+</string>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="RegisterBtn">
+      <property name="geometry">
+       <rect>
+        <x>75</x>
+        <y>331</y>
+        <width>149</width>
+        <height>38</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton[Theme='light']{
+	border-image: url(:/resource/login/login-btnbg2-1.png);
+background: rgba(202, 237, 250, 0.73);
+border: 1px solid #66D4FF;
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #757575;
+}
+QPushButton:pressed[Theme='light']{
+	border-image: url(:/resource/login/login-btnbg2-2.png);
+background: rgba(202, 237, 250, 0.73);
+border: 1px solid #66D4FF;
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #757575;
+}
+QPushButton[Theme='dark']{	
+	border-image: url(:/resource/login_dark/login-btnbg2-1.png);
+background: rgba(202, 237, 250, 0.73);
+border: 1px solid #66D4FF;
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #757575;
+}
+QPushButton:pressed[Theme='dark']{
+	border-image: url(:/resource/login_dark/login-btnbg2-2.png);
+background: rgba(202, 237, 250, 0.73);
+border: 1px solid #66D4FF;
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #757575;
+}</string>
+      </property>
+      <property name="text">
+       <string>注册</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="LoginBtn">
+      <property name="geometry">
+       <rect>
+        <x>246</x>
+        <y>331</y>
+        <width>149</width>
+        <height>38</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton{
+background: linear-gradient(90deg, #1C90D5, #1DB9E5);
+	border-image: url(:/resource/login/login-btnbg1-1.png);
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FFFFFF;
+}
+QPushButton:pressed{
+	border-image: url(:/resource/login/login-btnbg1-2.png);
+background: linear-gradient(90deg, #1C90D5, #1DB9E5);
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FFFFFF;
+}</string>
+      </property>
+      <property name="text">
+       <string>登录</string>
+      </property>
+     </widget>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="TitleWidget" native="true">
+    <property name="geometry">
+     <rect>
+      <x>1810</x>
+      <y>0</y>
+      <width>110</width>
+      <height>30</height>
+     </rect>
+    </property>
+    <widget class="QPushButton" name="CloseBtn">
+     <property name="geometry">
+      <rect>
+       <x>80</x>
+       <y>0</y>
+       <width>30</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">border-image: url(:/resource/login/windows-close2.png);</string>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="iconSize">
+      <size>
+       <width>20</width>
+       <height>20</height>
+      </size>
+     </property>
+     <property name="flat">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="MiniBtn">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>0</y>
+       <width>30</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">border-image: url(:/resource/login/windows-close1.png);</string>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="iconSize">
+      <size>
+       <width>20</width>
+       <height>20</height>
+      </size>
+     </property>
+     <property name="flat">
+      <bool>false</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="MaxBtn">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>0</y>
+       <width>30</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">border-image: url(:/resource/login/windows-close1.png);</string>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="iconSize">
+      <size>
+       <width>20</width>
+       <height>20</height>
+      </size>
+     </property>
+     <property name="flat">
+      <bool>false</bool>
+     </property>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1920</width>
+     <height>23</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>MyLineEdit</class>
+   <extends>QLineEdit</extends>
+   <header>mylineedit.h</header>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>

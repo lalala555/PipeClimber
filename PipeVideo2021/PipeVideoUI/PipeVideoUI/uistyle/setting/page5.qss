@@ -1,0 +1,108 @@
+QWidget{
+        background-color: rgb(255, 255, 255);
+}
+
+QLabel{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #666666;
+line-height: 72px;
+}
+
+QLineEdit{
+background: #EDF1F5;
+border: 1px solid #1C90D5;
+border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #1C90D5;
+line-height: 46px;
+padding-left: 10px;
+}
+
+QComboBox{
+        background: #EDF1F5;
+        border: 1px solid #1C90D5;
+        border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #1C90D5;
+line-height: 46px;
+padding-left: 10px;
+}
+QComboBox::drop-down{
+        background: #EDF1F5;
+        width:40px;
+        border-top-right-radius:8px;
+        border-bottom-right-radius:8px;
+}
+QComboBox::down-arrow {
+        border-image: url(:/ImageResources/setting/edit-lefticon-down-1.png);
+        width: 20px;
+        height: 20px;
+}
+
+QPushButton{
+        background: #1C90D5;
+        border-radius: 6px;
+        font-size: 16px;
+        font-family: Microsoft YaHei;
+        font-weight: 400;
+        color: #FFFFFF;
+        line-height: 72px;
+}
+QPushButton::pressed{
+        background: #1DB9E5;
+}
+
+#CalibrationLabel{
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #333333;
+line-height: 72px;
+}
+
+#BindLabel{
+font-size: 28px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #333333;
+line-height: 42px;
+}
+
+#CalibrationTip{
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #D06F07;
+line-height: 72px;
+}
+
+#MeasureLBtn{
+        background-color: rgba(255, 255, 255, 0);
+}
+
+#MeasureHBtn{
+        background-color: rgba(255, 255, 255, 0);
+}
+
+#CalibrationTableWidget{
+outline: none;
+}
+#CalibrationTableWidget::item{
+        color: #333333;
+        background-color: #EBEBEB;
+}
+#CalibrationTableWidget::item:selected{
+        color: #1C9BD9;
+        background-color: rgb(255, 255, 255);
+}
+QHeaderView::section{
+	font-size: 12px;
+	font-family: Microsoft YaHei;
+	font-weight: 400;
+}

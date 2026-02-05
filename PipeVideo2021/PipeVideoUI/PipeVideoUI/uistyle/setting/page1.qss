@@ -1,0 +1,226 @@
+QWidget{
+background-color: rgb(255, 255, 255);
+}
+QToolButton#qt_calendar_monthbutton,
+QToolButton#qt_calendar_yearbutton{
+    background: blue;
+}
+QLabel{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #666666;
+line-height: 55px;
+}
+
+QLineEdit{
+background: #EDF1F5;
+border: 1px solid #1C90D5;
+border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #1C90D5;
+line-height: 46px;
+padding-left: 10px;
+}
+
+QComboBox{
+        background: #EDF1F5;
+        border: 1px solid #1C90D5;
+        border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #1C90D5;
+line-height: 46px;
+padding-left: 10px;
+}
+QComboBox::drop-down{
+        background: #EDF1F5;
+        width:40px;
+        border-top-right-radius:8px;
+        border-bottom-right-radius:8px;
+}
+QComboBox::down-arrow {
+        border-image: url(:/ImageResources/setting/edit-lefticon-down-1.png);
+        width: 20px;
+        height: 20px;
+}
+QComboBox QAbstractItemView
+{
+        selection-background-color: #1C90D5;
+        background: #EDF1F5;
+        border: 1px solid #1C90D5;
+        padding-left: 10px;
+}
+
+QPushButton{
+background: #E6E6E6;
+border: 1px solid #3373C4;
+border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #1C90D5;
+line-height: 72px;
+}
+QPushButton::pressed{
+background: #1DB9E5;
+color: #FEFEFE;
+}
+QPushButton::checked{
+background: #1DB9E5;
+color: #FEFEFE;
+}
+
+
+
+QListWidget{
+border: none;
+}
+
+#OSDPositionWidget{
+        border-image: url(:/ImageResources/setting/osd-bg.png);
+}
+
+#OSDLabel{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: bold;
+color: #333333;
+line-height: 72px;
+}
+
+#OSDSetLabel,
+#FontSizeLabel,
+#FontsLabel,
+#ColorLabel{
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #333333;
+line-height: 72px;
+}
+
+#FontSizeCBox,
+#FontsCBox,
+#FontColorCBox{
+        background: #1C90D5;
+        border: 1px solid #1C9BD9;
+        border-radius: 6px;
+        font-size: 14px;
+        font-family: Microsoft YaHei;
+        font-weight: 400;
+        color: #FFFFFF;
+        line-height: 46px;
+}
+#FontSizeCBox::drop-down,
+#FontsCBox::drop-down,
+#FontColorCBox::drop-down{
+        background: #1C90D5;
+        width:30px;
+        border-top-right-radius:8px;
+        border-bottom-right-radius:8px;
+}
+#FontSizeCBox::down-arrow,
+#FontsCBox::down-arrow,
+#FontColorCBox::down-arrow{
+        border-image: url(:/ImageResources/setting/Thedrop-down.png);
+        width: 20px;
+        height: 20px;
+}
+
+#OSDTableWidget{
+outline: none;
+}
+#OSDTableWidget::item{
+        color: #1C9BD9;
+        background-color: rgb(255, 255, 255);
+       
+}
+#OSDTableWidget::item:selected{
+        color: #333333;
+        background-color: #EBEBEB;
+}
+
+#OSDColorBtn{
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+text-decoration: underline;
+color: #333333;
+line-height: 72px;
+        background-color: rgba(255, 255, 255, 0);
+}
+#OSDColorBtn::pressed{
+color: #1C9BD9;
+}
+
+#ColorShow{
+        border-radius: 10px;
+        background-color: rgba(255, 255, 255, 255);
+        border: 2px solid #000000;
+}
+
+#OSDPosition1,
+#OSDPosition2,
+#OSDPosition3{
+        border-image: url(:/ImageResources/setting/osd-bg.png);
+        border-radius: 0px;
+}
+
+#PointLab{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: rgb(255, 0, 0);
+line-height: 55px;
+}
+
+#Point1,
+#Point2,
+#Point3,
+#Point4,
+#Point5,
+#Point6,
+#Point7,
+#Point8,
+#Point9,
+#Point10,
+#Point11,
+#Point12,
+#Point13{
+color: rgb(255, 0, 0);
+font-size: 30px;
+}
+
+#TestingLocationOSD,
+#TaskNameOSD,
+#TaskNumOSD,
+#TestCompanyOSD,
+#StartNoOSD,
+#StopNoOSD,
+#WellDeepOSD,
+#TestingStaffOSD,
+#TestingDirectionOSD,
+#TestDateOSD,
+#PipeTypeOSD,
+#PipeMaterialOSD,
+#PipeLengthOSD,
+#PipeDiameterOSD,
+#LongitudeOSD,
+#LatitudeValueOSD,
+#AltitudeOSD,
+#TimeOSD,
+#RemarkOSD,
+#DistanceOSD,
+#SpeedOSD,
+#ZoomOSD,
+#SlopeOSD,
+#TitleOSD{
+font-weight: 400;
+color: rgb(255, 255, 255);
+line-height: 55px;
+background-color: rgba(255, 255, 255, 0);
+}

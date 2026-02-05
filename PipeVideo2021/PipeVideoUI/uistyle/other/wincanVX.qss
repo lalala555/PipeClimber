@@ -1,0 +1,70 @@
+QLabel{
+font-size: 18px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FFFFFF;
+line-height: 72px;
+}
+QPushButton{
+background: #1DB9E5;
+border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FEFEFE;
+line-height: 72px;
+}
+QPushButton::pressed{
+color: #1C9BD9;
+background: #FFFFFF;
+}
+
+#BodyWidget{
+	background: #0D213F;
+}
+
+#DialogNameLab {
+    font-size: 20px;
+    font-family: Microsoft YaHei;
+    font-weight: bold;
+    color: #FEFEFE;
+    line-height: 72px;
+}
+
+#CloseBtn {
+	background-color: rgba(255, 255, 255, 0);
+	border-image: url(:/ImageResources/media/set-lefticon-del1.png);
+}
+#CloseBtn:pressed {
+	background-color: rgba(255, 255, 255, 0);
+    border-image: url(:/ImageResources/media/set-lefticon-del2.png);
+}
+
+#TitleLabel{
+background: #133D7E;
+border-top-left-radius: 13px;
+border-top-right-radius: 13px;
+}
+
+#BottomLabel{
+background: #133D7E;
+border-bottom-left-radius: 13px;
+border-bottom-right-radius: 13px;
+}
+
+QComboBox{
+background: rgba(28,144,213,0.1000);
+border: 2px solid #1C90D5;
+border-radius: 10px;
+font-size: 18px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #1DB9E5;
+line-height: 72px;
+}
+
+QComboBox QAbstractItemView
+{
+	selection-background-color: #1C90D5;
+	background:#133D7E;	
+}

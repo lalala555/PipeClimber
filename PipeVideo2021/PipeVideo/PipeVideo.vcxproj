@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>16.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{46164dbb-ee0c-46a9-9a88-1c2e6426b21f}</ProjectGuid>
+    <RootNamespace>PipeVideo</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0.17763.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v141</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v141</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v141</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v141</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>.\..\bin\$(PlatformTarget)\$(Configuration)\</OutDir>
+    <IncludePath>..\include;..\common\proto;..\common\utility;..\..\..\third_lib\protobuf\3.20.0\include;..\..\..\third_lib\MegaSDK\include;..\..\..\third_lib\HCNetSDKV6.1.9.4\include;..\..\..\third_lib\sqlite\3.39;..\..\..\third_lib/qcap/INC;$(IncludePath)</IncludePath>
+    <LibraryPath>..\..\..\third_lib\protobuf\3.20.0\win32_lib\;..\..\..\third_lib\HCNetSDKV6.1.9.4\lib\;..\bin\x86\Debug\;..\..\..\third_lib\sqlite\3.39;..\..\..\third_lib/qcap/LIB/X86/VC;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>.\..\bin\$(PlatformTarget)\$(Configuration)\</OutDir>
+    <IncludePath>..\include;..\common\proto;..\common\utility;..\..\..\third_lib\protobuf\3.20.0\include;..\..\..\third_lib\MegaSDK\include;..\..\..\third_lib\HCNetSDKV6.1.9.4\include;..\..\..\third_lib\sqlite\3.39;..\..\..\third_lib/qcap/INC;$(IncludePath)</IncludePath>
+    <LibraryPath>..\..\..\third_lib\protobuf\3.20.0\win32_lib\;..\..\..\third_lib\HCNetSDKV6.1.9.4\lib\;..\bin\x86\Debug\;..\..\..\third_lib\sqlite\3.39;..\..\..\third_lib/qcap/LIB/X86/VC;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>.\..\bin\$(PlatformTarget)\$(Configuration)\</OutDir>
+    <IncludePath>..\..\..\third_lib\qcap\INC;..\common\sqlite;..\..\..\third_lib\protobuf\3.20.0\include;..\common\utility;..\common\proto;..\include;$(IncludePath)</IncludePath>
+    <LibraryPath>..\bin\x64\Debug\;..\..\..\third_lib\protobuf\3.20.0\win64_lib;$(LibraryPath)</LibraryPath>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>.\..\bin\$(PlatformTarget)\$(Configuration)\</OutDir>
+    <IncludePath>..\..\..\third_lib\qcap\INC;..\common\sqlite;..\..\..\third_lib\protobuf\3.20.0\include;..\common\utility;..\common\proto;..\include;$(IncludePath)</IncludePath>
+    <LibraryPath>..\bin\x64\Debug\;..\..\..\third_lib\protobuf\3.20.0\win64_lib;$(LibraryPath)</LibraryPath>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;PIPEVIDEO_EXPORTS;_WINDOWS;_USRDLL;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+      <AdditionalDependencies>libprotobufd.lib;License.lib;MediaPlayback.lib;Device.lib;HCNetSDK.lib;sqlite3.lib;QCAP.LIB;%(AdditionalDependencies)</AdditionalDependencies>
+      <ProgramDatabaseFile>.\..\pdb\$(TargetName).pdb</ProgramDatabaseFile>
+      <ModuleDefinitionFile>..\..\..\third_lib\sqlite\3.39\sqlite3.def</ModuleDefinitionFile>
+      <StackReserveSize>1000000</StackReserveSize>
+    </Link>
+    <PostBuildEvent>
+      <Command>
+      </Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;PIPEVIDEO_EXPORTS;_WINDOWS;_USRDLL;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+      <AdditionalDependencies>libprotobufd.lib;License.lib;MediaPlayback.lib;Device.lib;HCNetSDK.lib;sqlite3.lib;QCAP.LIB;%(AdditionalDependencies)</AdditionalDependencies>
+      <ProgramDatabaseFile>.\..\pdb\$(TargetName).pdb</ProgramDatabaseFile>
+      <ModuleDefinitionFile>..\..\..\third_lib\sqlite\3.39\sqlite3.def</ModuleDefinitionFile>
+      <StackReserveSize>1000000</StackReserveSize>
+    </Link>
+    <PostBuildEvent>
+      <Command>
+      </Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;PIPEVIDEO_EXPORTS;_WINDOWS;_USRDLL;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+      <AdditionalDependencies>libprotobuf_mdd.lib;License.lib;MediaPlayback.lib;Device.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <ProgramDatabaseFile>.\..\pdb\$(TargetName).pdb</ProgramDatabaseFile>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;PIPEVIDEO_EXPORTS;_WINDOWS;_USRDLL;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+      <AdditionalDependencies>libprotobuf_mdd.lib;License.lib;MediaPlayback.lib;Device.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <ProgramDatabaseFile>.\..\pdb\$(TargetName).pdb</ProgramDatabaseFile>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="..\common\proto\SrodCallBackType.pb.h" />
+    <ClInclude Include="..\common\proto\SrodDeviceDefine.pb.h" />
+    <ClInclude Include="..\common\proto\SrodError.pb.h" />
+    <ClInclude Include="..\common\proto\SrodLicenseDefine.pb.h" />
+    <ClInclude Include="..\common\proto\SrodMediaDefine.pb.h" />
+    <ClInclude Include="..\common\proto\SrodPipeVideoDefine.pb.h" />
+    <ClInclude Include="..\common\proto\SrodPlaybackDefine.pb.h" />
+    <ClInclude Include="..\common\utility\CppSQLite3.h" />
+    <ClInclude Include="..\common\utility\HandleManager.h" />
+    <ClInclude Include="..\common\utility\Hardware.h" />
+    <ClInclude Include="..\common\utility\JsonFile.h" />
+    <ClInclude Include="..\common\utility\OSHelper.h" />
+    <ClInclude Include="..\common\utility\PBSerializer.h" />
+    <ClInclude Include="..\common\utility\StringHelper.h" />
+    <ClInclude Include="..\common\utility\UsrPbJson.h" />
+    <ClInclude Include="..\include\SrodPipeVideoApi.h" />
+    <ClInclude Include="src\framework.h" />
+    <ClInclude Include="src\MediaFileNameRule.h" />
+    <ClInclude Include="src\media\MediaPlayer.h" />
+    <ClInclude Include="src\media\RecordPlayer.h" />
+    <ClInclude Include="src\pch.h" />
+    <ClInclude Include="src\PipeVideo.h" />
+    <ClInclude Include="src\service\ConfigService.h" />
+    <ClInclude Include="src\service\DataService.h" />
+    <ClInclude Include="src\service\DeviceService.h" />
+    <ClInclude Include="src\service\LicenseService.h" />
+    <ClInclude Include="src\service\LocalUserService.h" />
+    <ClInclude Include="src\service\RecordService.h" />
+    <ClInclude Include="src\service\SystemService.h" />
+    <ClInclude Include="src\service\TitleService.h" />
+    <ClInclude Include="src\service\VideoOsdService.h" />
+    <ClInclude Include="src\service\WincanVXService.h" />
+    <ClInclude Include="src\sqlite\sqlite3.h" />
+    <ClInclude Include="src\sqlite\sqlite3ext.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\common\proto\SrodCallBackType.pb.cc" />
+    <ClCompile Include="..\common\proto\SrodDeviceDefine.pb.cc" />
+    <ClCompile Include="..\common\proto\SrodError.pb.cc" />
+    <ClCompile Include="..\common\proto\SrodLicenseDefine.pb.cc" />
+    <ClCompile Include="..\common\proto\SrodMediaDefine.pb.cc" />
+    <ClCompile Include="..\common\proto\SrodPipeVideoDefine.pb.cc" />
+    <ClCompile Include="..\common\proto\SrodPlaybackDefine.pb.cc" />
+    <ClCompile Include="..\common\utility\CppSQLite3.cpp" />
+    <ClCompile Include="..\common\utility\HandleManager.cpp" />
+    <ClCompile Include="..\common\utility\Hardware.cpp" />
+    <ClCompile Include="..\common\utility\JsonFile.cpp" />
+    <ClCompile Include="..\common\utility\OSHelper.cpp" />
+    <ClCompile Include="..\common\utility\PBSerializer.cpp" />
+    <ClCompile Include="..\common\utility\StringHelper.cpp" />
+    <ClCompile Include="src\dllmain.cpp" />
+    <ClCompile Include="src\MediaFileNameRule.cpp" />
+    <ClCompile Include="src\media\MediaPlayer.cpp" />
+    <ClCompile Include="src\media\RecordPlayer.cpp" />
+    <ClCompile Include="src\pch.cpp" />
+    <ClCompile Include="src\PipeVideo.cpp" />
+    <ClCompile Include="src\service\ConfigService.cpp" />
+    <ClCompile Include="src\service\DataService.cpp" />
+    <ClCompile Include="src\service\DeviceService.cpp" />
+    <ClCompile Include="src\service\LicenseService.cpp" />
+    <ClCompile Include="src\service\LocalUserService.cpp" />
+    <ClCompile Include="src\service\RecordService.cpp" />
+    <ClCompile Include="src\service\SystemService.cpp" />
+    <ClCompile Include="src\service\TitleService.cpp" />
+    <ClCompile Include="src\service\VideoOsdService.cpp" />
+    <ClCompile Include="src\service\WincanVXService.cpp" />
+    <ClCompile Include="src\sqlite\sqlite3.c" />
+    <ClCompile Include="src\SrodPipeVideoApi.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\common\proto\SrodCallBackType.proto" />
+    <None Include="..\common\proto\SrodDeviceDefine.proto" />
+    <None Include="..\common\proto\SrodError.proto" />
+    <None Include="..\common\proto\SrodLicenseDefine.proto" />
+    <None Include="..\common\proto\SrodMediaDefine.proto" />
+    <None Include="..\common\proto\SrodPipeVideoDefine.proto" />
+    <None Include="..\common\proto\SrodPlaybackDefine.proto" />
+    <None Include="cpp.hint" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -1,0 +1,126 @@
+QTabWidget{
+	background:#0F2952;
+    border-radius: 3px;
+}
+QWidget{
+background:#0F2952;
+border-radius: 3px;
+}
+
+QLabel{
+font-size: 16px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FFFFFF;
+line-height: 72px;
+}
+
+QLineEdit{
+background: rgba(19,61,126,0.92);
+border: 1px solid #3373C4;
+border-radius: 3px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #72CDFF;
+line-height: 46px;
+padding-left: 10px;
+}
+
+QComboBox{
+background: rgba(19,61,126,0.92);
+border: 1px solid #3373C4;
+opacity: 0.6;
+border-radius: 3px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #72CDFF;
+line-height: 46px;
+padding-left: 10px;
+}
+QComboBox::drop-down{
+	width:20px;
+	border-top-right-radius:8px;
+	border-bottom-right-radius:8px;
+    margin-right:5px;
+}
+QComboBox::down-arrow {
+	border-image: url(:/ImageResources/media/edit-lefticon-down-1.png);
+	width: 20px;
+	height: 20px;
+}
+QComboBox QAbstractItemView
+{
+	selection-background-color: #1C90D5;
+	background: #133D7E;	
+    border: 1px solid #3373C4;
+	padding-left: 10px;
+	color:#1DB9E5;
+}
+
+QPushButton{
+	background: #3373C4;
+    border: 1px solid #3373C4;
+	border-radius: 3px;
+	font-size: 16px;
+	font-family: Microsoft YaHei;
+	font-weight: 400;
+	color: #FFFFFF;
+	line-height: 72px;
+}
+QPushButton::pressed{
+	background: #1C90D5;
+}
+
+#CalibrationLabel{
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FEFEFE;
+line-height: 72px;
+}
+
+#BindLabel{
+font-size: 28px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FFFFFF;
+line-height: 42px;
+}
+
+#CalibrationTip{
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #EDAD00;
+line-height: 72px;
+}
+
+#MeasureLBtn{
+	background-color:transparent;
+}
+
+#MeasureHBtn{
+	background-color: transparent;
+}
+#CalibrationTableWidget{
+  outline: none;
+}
+#CalibrationTableWidget::item{
+	color: #FEFEFE;
+	background-color: #233A62;
+}
+#CalibrationTableWidget::item:selected{
+	color: #FFFFFF;
+	background-color: #1C90D5;
+}
+QHeaderView::section{
+	font-size: 12px;
+	font-family: Microsoft YaHei;
+	font-weight: 400;
+	color: #1DB9E5;
+    border:none;
+	line-height: 72px;
+	background:#133D7E;
+}

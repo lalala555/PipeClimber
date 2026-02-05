@@ -1,0 +1,5 @@
+#ifndef JOYSTICKBASE_H
+#define JOYSTICKBASE_H
+
+
+#endif // JOYSTICKBASE_H

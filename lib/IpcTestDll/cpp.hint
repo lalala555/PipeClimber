@@ -1,0 +1,2 @@
+#define IPCTESTDLL_API __declspec(dllexport)
+#define IPCTESTDLL_API __declspec(dllimport)

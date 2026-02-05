@@ -1,0 +1,65 @@
+﻿#BgWidget{
+background: rgba(35,58,98,0.3);
+border-radius: 8px;
+}
+
+QLabel{
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FEFEFE;
+line-height: 46px;
+opacity: 0.8;
+}
+
+QPushButton{
+border-radius: 6px;
+font-size: 14px;
+font-family: Microsoft YaHei;
+font-weight: 400;
+color: #FEFEFE;
+line-height: 46px;
+background: rgba(34,44,60,0.4);
+border: 1px solid #F5F5F6;
+}
+
+QCheckBox{
+background: rgba(34, 44, 60, 0);
+border: 1px solid #F5F5F6;
+opacity: 0.4;
+border-radius: 3px;
+}
+QCheckBox::indicator:unchecked {
+        image: url(:/ImageResources/media/meiti-listicon-check1.png);
+}
+QCheckBox::indicator:checked {
+        border-image: url(:/ImageResources/media/meiti-listicon-check2.png);
+}
+
+#DeleteBtn {
+        border-image: url(:/ImageResources/media/meiti-listicon-del1.png);
+}
+#DeleteBtn:pressed {
+    border-image: url(:/ImageResources/media/meiti-listicon-del2.png);
+}
+
+#EditBtn{
+        border-image: url(:/ImageResources/media/meiti-listicon-edit1.png);
+}
+#EditBtn::pressed{
+        border-image: url(:/ImageResources/media/meiti-listicon-edit2.png);
+}
+
+#CheckBtn{
+        border-image: url(:/ImageResources/media/meiti-listicon-view1.png);
+}
+#CheckBtn::pressed{
+        border-image: url(:/ImageResources/media/meiti-listicon-view2.png);
+}
+
+#MoreBtn{
+        border-image: url(:/ImageResources/media/meiti-listicon-iconbg1.png);
+}
+#MoreBtn::pressed{
+        border-image: url(:/ImageResources/media/meiti-listicon-iconbg2.png);
+}

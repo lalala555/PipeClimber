@@ -1,0 +1,248 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="源文件\Session">
+      <UniqueIdentifier>{5017bfbc-43ce-4abe-9c22-c527122f46ba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\ProtocolParser">
+      <UniqueIdentifier>{dcfafbe6-f0f0-48ec-880b-7f5e7c69ceea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\Connector">
+      <UniqueIdentifier>{ebb0d868-f7eb-4076-8fa6-f34dba9f686c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="common">
+      <UniqueIdentifier>{4b5e2f0f-e84b-4d53-b7e9-9204a1e6ccd0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="common\asyn">
+      <UniqueIdentifier>{459e0534-3fb5-4c2d-9443-cf4db951d8f8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="common\socket">
+      <UniqueIdentifier>{1e331bd9-430d-4e45-9c5a-3eb010fb55f7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="common\proto">
+      <UniqueIdentifier>{c2b5c811-531d-4385-b9b9-8e641bf16f66}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\Joystick">
+      <UniqueIdentifier>{ae8d71de-92f9-4e1e-b0d6-25a7ea79d62d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\Wincan">
+      <UniqueIdentifier>{f6b3e128-6fa5-498c-8658-975bef47e6c9}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\framework.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\pch.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\asyn\Timer.h">
+      <Filter>common\asyn</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\asyn\WorkEvent.h">
+      <Filter>common\asyn</Filter>
+    </ClInclude>
+    <ClInclude Include="src\DeviceBase.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\SrodDeviceApi.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Connector.h">
+      <Filter>源文件\Connector</Filter>
+    </ClInclude>
+    <ClInclude Include="src\SerialConnector.h">
+      <Filter>源文件\Connector</Filter>
+    </ClInclude>
+    <ClInclude Include="src\TcpIpConnector.h">
+      <Filter>源文件\Connector</Filter>
+    </ClInclude>
+    <ClInclude Include="src\AnalogProtocolParser.h">
+      <Filter>源文件\ProtocolParser</Filter>
+    </ClInclude>
+    <ClInclude Include="src\DigitalProtocolParser.h">
+      <Filter>源文件\ProtocolParser</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ProtocolParser.h">
+      <Filter>源文件\ProtocolParser</Filter>
+    </ClInclude>
+    <ClInclude Include="src\DeviceSession.h">
+      <Filter>源文件\Session</Filter>
+    </ClInclude>
+    <ClInclude Include="src\AnalogCrawler.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Crawler.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\DigitalCrawler.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\DigitalProtocol.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\socket\SocketConst.h">
+      <Filter>common\socket</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\socket\TcInetAddr.h">
+      <Filter>common\socket</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\socket\CommandConst.h">
+      <Filter>common\socket</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\socket\UsrCommonConst.h">
+      <Filter>common\socket</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\socket\USRError.h">
+      <Filter>common\socket</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\socket\UsrDomain.h">
+      <Filter>common\socket</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\socket\TcUnsSocket.h">
+      <Filter>common\socket</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\proto\SrodCallBackType.pb.h">
+      <Filter>common\proto</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\proto\SrodDeviceDefine.pb.h">
+      <Filter>common\proto</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\proto\SrodError.pb.h">
+      <Filter>common\proto</Filter>
+    </ClInclude>
+    <ClInclude Include="src\DeviceSessionNew.h">
+      <Filter>源文件\Session</Filter>
+    </ClInclude>
+    <ClInclude Include="src\DeviceSessionOld.h">
+      <Filter>源文件\Session</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\utility\logger.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Joystick.h">
+      <Filter>源文件\Joystick</Filter>
+    </ClInclude>
+    <ClInclude Include="src\JoystickBase.h">
+      <Filter>源文件\Joystick</Filter>
+    </ClInclude>
+    <ClInclude Include="src\srod7133c.h">
+      <Filter>源文件\Joystick</Filter>
+    </ClInclude>
+    <ClInclude Include="src\wincanVX.h">
+      <Filter>源文件\Wincan</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\socket\TcUnsTime.h">
+      <Filter>common\socket</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\AnalogCrawler.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Crawler.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\dllmain.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\pch.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\DeviceSession.cpp">
+      <Filter>源文件\Session</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ProtocolParser.cpp">
+      <Filter>源文件\ProtocolParser</Filter>
+    </ClCompile>
+    <ClCompile Include="src\DigitalProtocolParser.cpp">
+      <Filter>源文件\ProtocolParser</Filter>
+    </ClCompile>
+    <ClCompile Include="src\AnalogProtocolParser.cpp">
+      <Filter>源文件\ProtocolParser</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Connector.cpp">
+      <Filter>源文件\Connector</Filter>
+    </ClCompile>
+    <ClCompile Include="src\TcpIpConnector.cpp">
+      <Filter>源文件\Connector</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SerialConnector.cpp">
+      <Filter>源文件\Connector</Filter>
+    </ClCompile>
+    <ClCompile Include="src\DigitalCrawler.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="..\common\asyn\Timer.cpp">
+      <Filter>common\asyn</Filter>
+    </ClCompile>
+    <ClCompile Include="..\common\asyn\WorkEvent.cpp">
+      <Filter>common\asyn</Filter>
+    </ClCompile>
+    <ClCompile Include="..\common\socket\TcInetAddr.cpp">
+      <Filter>common\socket</Filter>
+    </ClCompile>
+    <ClCompile Include="..\common\socket\TcUnsSocket.cpp">
+      <Filter>common\socket</Filter>
+    </ClCompile>
+    <ClCompile Include="..\common\proto\SrodCallBackType.pb.cc">
+      <Filter>common\proto</Filter>
+    </ClCompile>
+    <ClCompile Include="..\common\proto\SrodDeviceDefine.pb.cc">
+      <Filter>common\proto</Filter>
+    </ClCompile>
+    <ClCompile Include="..\common\proto\SrodError.pb.cc">
+      <Filter>common\proto</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SrodDeviceApi.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\DeviceSessionNew.cpp">
+      <Filter>源文件\Session</Filter>
+    </ClCompile>
+    <ClCompile Include="src\DeviceSessionOld.cpp">
+      <Filter>源文件\Session</Filter>
+    </ClCompile>
+    <ClCompile Include="..\common\utility\logger.cpp">
+      <Filter>common</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Joystick.cpp">
+      <Filter>源文件\Joystick</Filter>
+    </ClCompile>
+    <ClCompile Include="src\JoystickBase.cpp">
+      <Filter>源文件\Joystick</Filter>
+    </ClCompile>
+    <ClCompile Include="src\srod7133c.cpp">
+      <Filter>源文件\Joystick</Filter>
+    </ClCompile>
+    <ClCompile Include="src\wincanVX.cpp">
+      <Filter>源文件\Wincan</Filter>
+    </ClCompile>
+    <ClCompile Include="..\common\socket\TcUnsTime.cpp">
+      <Filter>common\socket</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\common\proto\SrodCallBackType.proto">
+      <Filter>common\proto</Filter>
+    </None>
+    <None Include="..\common\proto\SrodDeviceDefine.proto">
+      <Filter>common\proto</Filter>
+    </None>
+    <None Include="..\common\proto\SrodError.proto">
+      <Filter>common\proto</Filter>
+    </None>
+  </ItemGroup>
+</Project>
